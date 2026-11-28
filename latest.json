@@ -1,20 +1,28 @@
 {
  "news": [
   {
-   "source": "BBC Sport",
-   "title": "Listen: Off the Ball with guests Mark Walters & Ronny Costello",
-   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss",
-   "summary": "The most petty and ill-informed football show on radio.",
-   "date": "2026-11-28T14:00:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0d5ff0c.jpg"
+   "source": "The Guardian",
+   "title": "Manchester United v Brentford, Leeds v Coventry and more: Saturday football clockwatch \u2013 live",
+   "link": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-leeds-v-coventry-and-more-saturday-football-clockwatch-live",
+   "summary": "\ufe0f\u26bd\ufe0f U\ufe0fpdates from 3pm (GMT) kick-offs around the grounds\u26bd\ufe0f Get in touch: follow us over on BlueSky\u201cHey Rob!\u201d chirps Simon McMahon, although he knows that I know that the jaunty exclamation mark is a bald-faced lie.\u2026",
+   "date": "2026-11-28T14:14:28+00:00",
+   "image": "https://i.guim.co.uk/img/media/2177542341d90ace4e1246f8b45f83f47d4d6d38/0_10_3672_2938/master/3672.jpg?width=140&quality=85&auto=format&fit=max&s=ed43638ddc24048b7e0dd5bbb27cb84b"
   },
   {
-   "source": "The Guardian",
-   "title": "Manchester United v Brentford buildup, Premier League news and more \u2013 matchday live",
-   "link": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-buildup-premier-league-news-and-more-matchday-live",
-   "summary": "Latest team news, Premier League buildup and moreGet in touch: email the matchday live teamIn today\u2019s Krillion (a fun little daily online quiz, if you\u2019re not familiar, in which the most obscure answers are the best\u2026",
-   "date": "2026-11-28T12:39:43+00:00",
-   "image": "https://i.guim.co.uk/img/media/b2ba9a6e4f9982c596fa912ce97aa8df2a2fba69/353_0_3565_2852/master/3565.jpg?width=140&quality=85&auto=format&fit=max&s=c63e15636b057ab7c75ee6ac3b006e59"
+   "source": "BBC Sport",
+   "title": "Swansea close in on Alexandersson as next boss",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwj0579d8jvpo?at_medium=RSS&at_campaign=rss",
+   "summary": "Swansea City are close to agreeing a deal to appoint Freyr Alexandersson as their new head coach.",
+   "date": "2026-11-28T13:56:02+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32da/live/2a878c80-eb30-11f1-8c00-ff7035d56586.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "England call up Wubben-Moy for World Cup play-off",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
+   "summary": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing.",
+   "date": "2026-11-28T13:41:04+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3acf/live/179ec7d0-eb32-11f1-90ed-eddb35ebb81a.jpg"
   },
   {
    "source": "BBC Sport",
@@ -71,32 +79,32 @@
    "summary": "Hearts winger linked with Sheffield United as former St Johnstone chairman reveals 49ers approach.",
    "date": "2026-11-28T08:36:34+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23d7/live/8dc009a0-eb06-11f1-a094-5fdc692f3e33.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Ranking the Premier League's ultimate free-kick specialists",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjzx97dz149qo?at_medium=RSS&at_campaign=rss",
-   "summary": "Who are the greatest free-kick specialists in Premier League history? BBC Sport delves into the stats and ranks the top 10.",
-   "date": "2026-11-28T08:14:24+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d9c/live/aafa5b20-e8fd-11f1-99a1-253766e7ad8b.png"
   }
  ],
  "news_all": [
   {
-   "source": "BBC Sport",
-   "title": "Listen: Off the Ball with guests Mark Walters & Ronny Costello",
-   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_scotland_fm?at_medium=RSS&at_campaign=rss",
-   "summary": "The most petty and ill-informed football show on radio.",
-   "date": "2026-11-28T14:00:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0d5ff0c.jpg"
+   "source": "The Guardian",
+   "title": "Manchester United v Brentford, Leeds v Coventry and more: Saturday football clockwatch \u2013 live",
+   "link": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-leeds-v-coventry-and-more-saturday-football-clockwatch-live",
+   "summary": "\ufe0f\u26bd\ufe0f U\ufe0fpdates from 3pm (GMT) kick-offs around the grounds\u26bd\ufe0f Get in touch: follow us over on BlueSky\u201cHey Rob!\u201d chirps Simon McMahon, although he knows that I know that the jaunty exclamation mark is a bald-faced lie.\u2026",
+   "date": "2026-11-28T14:14:28+00:00",
+   "image": "https://i.guim.co.uk/img/media/2177542341d90ace4e1246f8b45f83f47d4d6d38/0_10_3672_2938/master/3672.jpg?width=140&quality=85&auto=format&fit=max&s=ed43638ddc24048b7e0dd5bbb27cb84b"
   },
   {
-   "source": "The Guardian",
-   "title": "Manchester United v Brentford buildup, Premier League news and more \u2013 matchday live",
-   "link": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-buildup-premier-league-news-and-more-matchday-live",
-   "summary": "Latest team news, Premier League buildup and moreGet in touch: email the matchday live teamIn today\u2019s Krillion (a fun little daily online quiz, if you\u2019re not familiar, in which the most obscure answers are the best\u2026",
-   "date": "2026-11-28T12:39:43+00:00",
-   "image": "https://i.guim.co.uk/img/media/b2ba9a6e4f9982c596fa912ce97aa8df2a2fba69/353_0_3565_2852/master/3565.jpg?width=140&quality=85&auto=format&fit=max&s=c63e15636b057ab7c75ee6ac3b006e59"
+   "source": "BBC Sport",
+   "title": "Swansea close in on Alexandersson as next boss",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwj0579d8jvpo?at_medium=RSS&at_campaign=rss",
+   "summary": "Swansea City are close to agreeing a deal to appoint Freyr Alexandersson as their new head coach.",
+   "date": "2026-11-28T13:56:02+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32da/live/2a878c80-eb30-11f1-8c00-ff7035d56586.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "England call up Wubben-Moy for World Cup play-off",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
+   "summary": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing.",
+   "date": "2026-11-28T13:41:04+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3acf/live/179ec7d0-eb32-11f1-90ed-eddb35ebb81a.jpg"
   },
   {
    "source": "BBC Sport",
@@ -420,7 +428,7 @@
   },
   {
    "source": "BBC Sport",
-   "title": "Falkirk chase seven in a row at Rangers & Celtic visit Hearts",
+   "title": "Falkirk chase seven in a row at Rangers & Celtic visit Hearts - Premiership key issues",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6x2wx4e90jeo?at_medium=RSS&at_campaign=rss",
    "summary": "Falkirk's trip to Ibrox and Hearts' home match with Celtic stand out in another crucial Scottish Premiership weekend.",
    "date": "2026-11-27T14:37:51+00:00",
@@ -457,14 +465,6 @@
    "summary": "Rangers should not experience any anxiety about the prospect of going top of the Premiership as they look to extend their winning run, says Derek McInnes.",
    "date": "2026-11-27T11:57:24+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e4b/live/27d5d4b0-ea59-11f1-89b9-f318b11567ea.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "EFL preview: Happy Potters face struggling Hammers",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cry49dpy9zdyo?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC Sport explores five things to capture your attention this EFL weekend.",
-   "date": "2026-11-27T11:03:43+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb36/live/a42f41d0-e997-11f1-99a1-253766e7ad8b.png"
   },
   {
    "source": "The Guardian",
@@ -673,6 +673,30 @@
    "date": "2026-11-26T22:44:34+00:00"
   },
   {
+   "channel": "LaLiga",
+   "id": "HV9vSsLfcHM",
+   "title": "\u00a1Lejeune al rescate! \ud83e\uddb8\u200d\u2642\ufe0f",
+   "date": "2026-11-28T13:47:35+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "KDe_jN7VcnY",
+   "title": "\u00a1Por muy poco! \ud83d\ude32",
+   "date": "2026-11-28T13:36:59+00:00"
+  },
+  {
+   "channel": "Premier League",
+   "id": "9XARHDhecSw",
+   "title": "How Creative Is Wirtz? \ud83c\udfa8",
+   "date": "2026-11-28T13:21:33+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "xJ5O0PAodYA",
+   "title": "\ud83d\udd34 REAL BETIS vs RAYO VALLECANO - PREVIA DEL PARTIDO",
+   "date": "2026-11-28T13:17:11+00:00"
+  },
+  {
    "channel": "UEFA",
    "id": "D1WnLLwW138",
    "title": "Arda G\u00fcler\u2019s assist!",
@@ -683,30 +707,6 @@
    "id": "YQx_E7w2TmQ",
    "title": "Nearly perfection \ud83d\ude16",
    "date": "2026-11-28T11:00:31+00:00"
-  },
-  {
-   "channel": "Ligue 1",
-   "id": "rEgG4pCfjhU",
-   "title": "COMMENT ARR\u00caTER LES TIRS COMME ANTHONY LOPES ? \ud83e\udde4 | ATELIER GARDIEN AVEC SMA\u00cfL BOUABDELLAH",
-   "date": "2026-11-28T11:00:05+00:00"
-  },
-  {
-   "channel": "Premier League",
-   "id": "wurqiaDAcbE",
-   "title": "Pure Merseyside Derby STRENGTH \ud83d\udcaa",
-   "date": "2026-11-28T10:30:04+00:00"
-  },
-  {
-   "channel": "FIFA",
-   "id": "AotcXmY0OtQ",
-   "title": "10-Minute Match | Round of 32 | Paraguay v Germany | 2026 World Cup",
-   "date": "2026-11-28T10:30:00+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "bLrHMtU74Tk",
-   "title": "Magia del Bar\u00e7a \u2728",
-   "date": "2026-11-28T09:00:30+00:00"
   }
  ],
  "fixtures": [
@@ -824,7 +824,7 @@
    "as": "0",
    "live": true,
    "state": "in",
-   "clock": "11'",
+   "clock": "54'",
    "venue": "Estadio La Cartuja",
    "usa": [
     "ESPN Deportes",
@@ -843,9 +843,9 @@
    "away": "Parma",
    "hs": "0",
    "as": "0",
-   "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "live": true,
+   "state": "in",
+   "clock": "16'",
    "venue": "Stadio Benito Stirpe",
    "usa": [
     "Paramount+"
@@ -5444,6 +5444,20 @@
      {
       "group": "",
       "rank": "2",
+      "team": "Al Nassr",
+      "short": "Al Nassr",
+      "p": "13",
+      "w": "10",
+      "d": "1",
+      "l": "2",
+      "gd": "+16",
+      "pts": "31",
+      "zone": "",
+      "zone_name": ""
+     },
+     {
+      "group": "",
+      "rank": "3",
       "team": "Al Hilal",
       "short": "Al Hilal",
       "p": "11",
@@ -5452,20 +5466,6 @@
       "l": "1",
       "gd": "+23",
       "pts": "30",
-      "zone": "",
-      "zone_name": ""
-     },
-     {
-      "group": "",
-      "rank": "3",
-      "team": "Al Nassr",
-      "short": "Al Nassr",
-      "p": "12",
-      "w": "9",
-      "d": "1",
-      "l": "2",
-      "gd": "+15",
-      "pts": "28",
       "zone": "",
       "zone_name": ""
      },
@@ -5628,11 +5628,11 @@
       "rank": "15",
       "team": "Al Hazem",
       "short": "Al Hazem",
-      "p": "12",
+      "p": "13",
       "w": "2",
       "d": "4",
-      "l": "6",
-      "gd": "-6",
+      "l": "7",
+      "gd": "-7",
       "pts": "10",
       "zone": "",
       "zone_name": ""
@@ -6743,22 +6743,22 @@
    },
    {
     "l": "ksa",
-    "name": "Al Hilal",
-    "short": "Al Hilal",
-    "keys": [
-     "al hilal",
-     "al-hilal",
-     "hilal"
-    ]
-   },
-   {
-    "l": "ksa",
     "name": "Al Nassr",
     "short": "Al Nassr",
     "keys": [
      "al nassr",
      "al-nassr",
      "nassr"
+    ]
+   },
+   {
+    "l": "ksa",
+    "name": "Al Hilal",
+    "short": "Al Hilal",
+    "keys": [
+     "al hilal",
+     "al-hilal",
+     "hilal"
     ]
    },
    {
@@ -13243,7 +13243,7 @@
    "as": "0",
    "live": true,
    "state": "in",
-   "clock": "11'",
+   "clock": "54'",
    "venue": "Estadio La Cartuja",
    "usa": [
     "ESPN Deportes",
@@ -13262,9 +13262,9 @@
    "away": "Parma",
    "hs": "0",
    "as": "0",
-   "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "live": true,
+   "state": "in",
+   "clock": "16'",
    "venue": "Stadio Benito Stirpe",
    "usa": [
     "Paramount+"
