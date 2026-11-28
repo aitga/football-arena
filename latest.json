@@ -1,6 +1,22 @@
 {
  "news": [
   {
+   "source": "BBC Sport",
+   "title": "Thistle jump on fan train to Scottish Cup win after bus drama",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c69w9ddpllzpo?at_medium=RSS&at_campaign=rss",
+   "summary": "Partick Thistle progress in the Scottish Cup despite having to take a late train to Elgin, while Clachnacuddin and Johnstone Burgh shock League 2 hosts.",
+   "date": "2026-11-28T21:26:24+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5567/live/f93de350-eb5b-11f1-9cf7-135cfa88f02c.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
+   "summary": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
+   "date": "2026-11-28T21:26:08+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5563/live/38d73080-eb6f-11f1-a306-ff3ced3f36cb.png"
+  },
+  {
    "source": "The Guardian",
    "title": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
    "link": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut",
@@ -63,26 +79,26 @@
    "summary": "Aston Villa\u2019s winless run extended to seven matches after Ipswich produced a spirited second-half display to fight back for an entertaining 2-2 draw at Portman Road.Villa deservedly went in front twice through Alysson\u2026",
    "date": "2026-11-28T19:37:19+00:00",
    "image": "https://i.guim.co.uk/img/media/d1ca27d2cc4266258d3edd6a63068fbb1a0a4dcd/365_0_3480_2786/master/3480.jpg?width=140&quality=85&auto=format&fit=max&s=28cf05656b562d8909e89ca54039f54c"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
-   "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
-   "date": "2026-11-28T19:36:59+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/335a/live/c5e0aaf0-eb5c-11f1-9cf7-135cfa88f02c.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "From jeers to European dreams - how Farke transformed Leeds",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
-   "summary": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
-   "date": "2026-11-28T18:51:44+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dea4/live/ca62d480-eb58-11f1-9cf7-135cfa88f02c.png"
   }
  ],
  "news_all": [
   {
+   "source": "BBC Sport",
+   "title": "Thistle jump on fan train to Scottish Cup win after bus drama",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c69w9ddpllzpo?at_medium=RSS&at_campaign=rss",
+   "summary": "Partick Thistle progress in the Scottish Cup despite having to take a late train to Elgin, while Clachnacuddin and Johnstone Burgh shock League 2 hosts.",
+   "date": "2026-11-28T21:26:24+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5567/live/f93de350-eb5b-11f1-9cf7-135cfa88f02c.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
+   "summary": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
+   "date": "2026-11-28T21:26:08+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5563/live/38d73080-eb6f-11f1-a306-ff3ced3f36cb.png"
+  },
+  {
    "source": "The Guardian",
    "title": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
    "link": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut",
@@ -161,6 +177,14 @@
    "summary": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
    "date": "2026-11-28T18:51:44+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dea4/live/ca62d480-eb58-11f1-9cf7-135cfa88f02c.png"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Manchester United need it to be their darkest hour to avoid the unthinkable | Jonathan Wilson",
+   "link": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
+   "summary": "Mauricio Pochettino desperately needs a breakthrough at Manchester United as the threat of relegation growsPresented with a fresh start, there is little fans can do other than hope. A great roar greeted Mauricio\u2026",
+   "date": "2026-11-28T18:44:38+00:00",
+   "image": "https://i.guim.co.uk/img/media/96f8378b52bb86f38ee539b83389b1de016050eb/287_0_2378_1902/master/2378.jpg?width=140&quality=85&auto=format&fit=max&s=947edc5992ef113fc4d9244e4785573a"
   },
   {
    "source": "BBC Sport",
@@ -204,19 +228,11 @@
   },
   {
    "source": "BBC Sport",
-   "title": "Whose Man Utd days look numbered? Player ratings",
+   "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
    "summary": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
    "date": "2026-11-28T17:04:43+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3612/live/98295210-eb4d-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Manchester United mauled by Brentford in Pochettino\u2019s ugly Old Trafford debut",
-   "link": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
-   "summary": "Utter despair for Mauricio Pochettino\u2019s new Manchester United project; sheer deserving delight for Brentford who ended an 89-year wait to win here. They made this fine history because they were ruthless \u2013 Callum\u2026",
-   "date": "2026-11-28T17:03:40+00:00",
-   "image": "https://i.guim.co.uk/img/media/64adb25703d22000b4f33f6855b3beee784ba086/209_0_3557_2848/master/3557.jpg?width=140&quality=85&auto=format&fit=max&s=b2361c9d8718f844cf3c3ede00902eb1"
   },
   {
    "source": "The Guardian",
@@ -230,7 +246,7 @@
    "source": "The Guardian",
    "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
    "link": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
-   "summary": "Steve Evans on the brink after 3-1 home defeatFormer England full-back last coached Serie B\u2019s CesenaAshley Cole is in talks with Bristol Rovers about taking his first management job in England, with Steve Evans on the\u2026",
+   "summary": "Steve Evans on the brink after 3-1 home defeatSwansea poised to appoint Freyr AlexanderssonAshley Cole is in talks with Bristol Rovers about taking his first management job in England, with Steve Evans on the brink of\u2026",
    "date": "2026-11-28T15:29:35+00:00",
    "image": "https://i.guim.co.uk/img/media/eab95b37b1e93db39e42b85f4ac280deaf46c44f/0_2702_6750_5400/master/6750.jpg?width=140&quality=85&auto=format&fit=max&s=7f3a8cb927bf32b45c7474bf474097c9"
   },
@@ -385,22 +401,6 @@
    "summary": "Wesley Fofana, as a former Leicester player, might have expected the celebrating Nottingham Forest fans to give him a hard time. But, at the end of a week in which he invited opprobrium by making light of missing a\u2026",
    "date": "2026-11-27T22:10:35+00:00",
    "image": "https://i.guim.co.uk/img/media/562c6841f5367965eb769dbb560f89ed098f2bfb/396_0_4007_3206/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=62e3661511efbe8862ad541033a36a9e"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Celtic defend head of security amid Green Brigade row",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck1ewjw1qqn7o?at_medium=RSS&at_campaign=rss",
-   "summary": "Celtic defend their head of security Mark Hargreaves and the action taken against the Green Brigade last season.",
-   "date": "2026-11-27T21:50:01+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19ef/live/10726840-eaa6-11f1-9541-edfa153772c7.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Champions League to be a factor in Paz move - Saturday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqvg23jg6x78o?at_medium=RSS&at_campaign=rss",
-   "summary": "Manchester United may lose the chance to sign Nico Paz without Champions League qualification, Arsenal also want the Como midfielder and Liverpool eye Lamine Camara.",
-   "date": "2026-11-27T21:19:27+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f9b/live/13900680-eaa7-11f1-a094-5fdc692f3e33.png"
   },
   {
    "source": "The Guardian",
@@ -565,6 +565,12 @@
  ],
  "videos": [
   {
+   "channel": "FIFA",
+   "id": "sOcv_ytbv_A",
+   "title": "Ghana vs Ecuador Highlights | FIFA Women's World Cup Brazil 2027\u2122 Play-Off Tournament",
+   "date": "2026-11-28T21:42:44+00:00"
+  },
+  {
    "channel": "Serie A",
    "id": "w1ejb_MRML8",
    "title": "Bobcek Cala il Tris alla Prima! | FROSINONE-PARMA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
@@ -667,10 +673,10 @@
    "date": "2026-11-27T22:48:43+00:00"
   },
   {
-   "channel": "beIN SPORTS",
-   "id": "-1DI9LQ6QUI",
-   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0646\u0648\u062a\u064a\u0646\u063a\u0647\u0627\u0645 \u0641\u0648\u0631\u0633\u062a \u0648\u062a\u0634\u0644\u0633\u064a | \u0627\u0644\u062f\u0648\u0631\u064a \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a \u0627\u0644\u0645\u0645\u062a\u0627\u0632 - \u0627\u0644\u062c\u0648\u0644\u0629 12",
-   "date": "2026-11-27T22:44:34+00:00"
+   "channel": "LaLiga",
+   "id": "NGsOu33Gi4M",
+   "title": "\u00c1NGEL P\u00c9REZ. \ud83d\udc99",
+   "date": "2026-11-28T21:27:51+00:00"
   },
   {
    "channel": "LaLiga",
@@ -701,12 +707,6 @@
    "id": "1vk9RMUobo8",
    "title": "\ud83c\udfc6 Kylian Mbapp\u00e9 el #LAIGAPOTM de octubre.",
    "date": "2026-11-28T20:20:56+00:00"
-  },
-  {
-   "channel": "Serie A",
-   "id": "LcH1eUMt35I",
-   "title": "WHAT A DAY FOR BOBCEK \ud83e\udd29",
-   "date": "2026-11-28T20:15:13+00:00"
   }
  ],
  "fixtures": [
@@ -1105,11 +1105,11 @@
    "date": "2026-11-28T19:45Z",
    "home": "Internazionale",
    "away": "Genoa",
-   "hs": "3",
+   "hs": "4",
    "as": "0",
-   "live": true,
-   "state": "in",
-   "clock": "55'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+2'",
    "venue": "San Siro",
    "usa": [
     "Paramount+"
@@ -1125,11 +1125,11 @@
    "date": "2026-11-28T19:45Z",
    "home": "Le Havre AC",
    "away": "Strasbourg",
-   "hs": "0",
-   "as": "1",
-   "live": true,
-   "state": "in",
-   "clock": "49'",
+   "hs": "1",
+   "as": "3",
+   "live": false,
+   "state": "post",
+   "clock": "90'+7'",
    "venue": "Stade Oc\u00e9ane",
    "usa": [],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
@@ -1143,11 +1143,11 @@
    "date": "2026-11-28T19:45Z",
    "home": "Le Mans",
    "away": "Lille",
-   "hs": "1",
-   "as": "0",
-   "live": true,
-   "state": "in",
-   "clock": "58'",
+   "hs": "2",
+   "as": "1",
+   "live": false,
+   "state": "post",
+   "clock": "90'+7'",
    "venue": "Stade Marie-Marvingt",
    "usa": [],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
@@ -1161,11 +1161,11 @@
    "date": "2026-11-28T19:45Z",
    "home": "Nice",
    "away": "Troyes",
-   "hs": "2",
+   "hs": "4",
    "as": "1",
-   "live": true,
-   "state": "in",
-   "clock": "59'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+7'",
    "venue": "Allianz Riviera",
    "usa": [],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
@@ -1179,11 +1179,11 @@
    "date": "2026-11-28T19:45Z",
    "home": "Paris Saint-Germain",
    "away": "Lorient",
-   "hs": "1",
+   "hs": "2",
    "as": "0",
-   "live": true,
-   "state": "in",
-   "clock": "58'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+3'",
    "venue": "Parc des Princes",
    "usa": [],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
@@ -1197,11 +1197,11 @@
    "date": "2026-11-28T20:00Z",
    "home": "Real Madrid",
    "away": "Alav\u00e9s",
-   "hs": "0",
-   "as": "1",
-   "live": true,
-   "state": "in",
-   "clock": "45'+1'",
+   "hs": "1",
+   "as": "2",
+   "live": false,
+   "state": "post",
+   "clock": "90'+6'",
    "venue": "Santiago Bernab\u00e9u",
    "usa": [
     "ESPN Deportes",
@@ -3377,11 +3377,11 @@
       "rank": "3",
       "team": "Real Madrid",
       "short": "Real Madrid",
-      "p": "13",
+      "p": "14",
       "w": "11",
       "d": "0",
-      "l": "2",
-      "gd": "+22",
+      "l": "3",
+      "gd": "+21",
       "pts": "33",
       "zone": "#81D6AC",
       "zone_name": "Champions League"
@@ -3445,6 +3445,20 @@
      {
       "group": "",
       "rank": "8",
+      "team": "Alav\u00e9s",
+      "short": "Alav\u00e9s",
+      "p": "14",
+      "w": "5",
+      "d": "4",
+      "l": "5",
+      "gd": "+1",
+      "pts": "19",
+      "zone": "",
+      "zone_name": ""
+     },
+     {
+      "group": "",
+      "rank": "9",
       "team": "Sevilla",
       "short": "Sevilla",
       "p": "13",
@@ -3453,20 +3467,6 @@
       "l": "4",
       "gd": "-2",
       "pts": "19",
-      "zone": "",
-      "zone_name": ""
-     },
-     {
-      "group": "",
-      "rank": "9",
-      "team": "Alav\u00e9s",
-      "short": "Alav\u00e9s",
-      "p": "13",
-      "w": "4",
-      "d": "4",
-      "l": "5",
-      "gd": "0",
-      "pts": "16",
       "zone": "",
       "zone_name": ""
      },
@@ -3744,6 +3744,20 @@
      {
       "group": "",
       "rank": "2",
+      "team": "Internazionale",
+      "short": "Inter Milan",
+      "p": "13",
+      "w": "10",
+      "d": "2",
+      "l": "1",
+      "gd": "+19",
+      "pts": "32",
+      "zone": "#81D6AC",
+      "zone_name": "Champions League"
+     },
+     {
+      "group": "",
+      "rank": "3",
       "team": "AS Roma",
       "short": "AS Roma",
       "p": "12",
@@ -3752,20 +3766,6 @@
       "l": "0",
       "gd": "+25",
       "pts": "30",
-      "zone": "#81D6AC",
-      "zone_name": "Champions League"
-     },
-     {
-      "group": "",
-      "rank": "3",
-      "team": "Internazionale",
-      "short": "Inter Milan",
-      "p": "12",
-      "w": "9",
-      "d": "2",
-      "l": "1",
-      "gd": "+15",
-      "pts": "29",
       "zone": "#81D6AC",
       "zone_name": "Champions League"
      },
@@ -3856,13 +3856,13 @@
      {
       "group": "",
       "rank": "10",
-      "team": "Genoa",
-      "short": "Genoa",
+      "team": "Cagliari",
+      "short": "Cagliari",
       "p": "12",
       "w": "5",
       "d": "1",
       "l": "6",
-      "gd": "-3",
+      "gd": "-7",
       "pts": "16",
       "zone": "",
       "zone_name": ""
@@ -3870,12 +3870,12 @@
      {
       "group": "",
       "rank": "11",
-      "team": "Cagliari",
-      "short": "Cagliari",
-      "p": "12",
+      "team": "Genoa",
+      "short": "Genoa",
+      "p": "13",
       "w": "5",
       "d": "1",
-      "l": "6",
+      "l": "7",
       "gd": "-7",
       "pts": "16",
       "zone": "",
@@ -4470,12 +4470,12 @@
       "rank": "1",
       "team": "Paris Saint-Germain",
       "short": "PSG",
-      "p": "11",
-      "w": "8",
+      "p": "12",
+      "w": "9",
       "d": "2",
       "l": "1",
-      "gd": "+13",
-      "pts": "26",
+      "gd": "+15",
+      "pts": "29",
       "zone": "#81D6AC",
       "zone_name": "Champions League"
      },
@@ -4512,11 +4512,11 @@
       "rank": "4",
       "team": "Lille",
       "short": "Lille",
-      "p": "11",
+      "p": "12",
       "w": "6",
       "d": "3",
-      "l": "2",
-      "gd": "+6",
+      "l": "3",
+      "gd": "+5",
       "pts": "21",
       "zone": "#B5E7CE",
       "zone_name": "Champions League qualifying"
@@ -4538,6 +4538,20 @@
      {
       "group": "",
       "rank": "6",
+      "team": "Nice",
+      "short": "Nice",
+      "p": "12",
+      "w": "6",
+      "d": "2",
+      "l": "4",
+      "gd": "+5",
+      "pts": "20",
+      "zone": "#B2BFD0",
+      "zone_name": "Europa League"
+     },
+     {
+      "group": "",
+      "rank": "7",
       "team": "Marseille",
       "short": "Marseille",
       "p": "11",
@@ -4547,11 +4561,11 @@
       "gd": "+7",
       "pts": "18",
       "zone": "#B2BFD0",
-      "zone_name": "Europa League"
+      "zone_name": "Conference League qualifying"
      },
      {
       "group": "",
-      "rank": "7",
+      "rank": "8",
       "team": "Lens",
       "short": "Lens",
       "p": "12",
@@ -4559,20 +4573,6 @@
       "d": "2",
       "l": "5",
       "gd": "+5",
-      "pts": "17",
-      "zone": "#B2BFD0",
-      "zone_name": "Conference League qualifying"
-     },
-     {
-      "group": "",
-      "rank": "8",
-      "team": "Nice",
-      "short": "Nice",
-      "p": "11",
-      "w": "5",
-      "d": "2",
-      "l": "4",
-      "gd": "+2",
       "pts": "17",
       "zone": "",
       "zone_name": ""
@@ -4610,11 +4610,11 @@
       "rank": "11",
       "team": "Lorient",
       "short": "Lorient",
-      "p": "11",
+      "p": "12",
       "w": "4",
       "d": "4",
-      "l": "3",
-      "gd": "+1",
+      "l": "4",
+      "gd": "-1",
       "pts": "16",
       "zone": "",
       "zone_name": ""
@@ -4638,26 +4638,26 @@
       "rank": "13",
       "team": "Le Mans",
       "short": "Le Mans",
-      "p": "11",
-      "w": "2",
+      "p": "12",
+      "w": "3",
       "d": "5",
       "l": "4",
-      "gd": "-6",
-      "pts": "11",
+      "gd": "-5",
+      "pts": "14",
       "zone": "",
       "zone_name": ""
      },
      {
       "group": "",
       "rank": "14",
-      "team": "Troyes",
-      "short": "Troyes",
-      "p": "11",
-      "w": "3",
-      "d": "2",
-      "l": "6",
-      "gd": "-8",
-      "pts": "11",
+      "team": "Strasbourg",
+      "short": "Strasbourg",
+      "p": "12",
+      "w": "4",
+      "d": "1",
+      "l": "7",
+      "gd": "-3",
+      "pts": "13",
       "zone": "",
       "zone_name": ""
      },
@@ -4678,14 +4678,14 @@
      {
       "group": "",
       "rank": "16",
-      "team": "Strasbourg",
-      "short": "Strasbourg",
-      "p": "11",
+      "team": "Troyes",
+      "short": "Troyes",
+      "p": "12",
       "w": "3",
-      "d": "1",
+      "d": "2",
       "l": "7",
-      "gd": "-5",
-      "pts": "10",
+      "gd": "-11",
+      "pts": "11",
       "zone": "#FEB4B5",
       "zone_name": "Relegation playoff"
      },
@@ -4708,11 +4708,11 @@
       "rank": "18",
       "team": "Le Havre AC",
       "short": "Le Havre AC",
-      "p": "11",
+      "p": "12",
       "w": "0",
       "d": "2",
-      "l": "9",
-      "gd": "-15",
+      "l": "10",
+      "gd": "-17",
       "pts": "2",
       "zone": "#FF7F84",
       "zone_name": "Relegation"
@@ -6019,18 +6019,18 @@
    },
    {
     "l": "esp",
-    "name": "Sevilla",
-    "short": "Sevilla",
-    "keys": [
-     "sevilla"
-    ]
-   },
-   {
-    "l": "esp",
     "name": "Alav\u00e9s",
     "short": "Alav\u00e9s",
     "keys": [
      "alaves"
+    ]
+   },
+   {
+    "l": "esp",
+    "name": "Sevilla",
+    "short": "Sevilla",
+    "keys": [
+     "sevilla"
     ]
    },
    {
@@ -6133,20 +6133,20 @@
    },
    {
     "l": "ita",
-    "name": "AS Roma",
-    "short": "AS Roma",
-    "keys": [
-     "as roma"
-    ]
-   },
-   {
-    "l": "ita",
     "name": "Internazionale",
     "short": "Inter Milan",
     "keys": [
      "inter",
      "inter milan",
      "internazionale"
+    ]
+   },
+   {
+    "l": "ita",
+    "name": "AS Roma",
+    "short": "AS Roma",
+    "keys": [
+     "as roma"
     ]
    },
    {
@@ -6201,18 +6201,18 @@
    },
    {
     "l": "ita",
-    "name": "Genoa",
-    "short": "Genoa",
-    "keys": [
-     "genoa"
-    ]
-   },
-   {
-    "l": "ita",
     "name": "Cagliari",
     "short": "Cagliari",
     "keys": [
      "cagliari"
+    ]
+   },
+   {
+    "l": "ita",
+    "name": "Genoa",
+    "short": "Genoa",
+    "keys": [
+     "genoa"
     ]
    },
    {
@@ -6498,6 +6498,14 @@
    },
    {
     "l": "fra",
+    "name": "Nice",
+    "short": "Nice",
+    "keys": [
+     "nice"
+    ]
+   },
+   {
+    "l": "fra",
     "name": "Marseille",
     "short": "Marseille",
     "keys": [
@@ -6511,14 +6519,6 @@
     "short": "Lens",
     "keys": [
      "lens"
-    ]
-   },
-   {
-    "l": "fra",
-    "name": "Nice",
-    "short": "Nice",
-    "keys": [
-     "nice"
     ]
    },
    {
@@ -6565,10 +6565,10 @@
    },
    {
     "l": "fra",
-    "name": "Troyes",
-    "short": "Troyes",
+    "name": "Strasbourg",
+    "short": "Strasbourg",
     "keys": [
-     "troyes"
+     "strasbourg"
     ]
    },
    {
@@ -6582,10 +6582,10 @@
    },
    {
     "l": "fra",
-    "name": "Strasbourg",
-    "short": "Strasbourg",
+    "name": "Troyes",
+    "short": "Troyes",
     "keys": [
-     "strasbourg"
+     "troyes"
     ]
    },
    {
@@ -13524,11 +13524,11 @@
    "date": "2026-11-28T19:45Z",
    "home": "Internazionale",
    "away": "Genoa",
-   "hs": "3",
+   "hs": "4",
    "as": "0",
-   "live": true,
-   "state": "in",
-   "clock": "55'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+2'",
    "venue": "San Siro",
    "usa": [
     "Paramount+"
@@ -13544,11 +13544,11 @@
    "date": "2026-11-28T19:45Z",
    "home": "Le Havre AC",
    "away": "Strasbourg",
-   "hs": "0",
-   "as": "1",
-   "live": true,
-   "state": "in",
-   "clock": "49'",
+   "hs": "1",
+   "as": "3",
+   "live": false,
+   "state": "post",
+   "clock": "90'+7'",
    "venue": "Stade Oc\u00e9ane",
    "usa": [],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
@@ -13562,11 +13562,11 @@
    "date": "2026-11-28T19:45Z",
    "home": "Le Mans",
    "away": "Lille",
-   "hs": "1",
-   "as": "0",
-   "live": true,
-   "state": "in",
-   "clock": "58'",
+   "hs": "2",
+   "as": "1",
+   "live": false,
+   "state": "post",
+   "clock": "90'+7'",
    "venue": "Stade Marie-Marvingt",
    "usa": [],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
@@ -13580,11 +13580,11 @@
    "date": "2026-11-28T19:45Z",
    "home": "Nice",
    "away": "Troyes",
-   "hs": "2",
+   "hs": "4",
    "as": "1",
-   "live": true,
-   "state": "in",
-   "clock": "59'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+7'",
    "venue": "Allianz Riviera",
    "usa": [],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
@@ -13598,11 +13598,11 @@
    "date": "2026-11-28T19:45Z",
    "home": "Paris Saint-Germain",
    "away": "Lorient",
-   "hs": "1",
+   "hs": "2",
    "as": "0",
-   "live": true,
-   "state": "in",
-   "clock": "58'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+3'",
    "venue": "Parc des Princes",
    "usa": [],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
@@ -13616,11 +13616,11 @@
    "date": "2026-11-28T20:00Z",
    "home": "Real Madrid",
    "away": "Alav\u00e9s",
-   "hs": "0",
-   "as": "1",
-   "live": true,
-   "state": "in",
-   "clock": "45'+1'",
+   "hs": "1",
+   "as": "2",
+   "live": false,
+   "state": "post",
+   "clock": "90'+6'",
    "venue": "Santiago Bernab\u00e9u",
    "usa": [
     "ESPN Deportes",
