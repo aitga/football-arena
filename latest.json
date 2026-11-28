@@ -1,6 +1,22 @@
 {
  "news": [
   {
+   "source": "The Guardian",
+   "title": "Ipswich Town v Aston Villa: Premier League \u2013 live",
+   "link": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
+   "summary": "\ufe0f\u26bd\ufe0f U\ufe0fpdates from 5.30pm (GMT) kick-off at Portman Road\u26bd\ufe0f Get in touch: mail Scott about the gameIpswich kick off and immediately give the ball away. Jackson runs at their defence but is dispossessed. Lukic counters \u2026\u2026",
+   "date": "2026-11-28T18:59:45+00:00",
+   "image": "https://i.guim.co.uk/img/media/967af5ed7e3b650b68791be50630ad3a73662334/0_92_2210_1767/master/2210.jpg?width=140&quality=85&auto=format&fit=max&s=1ceff17410aef063c877f833fd0c1d3e"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "From jeers to European dreams - how Farke transformed Leeds",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+   "summary": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
+   "date": "2026-11-28T18:51:44+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dea4/live/ca62d480-eb58-11f1-9cf7-135cfa88f02c.png"
+  },
+  {
    "source": "BBC Sport",
    "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
    "link": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
@@ -15,14 +31,6 @@
    "summary": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play.",
    "date": "2026-11-28T17:45:10+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fe0/live/e7a72d00-eb50-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Ipswich Town v Aston Villa: Premier League \u2013 live",
-   "link": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
-   "summary": "\ufe0f\u26bd\ufe0f U\ufe0fpdates from 5.30pm (GMT) kick-off at Portman Road\u26bd\ufe0f Get in touch: mail Scott about the gameIpswich kick off and immediately give the ball away. Jackson runs at their defence but is dispossessed. Lukic counters \u2026\u2026",
-   "date": "2026-11-28T17:43:41+00:00",
-   "image": "https://i.guim.co.uk/img/media/1df38673bff640828b1662589b5343ccc0fd4b90/80_0_3941_3155/master/3941.jpg?width=140&quality=85&auto=format&fit=max&s=533dee96a9d697e003a204aa031b8a5b"
   },
   {
    "source": "BBC Sport",
@@ -52,7 +60,7 @@
    "source": "The Guardian",
    "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern\u2019s bad week",
    "link": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
-   "summary": "Munich captain sent off in 0-0 at HamburgSchalke shattered in record 8-1 defeat by PaderbornBayern Munich were held to a scoreless draw away at Hamburg in the Bundesliga on Saturday, with their captain Joshua Kimmich\u2026",
+   "summary": "Munich captain sent off in 0-0 at HamburgSchalke shattered in record 8-1 defeat by PaderbornBayern Munich were held to a scoreless draw away at Hamburg in the Bundesliga on Saturday, with their captain, Joshua Kimmich,\u2026",
    "date": "2026-11-28T17:12:21+00:00",
    "image": "https://i.guim.co.uk/img/media/3e01796247d35372e5ee50417fc58e2df7505ec2/370_5_1064_851/master/1064.jpg?width=140&quality=85&auto=format&fit=max&s=34721f0f800f575493890911bf1fbfd1"
   },
@@ -71,18 +79,26 @@
    "summary": "Utter despair for Mauricio Pochettino\u2019s new Manchester United project; sheer deserving delight for Brentford who ended an 89-year wait to win here.Keith Andrews\u2019 team made this fine history for the club because they\u2026",
    "date": "2026-11-28T17:03:40+00:00",
    "image": "https://i.guim.co.uk/img/media/64adb25703d22000b4f33f6855b3beee784ba086/209_0_3557_2848/master/3557.jpg?width=140&quality=85&auto=format&fit=max&s=b2361c9d8718f844cf3c3ede00902eb1"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
-   "link": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
-   "summary": "Leeds are becoming the poster boys of evolutionary progress in the Premier League. In their second season back in the top flight, they sit sixth after playing almost a third of their games, having made light work of a\u2026",
-   "date": "2026-11-28T16:54:51+00:00",
-   "image": "https://i.guim.co.uk/img/media/0b29e92ef8cd081db9486b4898c4ef723cbef28d/139_0_3444_2756/master/3444.jpg?width=140&quality=85&auto=format&fit=max&s=8be704037429c136f5e4915d3c4f284b"
   }
  ],
  "news_all": [
   {
+   "source": "The Guardian",
+   "title": "Ipswich Town v Aston Villa: Premier League \u2013 live",
+   "link": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
+   "summary": "\ufe0f\u26bd\ufe0f U\ufe0fpdates from 5.30pm (GMT) kick-off at Portman Road\u26bd\ufe0f Get in touch: mail Scott about the gameIpswich kick off and immediately give the ball away. Jackson runs at their defence but is dispossessed. Lukic counters \u2026\u2026",
+   "date": "2026-11-28T18:59:45+00:00",
+   "image": "https://i.guim.co.uk/img/media/967af5ed7e3b650b68791be50630ad3a73662334/0_92_2210_1767/master/2210.jpg?width=140&quality=85&auto=format&fit=max&s=1ceff17410aef063c877f833fd0c1d3e"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "From jeers to European dreams - how Farke transformed Leeds",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+   "summary": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
+   "date": "2026-11-28T18:51:44+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dea4/live/ca62d480-eb58-11f1-9cf7-135cfa88f02c.png"
+  },
+  {
    "source": "BBC Sport",
    "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
    "link": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
@@ -97,14 +113,6 @@
    "summary": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play.",
    "date": "2026-11-28T17:45:10+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fe0/live/e7a72d00-eb50-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Ipswich Town v Aston Villa: Premier League \u2013 live",
-   "link": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
-   "summary": "\ufe0f\u26bd\ufe0f U\ufe0fpdates from 5.30pm (GMT) kick-off at Portman Road\u26bd\ufe0f Get in touch: mail Scott about the gameIpswich kick off and immediately give the ball away. Jackson runs at their defence but is dispossessed. Lukic counters \u2026\u2026",
-   "date": "2026-11-28T17:43:41+00:00",
-   "image": "https://i.guim.co.uk/img/media/1df38673bff640828b1662589b5343ccc0fd4b90/80_0_3941_3155/master/3941.jpg?width=140&quality=85&auto=format&fit=max&s=533dee96a9d697e003a204aa031b8a5b"
   },
   {
    "source": "BBC Sport",
@@ -134,7 +142,7 @@
    "source": "The Guardian",
    "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern\u2019s bad week",
    "link": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
-   "summary": "Munich captain sent off in 0-0 at HamburgSchalke shattered in record 8-1 defeat by PaderbornBayern Munich were held to a scoreless draw away at Hamburg in the Bundesliga on Saturday, with their captain Joshua Kimmich\u2026",
+   "summary": "Munich captain sent off in 0-0 at HamburgSchalke shattered in record 8-1 defeat by PaderbornBayern Munich were held to a scoreless draw away at Hamburg in the Bundesliga on Saturday, with their captain, Joshua Kimmich,\u2026",
    "date": "2026-11-28T17:12:21+00:00",
    "image": "https://i.guim.co.uk/img/media/3e01796247d35372e5ee50417fc58e2df7505ec2/370_5_1064_851/master/1064.jpg?width=140&quality=85&auto=format&fit=max&s=34721f0f800f575493890911bf1fbfd1"
   },
@@ -158,7 +166,7 @@
    "source": "The Guardian",
    "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
    "link": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
-   "summary": "Leeds are becoming the poster boys of evolutionary progress in the Premier League. In their second season back in the top flight, they sit sixth after playing almost a third of their games, having made light work of a\u2026",
+   "summary": "Leeds are becoming the poster boys of evolutionary progress in the Premier League. In their second season back in the top flight, they sit sixth after almost a third of the season, having made light work of a meek\u2026",
    "date": "2026-11-28T16:54:51+00:00",
    "image": "https://i.guim.co.uk/img/media/0b29e92ef8cd081db9486b4898c4ef723cbef28d/139_0_3444_2756/master/3444.jpg?width=140&quality=85&auto=format&fit=max&s=8be704037429c136f5e4915d3c4f284b"
   },
@@ -403,6 +411,14 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e62d/live/61999920-ea77-11f1-a828-d384c0290f6b.jpg"
   },
   {
+   "source": "BBC Sport",
+   "title": "Spurs' Savio to miss festive fixtures after injury setback",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw4gnm4p3zxlo?at_medium=RSS&at_campaign=rss",
+   "summary": "Tottenham winger Savio will miss the club's Christmas fixtures with injury and could be out for up to 80 days, manager Roberto de Zerbi confirms.",
+   "date": "2026-11-27T16:05:30+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9de/live/6b9252d0-ea79-11f1-9888-1b7e4a7a7390.jpg"
+  },
+  {
    "source": "The Guardian",
    "title": "Ren\u00e9e Slegers leaves job as Arsenal Women\u2019s coach after dismal run of results",
    "link": "https://www.theguardian.com/football/2026/nov/27/renee-slegers-leaves-arsenal-women-head-coach",
@@ -545,25 +561,33 @@
    "summary": "Jose Mourinho called Real Madrid's Jude Bellingham \"the best midfielder in the world\", but where would you rank him?",
    "date": "2026-11-25T16:46:36+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a9f/live/a0a1a1c0-e8e8-11f1-8808-1d4222955d7e.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Football Daily | Manchester City get that empty feeling as they fail to win again",
-   "link": "https://www.theguardian.com/football/2026/nov/25/manchester-city-empty-feeling-football-daily-newsletter",
-   "summary": "Sign up now! Sign up now! Sign up now? Sign up now!Early in the second half of Tuesday night\u2019s National League South match between Torquay United and Chesham, play was briefly suspended due to an ear-splitting din\u2026",
-   "date": "2026-11-25T15:13:01+00:00",
-   "image": "https://i.guim.co.uk/img/media/3fc6bfc443e98b86522aa0f8ae8b3529af0c7f26/1160_203_4603_3683/master/4603.jpg?width=140&quality=85&auto=format&fit=max&s=dd76eb4dd3a991cdb94e0f0fa0617364"
-  },
-  {
-   "source": "The Guardian",
-   "title": "\u2018It threw me off my bowling a bit\u2019: Isobel Goodwin living dream after England callup",
-   "link": "https://www.theguardian.com/football/2026/nov/25/isobel-goodwin-england-callup-london-city-lionesses-bowling",
-   "summary": "London City striker, who was playing tenpin bowling when Wiegman called, says her journey has not been easyNot many phone calls are important enough to justify Isobel Goodwin missing her turn in a game of tenpin\u2026",
-   "date": "2026-11-25T12:24:49+00:00",
-   "image": "https://i.guim.co.uk/img/media/eea8068cb17dd4af829234f4889c968aa7011b38/513_0_6658_5328/master/6658.jpg?width=140&quality=85&auto=format&fit=max&s=c405fe0c00ff7f63522fad36b09e0eee"
   }
  ],
  "videos": [
+  {
+   "channel": "beIN SPORTS",
+   "id": "ThyWwZAPBaE",
+   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0627\u0644\u0632\u0645\u0627\u0644\u0643 \u0648\u0627\u0644\u0646\u0627\u062f\u064a \u0627\u0644\u0625\u0641\u0631\u064a\u0642\u064a | \u062f\u0648\u0631\u064a \u0623\u0628\u0637\u0627\u0644 \u0625\u0641\u0631\u064a\u0642\u064a\u0627 - \u0627\u0644\u062c\u0648\u0644\u0629 \u0627\u0644\u0623\u0648\u0644\u0649",
+   "date": "2026-11-28T19:00:05+00:00"
+  },
+  {
+   "channel": "beIN SPORTS",
+   "id": "4MEjbdn-CFI",
+   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0628\u064a\u0631\u0627\u0645\u064a\u062f\u0632 \u0648\u0627\u0644\u0645\u063a\u0631\u0628 \u0627\u0644\u0641\u0627\u0633\u064a | \u062f\u0648\u0631\u064a \u0623\u0628\u0637\u0627\u0644 \u0625\u0641\u0631\u064a\u0642\u064a\u0627 - \u0627\u0644\u062c\u0648\u0644\u0629 \u0627\u0644\u0623\u0648\u0644\u0649",
+   "date": "2026-11-28T18:32:51+00:00"
+  },
+  {
+   "channel": "FIFA",
+   "id": "t_Zb5-b4cOM",
+   "title": "Kane Keeps England Alive | Congo DR Bow Out | 2026 World Cup EXTENDED HIGHLIGHTS",
+   "date": "2026-11-28T18:30:28+00:00"
+  },
+  {
+   "channel": "FIFA",
+   "id": "hJKkoZFxg_4",
+   "title": "Chinese Taipei vs South Africa Highlights | FIFA Women's World Cup Brazil 2027\u2122 Play-Off Tournament",
+   "date": "2026-11-28T18:18:49+00:00"
+  },
   {
    "channel": "beIN SPORTS",
    "id": "gWVN1AhMnE0",
@@ -649,28 +673,28 @@
    "date": "2026-11-27T18:41:01+00:00"
   },
   {
-   "channel": "FIFA",
-   "id": "lZuAMc_RiwQ",
-   "title": "Montenegro v Chile | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-   "date": "2026-11-27T18:15:09+00:00"
+   "channel": "LaLiga",
+   "id": "oCraQr2peKw",
+   "title": "BUBA SANGAR\u00c9. \ud83d\udc9a",
+   "date": "2026-11-28T18:52:41+00:00"
   },
   {
-   "channel": "FIFA",
-   "id": "JAc58y50MT0",
-   "title": "Algeria v Dominican Republic | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-   "date": "2026-11-27T18:00:00+00:00"
+   "channel": "LaLiga",
+   "id": "lkFt69maqbw",
+   "title": "\ud83d\udd77\ufe0f",
+   "date": "2026-11-28T18:20:16+00:00"
   },
   {
-   "channel": "Premier League",
-   "id": "lUb0uvCJ-9c",
-   "title": "The Brilliance Behind Solanke's Goal \u2728",
-   "date": "2026-11-27T14:01:09+00:00"
+   "channel": "LaLiga",
+   "id": "SdvZOo3APRc",
+   "title": "M\u00c1LAGA CF vs ATHLETIC CLUB | RUEDA DE PRENSA",
+   "date": "2026-11-28T18:18:10+00:00"
   },
   {
-   "channel": "Serie A",
-   "id": "KWTioY9rZ4k",
-   "title": "COMO-JUVENTUS 2-0 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
-   "date": "2026-11-27T10:00:32+00:00"
+   "channel": "LaLiga",
+   "id": "8-7Etq-FWGk",
+   "title": "\ud83d\udc9a\u26bd",
+   "date": "2026-11-28T18:03:42+00:00"
   },
   {
    "channel": "LaLiga",
@@ -683,30 +707,6 @@
    "id": "YLvI_D5dtd8",
    "title": "\ud835\uddde\ud835\uddd4\ud835\udde1\ud835\uddda-\ud835\udddc\ud835\udde1 \ud835\udddf\ud835\uddd8\ud835\uddd8. \ud83c\uddf0\ud83c\uddf7",
    "date": "2026-11-28T17:46:52+00:00"
-  },
-  {
-   "channel": "Bundesliga",
-   "id": "41PY96Trgag",
-   "title": "1. FSV Mainz 05 vs. 1. FC Union Berlin | Matchday 11 - Bundesliga 2026/27",
-   "date": "2026-11-28T17:33:34+00:00"
-  },
-  {
-   "channel": "Bundesliga",
-   "id": "D7pbtP74xGw",
-   "title": "1. FC K\u00f6ln vs. SV Elversberg | Matchday 11 - Bundesliga 2026/27",
-   "date": "2026-11-28T17:32:44+00:00"
-  },
-  {
-   "channel": "UEFA",
-   "id": "PO7n9gl974g",
-   "title": "Ajax \ud83e\udd2f\ud83e\udd2f\ud83e\udd2f",
-   "date": "2026-11-28T17:30:21+00:00"
-  },
-  {
-   "channel": "Bundesliga",
-   "id": "hhDLnSI7af8",
-   "title": "SC Paderborn 07 vs. FC Schalke 04 | Matchday 11 - Bundesliga 2026/27",
-   "date": "2026-11-28T17:19:53+00:00"
   }
  ],
  "fixtures": [
@@ -1004,10 +1004,10 @@
    "home": "Angers",
    "away": "Lens",
    "hs": "2",
-   "as": "4",
-   "live": true,
-   "state": "in",
-   "clock": "81'",
+   "as": "5",
+   "live": false,
+   "state": "post",
+   "clock": "90'+5'",
    "venue": "Stade Raymond Kopa",
    "usa": [
     "beIn Sports"
@@ -1023,11 +1023,11 @@
    "date": "2026-11-28T17:00Z",
    "home": "Torino",
    "away": "Lazio",
-   "hs": "0",
+   "hs": "1",
    "as": "2",
-   "live": true,
-   "state": "in",
-   "clock": "45'+3'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+5'",
    "venue": "Stadio Olimpico Grande Torino",
    "usa": [
     "Paramount+"
@@ -1043,11 +1043,11 @@
    "date": "2026-11-28T17:30Z",
    "home": "Ipswich Town",
    "away": "Aston Villa",
-   "hs": "1",
-   "as": "1",
+   "hs": "2",
+   "as": "2",
    "live": true,
    "state": "in",
-   "clock": "27'",
+   "clock": "82'",
    "venue": "Portman Road",
    "usa": [
     "Tele",
@@ -1064,11 +1064,11 @@
    "date": "2026-11-28T17:30Z",
    "home": "Elche",
    "away": "Atl\u00e9tico Madrid",
-   "hs": "0",
-   "as": "2",
+   "hs": "2",
+   "as": "3",
    "live": true,
    "state": "in",
-   "clock": "26'",
+   "clock": "79'",
    "venue": "Estadio Mart\u00ednez Valero",
    "usa": [
     "ESPN Deportes",
@@ -1085,11 +1085,11 @@
    "date": "2026-11-28T17:30Z",
    "home": "VfB Stuttgart",
    "away": "Eintracht Frankfurt",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "2",
    "live": true,
    "state": "in",
-   "clock": "27'",
+   "clock": "78'",
    "venue": "MHPArena",
    "usa": [
     "Fandango"
@@ -3732,12 +3732,12 @@
       "rank": "1",
       "team": "Lazio",
       "short": "Lazio",
-      "p": "12",
-      "w": "10",
+      "p": "13",
+      "w": "11",
       "d": "2",
       "l": "0",
-      "gd": "+19",
-      "pts": "32",
+      "gd": "+20",
+      "pts": "35",
       "zone": "#81D6AC",
       "zone_name": "Champions League"
      },
@@ -3900,11 +3900,11 @@
       "rank": "13",
       "team": "Torino",
       "short": "Torino",
-      "p": "12",
+      "p": "13",
       "w": "4",
       "d": "2",
-      "l": "6",
-      "gd": "-3",
+      "l": "7",
+      "gd": "-4",
       "pts": "14",
       "zone": "",
       "zone_name": ""
@@ -4552,6 +4552,20 @@
      {
       "group": "",
       "rank": "7",
+      "team": "Lens",
+      "short": "Lens",
+      "p": "12",
+      "w": "5",
+      "d": "2",
+      "l": "5",
+      "gd": "+5",
+      "pts": "17",
+      "zone": "#B2BFD0",
+      "zone_name": "Conference League qualifying"
+     },
+     {
+      "group": "",
+      "rank": "8",
       "team": "Nice",
       "short": "Nice",
       "p": "11",
@@ -4560,12 +4574,12 @@
       "l": "4",
       "gd": "+2",
       "pts": "17",
-      "zone": "#B2BFD0",
-      "zone_name": "Conference League qualifying"
+      "zone": "",
+      "zone_name": ""
      },
      {
       "group": "",
-      "rank": "8",
+      "rank": "9",
       "team": "AS Monaco",
       "short": "Monaco",
       "p": "11",
@@ -4579,7 +4593,7 @@
      },
      {
       "group": "",
-      "rank": "9",
+      "rank": "10",
       "team": "Stade Rennais",
       "short": "Rennes",
       "p": "11",
@@ -4593,7 +4607,7 @@
      },
      {
       "group": "",
-      "rank": "10",
+      "rank": "11",
       "team": "Lorient",
       "short": "Lorient",
       "p": "11",
@@ -4602,20 +4616,6 @@
       "l": "3",
       "gd": "+1",
       "pts": "16",
-      "zone": "",
-      "zone_name": ""
-     },
-     {
-      "group": "",
-      "rank": "11",
-      "team": "Lens",
-      "short": "Lens",
-      "p": "11",
-      "w": "4",
-      "d": "2",
-      "l": "5",
-      "gd": "+2",
-      "pts": "14",
       "zone": "",
       "zone_name": ""
      },
@@ -4694,11 +4694,11 @@
       "rank": "17",
       "team": "Angers",
       "short": "Angers",
-      "p": "11",
+      "p": "12",
       "w": "2",
       "d": "2",
-      "l": "7",
-      "gd": "-14",
+      "l": "8",
+      "gd": "-17",
       "pts": "8",
       "zone": "#FF7F84",
       "zone_name": "Relegation"
@@ -6507,6 +6507,14 @@
    },
    {
     "l": "fra",
+    "name": "Lens",
+    "short": "Lens",
+    "keys": [
+     "lens"
+    ]
+   },
+   {
+    "l": "fra",
     "name": "Nice",
     "short": "Nice",
     "keys": [
@@ -6537,14 +6545,6 @@
     "short": "Lorient",
     "keys": [
      "lorient"
-    ]
-   },
-   {
-    "l": "fra",
-    "name": "Lens",
-    "short": "Lens",
-    "keys": [
-     "lens"
     ]
    },
    {
@@ -13423,10 +13423,10 @@
    "home": "Angers",
    "away": "Lens",
    "hs": "2",
-   "as": "4",
-   "live": true,
-   "state": "in",
-   "clock": "81'",
+   "as": "5",
+   "live": false,
+   "state": "post",
+   "clock": "90'+5'",
    "venue": "Stade Raymond Kopa",
    "usa": [
     "beIn Sports"
@@ -13442,11 +13442,11 @@
    "date": "2026-11-28T17:00Z",
    "home": "Torino",
    "away": "Lazio",
-   "hs": "0",
+   "hs": "1",
    "as": "2",
-   "live": true,
-   "state": "in",
-   "clock": "45'+3'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+5'",
    "venue": "Stadio Olimpico Grande Torino",
    "usa": [
     "Paramount+"
@@ -13462,11 +13462,11 @@
    "date": "2026-11-28T17:30Z",
    "home": "Ipswich Town",
    "away": "Aston Villa",
-   "hs": "1",
-   "as": "1",
+   "hs": "2",
+   "as": "2",
    "live": true,
    "state": "in",
-   "clock": "27'",
+   "clock": "82'",
    "venue": "Portman Road",
    "usa": [
     "Tele",
@@ -13483,11 +13483,11 @@
    "date": "2026-11-28T17:30Z",
    "home": "Elche",
    "away": "Atl\u00e9tico Madrid",
-   "hs": "0",
-   "as": "2",
+   "hs": "2",
+   "as": "3",
    "live": true,
    "state": "in",
-   "clock": "26'",
+   "clock": "79'",
    "venue": "Estadio Mart\u00ednez Valero",
    "usa": [
     "ESPN Deportes",
@@ -13504,11 +13504,11 @@
    "date": "2026-11-28T17:30Z",
    "home": "VfB Stuttgart",
    "away": "Eintracht Frankfurt",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "2",
    "live": true,
    "state": "in",
-   "clock": "27'",
+   "clock": "78'",
    "venue": "MHPArena",
    "usa": [
     "Fandango"
