@@ -2,6 +2,38 @@
  "news": [
   {
    "source": "BBC Sport",
+   "title": "109-year-old Sirius win Swedish title for first time on dramatic final day",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo?at_medium=RSS&at_campaign=rss",
+   "summary": "Swedish club Sirius win the country's top flight league, Allsvenskan, for the first time in their 119-year history.",
+   "date": "2026-11-29T21:46:15+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eef/live/b455e730-ec30-11f1-8af5-9744093ca9e9.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Who has made Troy's Premier League team of the week?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
+   "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "date": "2026-11-29T21:32:07+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddc7/live/5308b390-ec3f-11f1-99b6-a35a62fa4264.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Watch highlights as Hearts beat Celtic in Scottish Premiership",
+   "link": "https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo?at_medium=RSS&at_campaign=rss",
+   "summary": "Watch highlights as Heart of Midlothian defeat Celtic 3-1 to move into third place in the Scottish Premiership, with the visitors left trailing leaders Rangers by two points.",
+   "date": "2026-11-29T21:20:47+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dff/live/1856ea00-ec3f-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+   "summary": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.",
+   "date": "2026-11-29T21:16:24+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/530b/live/cda33060-ec32-11f1-8af5-9744093ca9e9.png"
+  },
+  {
+   "source": "BBC Sport",
    "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
    "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
    "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
@@ -47,41 +79,41 @@
    "summary": "Everton fight back after Dominik Szoboszlai gives Liverpool an early lead, putting on an impressive display at the Hill Dickinson Stadium to claim a well-earned point in another Merseyside derby spectacle.",
    "date": "2026-11-29T20:00:29+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98e0/live/b84ef8b0-ec2e-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Arsenal and Man City play out controversy-filled draw",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
-   "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
-   "date": "2026-11-29T20:00:10+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b9/live/0fd39010-ec2e-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Maddison stars in Spurs victory over 10-man Sunderland",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
-   "summary": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's straight red card.",
-   "date": "2026-11-29T20:00:07+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b18/live/12373020-ec0e-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Bournemouth continue incredible run with win at Fulham",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=RSS&at_campaign=rss",
-   "summary": "Bournemouth extend their Premier League win streak to six games following tight affair against Fulham, with substitute Justin Kluivert scoring the winner before seeing red.",
-   "date": "2026-11-29T20:00:05+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f437/live/57765240-ec10-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Hull hold off late Palace push for back-to-back wins",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=RSS&at_campaign=rss",
-   "summary": "Hull City survive a late scare from Crystal Palace to earn back-to-back league wins and spoil Thomas Frank's first home league game in charge.",
-   "date": "2026-11-29T20:00:02+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11b9/live/7ec3ecf0-ec0f-11f1-99b6-a35a62fa4264.jpg"
   }
  ],
  "news_all": [
+  {
+   "source": "BBC Sport",
+   "title": "109-year-old Sirius win Swedish title for first time on dramatic final day",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo?at_medium=RSS&at_campaign=rss",
+   "summary": "Swedish club Sirius win the country's top flight league, Allsvenskan, for the first time in their 119-year history.",
+   "date": "2026-11-29T21:46:15+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eef/live/b455e730-ec30-11f1-8af5-9744093ca9e9.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Who has made Troy's Premier League team of the week?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
+   "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+   "date": "2026-11-29T21:32:07+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddc7/live/5308b390-ec3f-11f1-99b6-a35a62fa4264.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Watch highlights as Hearts beat Celtic in Scottish Premiership",
+   "link": "https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo?at_medium=RSS&at_campaign=rss",
+   "summary": "Watch highlights as Heart of Midlothian defeat Celtic 3-1 to move into third place in the Scottish Premiership, with the visitors left trailing leaders Rangers by two points.",
+   "date": "2026-11-29T21:20:47+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dff/live/1856ea00-ec3f-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+   "summary": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.",
+   "date": "2026-11-29T21:16:24+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/530b/live/cda33060-ec32-11f1-8af5-9744093ca9e9.png"
+  },
   {
    "source": "BBC Sport",
    "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
@@ -192,7 +224,7 @@
    "link": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
    "summary": "Manchester City are not in the best position to talk about injustice. Their breaches of more than 100 of the Premier League\u2019s financial rules have seen to that. They continue to await the result of their appeal against\u2026",
    "date": "2026-11-29T18:54:34+00:00",
-   "image": "https://i.guim.co.uk/img/media/eff060b479a0a243ad9bcdbefd8a7747b0b9da6c/328_0_3600_2881/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=955edf1ba79af897cce3b68ba2db33c3"
+   "image": "https://i.guim.co.uk/img/media/eff060b479a0a243ad9bcdbefd8a7747b0b9da6c/928_450_3003_2403/master/3003.jpg?width=140&quality=85&auto=format&fit=max&s=424a4f4b3d4ade1f4eeeba6241c6be42"
   },
   {
    "source": "BBC Sport",
@@ -483,28 +515,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5624/live/19946ec0-eb5d-11f1-99b6-a35a62fa4264.jpg"
   },
   {
-   "source": "BBC Sport",
-   "title": "Ipswich and Villa extend winless runs with draw",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
-   "summary": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven.",
-   "date": "2026-11-28T20:00:03+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/544b/live/608107e0-eb61-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
    "source": "The Guardian",
    "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern\u2019s bad week",
    "link": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
    "summary": "Munich captain sent off in 0-0 draw at HamburgLazio beat Torino to maintain Serie A title chargeBayern Munich were held to a scoreless draw at Hamburg in the Bundesliga on Saturday, with their captain, Joshua Kimmich,\u2026",
    "date": "2026-11-28T19:59:41+00:00",
    "image": "https://i.guim.co.uk/img/media/3e01796247d35372e5ee50417fc58e2df7505ec2/370_5_1064_851/master/1064.jpg?width=140&quality=85&auto=format&fit=max&s=34721f0f800f575493890911bf1fbfd1"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
-   "summary": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
-   "date": "2026-11-28T19:39:15+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae77/live/3d63d8d0-eb54-11f1-99b6-a35a62fa4264.jpg"
   },
   {
    "source": "The Guardian",
@@ -545,22 +561,6 @@
    "summary": "Utter despair for Mauricio Pochettino\u2019s new Manchester United project; sheer deserving delight for Brentford who ended an 89-year wait to win here. They made this fine history because they were ruthless \u2013 Callum\u2026",
    "date": "2026-11-28T17:03:40+00:00",
    "image": "https://i.guim.co.uk/img/media/64adb25703d22000b4f33f6855b3beee784ba086/209_0_3557_2848/master/3557.jpg?width=140&quality=85&auto=format&fit=max&s=b2361c9d8718f844cf3c3ede00902eb1"
-  },
-  {
-   "source": "The Guardian",
-   "title": "J\u00f8rgen Strand Larsen: \u2018Dad and I have been best mates since I was a kid \u2013 that\u2019s not going to change\u2019",
-   "link": "https://www.theguardian.com/football/2026/nov/28/jorgen-strand-larsen-cancer-crystal-place-father-norway",
-   "summary": "Striker determined to raise prostate cancer awareness after father, who scored goals for fun at amateur level in Norway, received terminal diagnosisIt is a fresh Friday afternoon at Selhurst Park and, after posing for a\u2026",
-   "date": "2026-11-28T12:15:28+00:00",
-   "image": "https://i.guim.co.uk/img/media/3bae52b9612823b998414a14bd9edc60ad5ac927/1818_1043_2948_2358/master/2948.jpg?width=140&quality=85&auto=format&fit=max&s=2379bdfe38ca6c0775d26d6e672f62b7"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
-   "summary": "Cole Palmer's dip in form mirrors Chelsea's recent slump and his frustration was evident after his side's recent defeat against Leeds - but will he ever get back to his best?",
-   "date": "2026-11-28T11:53:00+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc45/live/56fecdd0-e8da-11f1-a3b9-79c60ec9ab33.jpg"
   }
  ],
  "videos": [
@@ -673,6 +673,18 @@
    "date": "2026-11-28T21:42:44+00:00"
   },
   {
+   "channel": "Bundesliga",
+   "id": "kGZhaDt6Gro",
+   "title": "Borussia Dortmund vs. Bayer 04 Leverkusen | Matchday 11 - Bundesliga 2026/27",
+   "date": "2026-11-29T21:40:58+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "PrU0krMn4Pg",
+   "title": "\ud83d\ude2e \u00a1Sucic cree en LA REMONTADA!",
+   "date": "2026-11-29T21:32:37+00:00"
+  },
+  {
    "channel": "LaLiga",
    "id": "UVCCKky9hKM",
    "title": "Un remate de cabeza perfecto.\ud83d\udca5",
@@ -695,18 +707,6 @@
    "id": "mykra97-1Ek",
    "title": "\u00a1Buen partido! \ud83e\udd1d",
    "date": "2026-11-29T20:15:27+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "KFlXQRo9iII",
-   "title": "\ud83d\udd34 REAL SOCIEDAD vs SEVILLA FC - PREVIA DEL PARTIDO",
-   "date": "2026-11-29T20:11:32+00:00"
-  },
-  {
-   "channel": "Bundesliga",
-   "id": "SdKn5Z_pQsg",
-   "title": "Sport-Club Freiburg vs. RB Leipzig | Matchday 11 - Bundesliga 2026/27",
-   "date": "2026-11-29T20:04:25+00:00"
   }
  ],
  "fixtures": [
@@ -1464,11 +1464,11 @@
    "date": "2026-11-29T19:45Z",
    "home": "Como",
    "away": "Juventus",
-   "hs": "1",
+   "hs": "3",
    "as": "0",
-   "live": true,
-   "state": "in",
-   "clock": "59'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+2'",
    "venue": "Giuseppe Sinigaglia",
    "usa": [
     "Paramount+"
@@ -1485,10 +1485,10 @@
    "home": "Lyon",
    "away": "AS Monaco",
    "hs": "1",
-   "as": "1",
-   "live": true,
-   "state": "in",
-   "clock": "58'",
+   "as": "3",
+   "live": false,
+   "state": "post",
+   "clock": "90'+11'",
    "venue": "Groupama Stadium",
    "usa": [
     "beIn Sports"
@@ -1504,11 +1504,11 @@
    "date": "2026-11-29T20:00Z",
    "home": "Real Sociedad",
    "away": "Sevilla",
-   "hs": "0",
-   "as": "2",
-   "live": true,
-   "state": "in",
-   "clock": "45'+2'",
+   "hs": "2",
+   "as": "4",
+   "live": false,
+   "state": "post",
+   "clock": "90'+8'",
    "venue": "Reale Arena",
    "usa": [
     "ESPN Deportes",
@@ -3182,6 +3182,20 @@
      {
       "group": "",
       "rank": "4",
+      "team": "Como",
+      "short": "Como",
+      "p": "13",
+      "w": "9",
+      "d": "2",
+      "l": "2",
+      "gd": "+13",
+      "pts": "29",
+      "zone": "#81D6AC",
+      "zone_name": "Champions League"
+     },
+     {
+      "group": "",
+      "rank": "5",
       "team": "AC Milan",
       "short": "Milan",
       "p": "12",
@@ -3190,20 +3204,6 @@
       "l": "1",
       "gd": "+14",
       "pts": "27",
-      "zone": "#81D6AC",
-      "zone_name": "Champions League"
-     },
-     {
-      "group": "",
-      "rank": "5",
-      "team": "Como",
-      "short": "Como",
-      "p": "12",
-      "w": "8",
-      "d": "2",
-      "l": "2",
-      "gd": "+10",
-      "pts": "26",
       "zone": "#B2BFD0",
       "zone_name": "Europa League"
      },
@@ -3226,11 +3226,11 @@
       "rank": "7",
       "team": "Juventus",
       "short": "Juventus",
-      "p": "12",
+      "p": "13",
       "w": "6",
       "d": "3",
-      "l": "3",
-      "gd": "+7",
+      "l": "4",
+      "gd": "+4",
       "pts": "21",
       "zone": "#B2BFD0",
       "zone_name": "Conference League qualifying"
@@ -3948,13 +3948,13 @@
      {
       "group": "",
       "rank": "6",
-      "team": "Lyon",
-      "short": "Lyon",
-      "p": "11",
+      "team": "Nice",
+      "short": "Nice",
+      "p": "12",
       "w": "6",
       "d": "2",
-      "l": "3",
-      "gd": "+7",
+      "l": "4",
+      "gd": "+5",
       "pts": "20",
       "zone": "#B2BFD0",
       "zone_name": "Europa League"
@@ -3962,8 +3962,8 @@
      {
       "group": "",
       "rank": "7",
-      "team": "Nice",
-      "short": "Nice",
+      "team": "Lyon",
+      "short": "Lyon",
       "p": "12",
       "w": "6",
       "d": "2",
@@ -3976,6 +3976,20 @@
      {
       "group": "",
       "rank": "8",
+      "team": "AS Monaco",
+      "short": "Monaco",
+      "p": "12",
+      "w": "5",
+      "d": "5",
+      "l": "2",
+      "gd": "+4",
+      "pts": "20",
+      "zone": "",
+      "zone_name": ""
+     },
+     {
+      "group": "",
+      "rank": "9",
       "team": "Lens",
       "short": "Lens",
       "p": "12",
@@ -3989,27 +4003,13 @@
      },
      {
       "group": "",
-      "rank": "9",
+      "rank": "10",
       "team": "Toulouse",
       "short": "Toulouse",
       "p": "12",
       "w": "4",
       "d": "5",
       "l": "3",
-      "gd": "+2",
-      "pts": "17",
-      "zone": "",
-      "zone_name": ""
-     },
-     {
-      "group": "",
-      "rank": "10",
-      "team": "AS Monaco",
-      "short": "Monaco",
-      "p": "11",
-      "w": "4",
-      "d": "5",
-      "l": "2",
       "gd": "+2",
       "pts": "17",
       "zone": "",
@@ -5561,19 +5561,19 @@
    },
    {
     "l": "ita",
+    "name": "Como",
+    "short": "Como",
+    "keys": [
+     "como"
+    ]
+   },
+   {
+    "l": "ita",
     "name": "AC Milan",
     "short": "Milan",
     "keys": [
      "ac milan",
      "milan"
-    ]
-   },
-   {
-    "l": "ita",
-    "name": "Como",
-    "short": "Como",
-    "keys": [
-     "como"
     ]
    },
    {
@@ -5909,6 +5909,14 @@
    },
    {
     "l": "fra",
+    "name": "Nice",
+    "short": "Nice",
+    "keys": [
+     "nice"
+    ]
+   },
+   {
+    "l": "fra",
     "name": "Lyon",
     "short": "Lyon",
     "keys": [
@@ -5917,10 +5925,11 @@
    },
    {
     "l": "fra",
-    "name": "Nice",
-    "short": "Nice",
+    "name": "AS Monaco",
+    "short": "Monaco",
     "keys": [
-     "nice"
+     "as monaco",
+     "monaco"
     ]
    },
    {
@@ -5937,15 +5946,6 @@
     "short": "Toulouse",
     "keys": [
      "toulouse"
-    ]
-   },
-   {
-    "l": "fra",
-    "name": "AS Monaco",
-    "short": "Monaco",
-    "keys": [
-     "as monaco",
-     "monaco"
     ]
    },
    {
@@ -13395,11 +13395,11 @@
    "date": "2026-11-29T19:45Z",
    "home": "Como",
    "away": "Juventus",
-   "hs": "1",
+   "hs": "3",
    "as": "0",
-   "live": true,
-   "state": "in",
-   "clock": "59'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+2'",
    "venue": "Giuseppe Sinigaglia",
    "usa": [
     "Paramount+"
@@ -13416,10 +13416,10 @@
    "home": "Lyon",
    "away": "AS Monaco",
    "hs": "1",
-   "as": "1",
-   "live": true,
-   "state": "in",
-   "clock": "58'",
+   "as": "3",
+   "live": false,
+   "state": "post",
+   "clock": "90'+11'",
    "venue": "Groupama Stadium",
    "usa": [
     "beIn Sports"
@@ -13435,11 +13435,11 @@
    "date": "2026-11-29T20:00Z",
    "home": "Real Sociedad",
    "away": "Sevilla",
-   "hs": "0",
-   "as": "2",
-   "live": true,
-   "state": "in",
-   "clock": "45'+2'",
+   "hs": "2",
+   "as": "4",
+   "live": false,
+   "state": "post",
+   "clock": "90'+8'",
    "venue": "Reale Arena",
    "usa": [
     "ESPN Deportes",
