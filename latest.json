@@ -9,6 +9,22 @@
    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppp7bz.jpg"
   },
   {
+   "source": "BBC Sport",
+   "title": "Has Scotland got another three-team title race on its hands?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+   "summary": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+   "date": "2026-11-29T23:16:23+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77cc/live/96c76120-ec4a-11f1-a094-5fdc692f3e33.png"
+  },
+  {
+   "source": "The Guardian",
+   "title": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+   "link": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+   "summary": "Deportivo 1-5 Barcelona, Dortmund 1-2 LeverkusenComo outclass Juventus, Napoli held at SassuoloRaphinha hit a \u2060second-half hat-trick as Barcelona crushed \u2060Deportivo A \u2060Coru\u00f1a \u200b5-1 at Riazor on Sunday \u2060to move five\u2026",
+   "date": "2026-11-29T23:09:40+00:00",
+   "image": "https://i.guim.co.uk/img/media/03841a046e0ada6a0d87af8b845ae3209140f44f/446_116_3492_2793/master/3492.jpg?width=140&quality=85&auto=format&fit=max&s=34480406d4f7bf78a9336b3d069c8a8b"
+  },
+  {
    "source": "The Guardian",
    "title": "Gy\u00f6keres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
    "link": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league",
@@ -26,14 +42,6 @@
   },
   {
    "source": "BBC Sport",
-   "title": "Bundesliga",
-   "link": "https://www.bbc.co.uk/iplayer/episode/l00594rz?at_medium=RSS&at_campaign=rss",
-   "summary": "Watch highlights from matchday 11 in the Bundesliga.",
-   "date": "2026-11-29T21:42:57+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppnkjk.jpg"
-  },
-  {
-   "source": "BBC Sport",
    "title": "Who has made Troy's Premier League team of the week?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
    "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
@@ -47,6 +55,14 @@
    "summary": "Watch highlights as Heart of Midlothian defeat Celtic 3-1 to move into third place in the Scottish Premiership, with the visitors left trailing leaders Rangers by two points.",
    "date": "2026-11-29T21:20:47+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dff/live/1856ea00-ec3f-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Elliot Anderson says Arsenal \u2018protected\u2019 by officials after City denied late penalty",
+   "link": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+   "summary": "Midfielder fumes after \u2018blatant\u2019 handballManchester City demand \u2018full explanation\u2019Manchester City have demanded a \u201cfull explanation\u201d from Pro Ref for several \u201ckey decisions\u201d after they were denied a late penalty in a\u2026",
+   "date": "2026-11-29T21:20:44+00:00",
+   "image": "https://i.guim.co.uk/img/media/1c3b2c6a7b44663cce564110bcf356e8214bb8d8/255_0_2546_2037/master/2546.jpg?width=140&quality=85&auto=format&fit=max&s=5a7e2db016bee8750f5df6f5bf9c20d2"
   },
   {
    "source": "BBC Sport",
@@ -63,22 +79,6 @@
    "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
    "date": "2026-11-29T20:44:18+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Arsenal not at their best - but do they have realistic title rivals?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
-   "date": "2026-11-29T20:30:23+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f00/live/da0591e0-ec46-11f1-b4d5-fd2141098ff6.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Holders Celtic drawn with Motherwell in Scottish Cup",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cme39x1pp297o?at_medium=RSS&at_campaign=rss",
-   "summary": "Holders Celtic are drawn away to Motherwell in one of two all-Premiership ties in the fourth round of the Scottish Cup.",
-   "date": "2026-11-29T20:20:27+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1362/live/141a4830-ec33-11f1-8af5-9744093ca9e9.jpg"
   }
  ],
  "news_all": [
@@ -89,6 +89,22 @@
    "summary": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
    "date": "2026-11-30T00:01:59+00:00",
    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppp7bz.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Has Scotland got another three-team title race on its hands?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
+   "summary": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+   "date": "2026-11-29T23:16:23+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77cc/live/96c76120-ec4a-11f1-a094-5fdc692f3e33.png"
+  },
+  {
+   "source": "The Guardian",
+   "title": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+   "link": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+   "summary": "Deportivo 1-5 Barcelona, Dortmund 1-2 LeverkusenComo outclass Juventus, Napoli held at SassuoloRaphinha hit a \u2060second-half hat-trick as Barcelona crushed \u2060Deportivo A \u2060Coru\u00f1a \u200b5-1 at Riazor on Sunday \u2060to move five\u2026",
+   "date": "2026-11-29T23:09:40+00:00",
+   "image": "https://i.guim.co.uk/img/media/03841a046e0ada6a0d87af8b845ae3209140f44f/446_116_3492_2793/master/3492.jpg?width=140&quality=85&auto=format&fit=max&s=34480406d4f7bf78a9336b3d069c8a8b"
   },
   {
    "source": "The Guardian",
@@ -108,14 +124,6 @@
   },
   {
    "source": "BBC Sport",
-   "title": "Bundesliga",
-   "link": "https://www.bbc.co.uk/iplayer/episode/l00594rz?at_medium=RSS&at_campaign=rss",
-   "summary": "Watch highlights from matchday 11 in the Bundesliga.",
-   "date": "2026-11-29T21:42:57+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppnkjk.jpg"
-  },
-  {
-   "source": "BBC Sport",
    "title": "Who has made Troy's Premier League team of the week?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&at_campaign=rss",
    "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
@@ -129,6 +137,14 @@
    "summary": "Watch highlights as Heart of Midlothian defeat Celtic 3-1 to move into third place in the Scottish Premiership, with the visitors left trailing leaders Rangers by two points.",
    "date": "2026-11-29T21:20:47+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dff/live/1856ea00-ec3f-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Elliot Anderson says Arsenal \u2018protected\u2019 by officials after City denied late penalty",
+   "link": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+   "summary": "Midfielder fumes after \u2018blatant\u2019 handballManchester City demand \u2018full explanation\u2019Manchester City have demanded a \u201cfull explanation\u201d from Pro Ref for several \u201ckey decisions\u201d after they were denied a late penalty in a\u2026",
+   "date": "2026-11-29T21:20:44+00:00",
+   "image": "https://i.guim.co.uk/img/media/1c3b2c6a7b44663cce564110bcf356e8214bb8d8/255_0_2546_2037/master/2546.jpg?width=140&quality=85&auto=format&fit=max&s=5a7e2db016bee8750f5df6f5bf9c20d2"
   },
   {
    "source": "BBC Sport",
@@ -243,14 +259,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81e2/live/9c0b3b90-ec1b-11f1-b11d-3991e70125bb.jpg"
   },
   {
-   "source": "The Guardian",
-   "title": "Timber earns Arsenal dramatic draw with Manchester City before late VAR controversy",
-   "link": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
-   "summary": "Manchester City are not in the best position to talk about injustice. Their breaches of more than 100 of the Premier League\u2019s financial rules have seen to that. They continue to await the result of their appeal against\u2026",
-   "date": "2026-11-29T18:54:34+00:00",
-   "image": "https://i.guim.co.uk/img/media/eff060b479a0a243ad9bcdbefd8a7747b0b9da6c/928_450_3003_2403/master/3003.jpg?width=140&quality=85&auto=format&fit=max&s=424a4f4b3d4ade1f4eeeba6241c6be42"
-  },
-  {
    "source": "BBC Sport",
    "title": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=RSS&at_campaign=rss",
@@ -275,12 +283,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d81/live/35c2f4f0-ec1a-11f1-b11d-3991e70125bb.jpg"
   },
   {
-   "source": "The Guardian",
-   "title": "European football: Raphinha scores hat-trick as five-star Barcelona thrash Deportivo",
-   "link": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
-   "summary": "Bar\u00e7a crush Depor to extend La Liga lead to five pointsDortmund only one point ahead of Bayern after defeatRaphinha hit a \u2060second-half hat-trick as Barcelona crushed \u2060Deportivo A \u2060Coru\u00f1a \u200b5-1 at Riazor on Sunday \u2060to\u2026",
-   "date": "2026-11-29T17:42:42+00:00",
-   "image": "https://i.guim.co.uk/img/media/03841a046e0ada6a0d87af8b845ae3209140f44f/446_116_3492_2793/master/3492.jpg?width=140&quality=85&auto=format&fit=max&s=34480406d4f7bf78a9336b3d069c8a8b"
+   "source": "BBC Sport",
+   "title": "Listen: Reaction as Hearts overwhelm Celtic to claim vital three points",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqjkb4?at_medium=RSS&at_campaign=rss",
+   "summary": "Richard Gordon, Michael Stewart and Pat Bonner review Hearts 3-1 Celtic",
+   "date": "2026-11-29T17:48:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg"
   },
   {
    "source": "BBC Sport",
@@ -459,20 +467,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21fd/live/81aa5570-dea5-11f1-ba3d-fd2bdbd4e88e.jpg"
   },
   {
-   "source": "BBC Sport",
-   "title": "'Duran committed to Celtic despite Premier League interest' - gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjwy5ng0y6rqo?at_medium=RSS&at_campaign=rss",
-   "summary": "Reports suggest Camilo Duran does not expect to leave Celtic any time soon despite rumoured interest from the Premier League.",
-   "date": "2026-11-29T08:43:24+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c8d/live/4cadd520-e7df-11f1-99b6-a35a62fa4264.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "date": "2026-11-29T07:39:57+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+   "source": "The Guardian",
+   "title": "Ramsey and Wilshere reunite to see Luton and Oxford deliver breathless draw",
+   "link": "https://www.theguardian.com/football/2026/nov/29/jack-wilshere-aaron-ramsey-luton-oxford-league-one",
+   "summary": "Former teammates turned rival managers are making their mark, but a striker older than both sealed pointJack Wilshere and Aaron Ramsey were keen to divert the attention away from themselves in the buildup to Saturday\u2019s\u2026",
+   "date": "2026-11-29T07:55:03+00:00",
+   "image": "https://i.guim.co.uk/img/media/ded167fed4b1642867a22873b9c74be48ef10749/68_80_2609_2086/master/2609.jpg?width=140&quality=85&auto=format&fit=max&s=5ab1cb5671670b3a98dc2647aabd499e"
   },
   {
    "source": "BBC Sport",
@@ -505,14 +505,6 @@
    "summary": "Jude Bellingham was sent off as Real Madrid were \u2060stunned 2-1 by Alav\u00e9s in La Liga, \u2060their 10-game \u2060winning \u200brun in all competitions ending with their first home \u2060defeat this season.Toni \u2060Mart\u00ednez scored in the first\u2026",
    "date": "2026-11-28T22:35:08+00:00",
    "image": "https://i.guim.co.uk/img/media/5c225f46a2592db28bef2be68278471f2cf06ffa/275_0_3809_3047/master/3809.jpg?width=140&quality=85&auto=format&fit=max&s=112d7922069c6df2c83c0556404b8ead"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Watch: Saturday's Scottish Premiership highlights",
-   "link": "https://www.bbc.co.uk/sport/videos/cq0k6ndr73zko?at_medium=RSS&at_campaign=rss",
-   "summary": "Watch highlights of Saturday's Scottish Premiership games as Rangers go top by beating Falkirk, St Johnstone fire seven past Dundee United, while there are wins for Aberdeen, Kilmarnock and Motherwell.",
-   "date": "2026-11-28T22:28:25+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c4d/live/f96d66b0-eb7a-11f1-a094-5fdc692f3e33.jpg"
   },
   {
    "source": "BBC Sport",
@@ -555,15 +547,83 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/335a/live/c5e0aaf0-eb5c-11f1-9cf7-135cfa88f02c.jpg"
   },
   {
-   "source": "BBC Sport",
-   "title": "From jeers to European dreams - how Farke transformed Leeds",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
-   "summary": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
-   "date": "2026-11-28T18:51:44+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dea4/live/ca62d480-eb58-11f1-9cf7-135cfa88f02c.png"
+   "source": "The Guardian",
+   "title": "Manchester United need it to be their darkest hour on the pitch to avoid unthinkable | Jonathan Wilson",
+   "link": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
+   "summary": "Mauricio Pochettino desperately needs a breakthrough at Manchester United as the threat of relegation growsPresented with a fresh start, there is little fans can do other than hope. A great roar greeted Mauricio\u2026",
+   "date": "2026-11-28T18:44:38+00:00",
+   "image": "https://i.guim.co.uk/img/media/96f8378b52bb86f38ee539b83389b1de016050eb/287_0_2378_1902/master/2378.jpg?width=140&quality=85&auto=format&fit=max&s=947edc5992ef113fc4d9244e4785573a"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Manchester United mauled by Brentford in Pochettino\u2019s ugly Old Trafford debut",
+   "link": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
+   "summary": "Utter despair for Mauricio Pochettino\u2019s new Manchester United project; sheer deserving delight for Brentford who ended an 89-year wait to win here. They made this fine history because they were ruthless \u2013 Callum\u2026",
+   "date": "2026-11-28T17:03:40+00:00",
+   "image": "https://i.guim.co.uk/img/media/64adb25703d22000b4f33f6855b3beee784ba086/209_0_3557_2848/master/3557.jpg?width=140&quality=85&auto=format&fit=max&s=b2361c9d8718f844cf3c3ede00902eb1"
   }
  ],
  "videos": [
+  {
+   "channel": "Bundesliga",
+   "id": "gOwCDEkdALo",
+   "title": "Comeback In Stoppage Time! | MAINZ 05 - UNION BERLIN | Highlights | Matchday 11 \u2013 Bundesliga 2026/27",
+   "date": "2026-11-29T23:00:24+00:00"
+  },
+  {
+   "channel": "Bundesliga",
+   "id": "LFoI6dq-n0Y",
+   "title": "Twice Pegged Back! | VFB STUTTGART - EINTRACHT FRANKFURT | Highlights | Matchday 11 \u2013 Bundesliga",
+   "date": "2026-11-29T23:00:20+00:00"
+  },
+  {
+   "channel": "Bundesliga",
+   "id": "tVlC7DCIzsM",
+   "title": "All Highlights | Bundesliga | Matchday 11",
+   "date": "2026-11-29T23:00:14+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "sB73mkY2RcQ",
+   "title": "RC DEPORTIVO 1 - 5 FC BARCELONA | RESUMEN LALIGA EA SPORTS",
+   "date": "2026-11-29T23:00:11+00:00"
+  },
+  {
+   "channel": "Bundesliga",
+   "id": "RHQBhxlG2I0",
+   "title": "Floodlight Thriller! | WERDER BREMEN - BORUSSIA M'GLADBACH | Highlights | MD 11 \u2013 Bundesliga",
+   "date": "2026-11-29T23:00:11+00:00"
+  },
+  {
+   "channel": "Bundesliga",
+   "id": "0VgtEwZ2yzU",
+   "title": "Historic Win For Paderborn! | SC PADERBORN - SCHALKE 04 | Highlights | Matchday 11 \u2013 Bundesliga",
+   "date": "2026-11-29T23:00:08+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "4DydzY2Ls18",
+   "title": "REAL SOCIEDAD 2 - 4 SEVILLA FC | RESUMEN LALIGA EA SPORTS",
+   "date": "2026-11-29T23:00:07+00:00"
+  },
+  {
+   "channel": "Bundesliga",
+   "id": "kPYmdPIVjc8",
+   "title": "FIVE GOALS, HAT-TRICK AND A BRACE! | 1. FC K\u00d6LN - SV ELVERSBERG | Highlights | MD 11 \u2013 Bundesliga",
+   "date": "2026-11-29T23:00:07+00:00"
+  },
+  {
+   "channel": "Bundesliga",
+   "id": "0eCSlRuTsP8",
+   "title": "Huge Point Against Bayern! | HAMBURGER SV - FC BAYERN | Highlights | Matchday 11 \u2013 Bundesliga 26/27",
+   "date": "2026-11-29T23:00:05+00:00"
+  },
+  {
+   "channel": "Bundesliga",
+   "id": "H7124DPsEsI",
+   "title": "What A Comeback! | BORUSSIA DORTMUND - BAYER 04 LEVERKUSEN | Highlights | Matchday 11 \u2013 Bundesliga",
+   "date": "2026-11-29T23:00:04+00:00"
+  },
   {
    "channel": "Serie A",
    "id": "mgIRsDGRsI4",
@@ -601,12 +661,6 @@
    "date": "2026-11-29T22:01:16+00:00"
   },
   {
-   "channel": "Bundesliga",
-   "id": "o3RiaLXHCbs",
-   "title": "Game Turned Upside Down! | BORUSSIA DORTMUND - BAYER 04 LEVERKUSEN | Highlights | MD 11 \u2013 Bundesliga",
-   "date": "2026-11-29T20:38:02+00:00"
-  },
-  {
    "channel": "Serie A",
    "id": "E8iAvmUfUAo",
    "title": "Arriva un Punto per i Neroverdi | SASSUOLO-NAPOLI | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
@@ -619,94 +673,40 @@
    "date": "2026-11-29T19:44:47+00:00"
   },
   {
-   "channel": "beIN SPORTS",
-   "id": "_RHdzGO25ek",
-   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0622\u0631\u0633\u0646\u0627\u0644 \u0648\u0645\u0627\u0646\u0634\u0633\u062a\u0631 \u0633\u064a\u062a\u064a | \u0627\u0644\u062f\u0648\u0631\u064a \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a \u0627\u0644\u0645\u0645\u062a\u0627\u0632 - \u0627\u0644\u062c\u0648\u0644\u0629 12",
-   "date": "2026-11-29T19:44:16+00:00"
+   "channel": "Ligue 1",
+   "id": "VTqKxq0NxZE",
+   "title": "TOUS LES BUTS de la 12\u00e8me journ\u00e9e | Ligue 1 McDonald's 26/27",
+   "date": "2026-11-29T23:26:58+00:00"
   },
   {
-   "channel": "beIN SPORTS",
-   "id": "062zu5JHOWQ",
-   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0627\u0644\u0623\u0647\u0644\u064a \u0627\u0644\u0645\u0635\u0631\u064a \u0648\u0628\u0631\u064a\u0645\u064a\u0631\u0648 \u062f\u064a \u0623\u063a\u0648\u0633\u062a\u0648 | \u0643\u0623\u0633 \u0627\u0644\u0627\u062a\u062d\u0627\u062f \u0627\u0644\u0625\u0641\u0631\u064a\u0642\u064a - \u0627\u0644\u062c\u0648\u0644\u0629 1",
-   "date": "2026-11-29T19:24:03+00:00"
-  },
-  {
-   "channel": "Bundesliga",
-   "id": "DX4tBHeCMFM",
-   "title": "The Augsburg Express Is Unstoppable! | HOFFENHEIM - FC AUGSBURG | Highlights | MD 11 \u2013 Bundesliga",
-   "date": "2026-11-29T18:48:17+00:00"
-  },
-  {
-   "channel": "beIN SPORTS",
-   "id": "sHczQEBRs10",
-   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u062f\u064a\u0628\u0648\u0631\u062a\u064a\u0641\u0648 \u0644\u0627\u0643\u0648\u0631\u0648\u0646\u064a\u0627 \u0648\u0628\u0631\u0634\u0644\u0648\u0646\u0629 | \u0627\u0644\u062f\u0648\u0631\u064a \u0627\u0644\u0625\u0633\u0628\u0627\u0646\u064a - \u0627\u0644\u062c\u0648\u0644\u0629 14",
-   "date": "2026-11-29T18:24:26+00:00"
-  },
-  {
-   "channel": "Serie A",
-   "id": "A7Lurxa-LA0",
-   "title": "Lovric Riporta i Friulani alla Vittoria | UDINESE-FIORENTINA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-   "date": "2026-11-29T17:29:08+00:00"
-  },
-  {
-   "channel": "Bundesliga",
-   "id": "8nyJeEVu42g",
-   "title": "LAST-MINUTE EQUALIZER! | SC FREIBURG - RB LEIPZIG | Highlights | Matchday 11 \u2013 Bundesliga 2026/27",
-   "date": "2026-11-29T16:39:32+00:00"
-  },
-  {
-   "channel": "beIN SPORTS",
-   "id": "r31IiBbsZFU",
-   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0625\u064a\u0641\u0631\u062a\u0648\u0646 \u0648\u0644\u064a\u0641\u0631\u0628\u0648\u0644 | \u0627\u0644\u062f\u0648\u0631\u064a \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a \u0627\u0644\u0645\u0645\u062a\u0627\u0632 - \u0627\u0644\u062c\u0648\u0644\u0629 12",
-   "date": "2026-11-29T14:32:54+00:00"
-  },
-  {
-   "channel": "FIFA",
-   "id": "xB1aVksbDL4",
-   "title": "Ecuador Secure Knockout Spot By Beating Germany | 2026 World Cup Match Highlights",
-   "date": "2026-11-29T10:30:26+00:00"
-  },
-  {
-   "channel": "FIFA",
-   "id": "NKsMbfxLF18",
-   "title": "4 Goals In 60 Seconds | Tunisia v Japan | World Cup 2026",
-   "date": "2026-11-29T06:30:20+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "2m08Eoc43tQ",
-   "title": "REAL SOCIEDAD vs SEVILLA FC | RUEDA DE PRENSA",
-   "date": "2026-11-29T22:44:47+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "xt7TMKERh1s",
-   "title": "GO-LA-ZO. FO-FA-NA. \ud83e\udd2f",
-   "date": "2026-11-29T22:02:57+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "QmOXZ7sgwe0",
-   "title": "Una parada decisiva. \ud83d\ude2e",
-   "date": "2026-11-29T22:02:02+00:00"
+   "channel": "Ligue 1",
+   "id": "PrnPqZIpJtk",
+   "title": "OGC NICE - ESTAC TROYES (4-1) | Week 12 - Ligue 1 McDonald's 26/27",
+   "date": "2026-11-29T23:00:40+00:00"
   },
   {
    "channel": "Premier League",
-   "id": "dUyZyMJRyoM",
-   "title": "James Maddison Direct From A Corner! \ud83d\ude32 \ud83c\udfaf",
-   "date": "2026-11-29T22:00:14+00:00"
+   "id": "a9QctW_2PYA",
+   "title": "Gvardiol Makes It Look So Easy \u2728",
+   "date": "2026-11-29T23:00:38+00:00"
   },
   {
-   "channel": "Bundesliga",
-   "id": "kGZhaDt6Gro",
-   "title": "Borussia Dortmund vs. Bayer 04 Leverkusen | Matchday 11 - Bundesliga 2026/27",
-   "date": "2026-11-29T21:40:58+00:00"
+   "channel": "Ligue 1",
+   "id": "hug_ugdnQq8",
+   "title": "BIJOU de Mayulu, le PSG PREND de l'AVANCE apr\u00e8s Lorient | 12\u00e8me journ\u00e9e - Ligue 1 McDonald's 26/27",
+   "date": "2026-11-29T23:00:37+00:00"
   },
   {
-   "channel": "LaLiga",
-   "id": "PrU0krMn4Pg",
-   "title": "\ud83d\ude2e \u00a1Sucic cree en LA REMONTADA!",
-   "date": "2026-11-29T21:32:37+00:00"
+   "channel": "Ligue 1",
+   "id": "7MUfKiPJkso",
+   "title": "AJ AUXERRE - OLYMPIQUE DE MARSEILLE (0-2) | Week 12 - Ligue 1 McDonald's 26/27",
+   "date": "2026-11-29T23:00:34+00:00"
+  },
+  {
+   "channel": "Ligue 1",
+   "id": "HKTGZkYpux8",
+   "title": "STADE BRESTOIS 29 - PARIS FC (1-0) | Week 12 - Ligue 1 McDonald's 26/27",
+   "date": "2026-11-29T23:00:34+00:00"
   }
  ],
  "fixtures": [
