@@ -2,6 +2,70 @@
  "news": [
   {
    "source": "BBC Sport",
+   "title": "Impressive Bournemouth emerging as Champions League contenders",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=RSS&at_campaign=rss",
+   "summary": "After beating Fulham to earn a sixth straight win in the Premier League, will Bournemouth disrupt the established order and qualify for the Champions League this season?",
+   "date": "2026-11-29T20:00:30+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40ab/live/7c25ab50-ec23-11f1-b11d-3991e70125bb.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Everton hold Liverpool in entertaining Merseyside derby",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss",
+   "summary": "Everton fight back after Dominik Szoboszlai gives Liverpool an early lead, putting on an impressive display at the Hill Dickinson Stadium to claim a well-earned point in another Merseyside derby spectacle.",
+   "date": "2026-11-29T20:00:29+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98e0/live/b84ef8b0-ec2e-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Arsenal and Man City play out controversy-filled draw",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
+   "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
+   "date": "2026-11-29T20:00:10+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b9/live/0fd39010-ec2e-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Maddison stars in Spurs victory over 10-man Sunderland",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
+   "summary": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's straight red card.",
+   "date": "2026-11-29T20:00:07+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b18/live/12373020-ec0e-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Bournemouth continue incredible run with win at Fulham",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=RSS&at_campaign=rss",
+   "summary": "Bournemouth extend their Premier League win streak to six games following tight affair against Fulham, with substitute Justin Kluivert scoring the winner before seeing red.",
+   "date": "2026-11-29T20:00:05+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f437/live/57765240-ec10-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Hull hold off late Palace push for back-to-back wins",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=RSS&at_campaign=rss",
+   "summary": "Hull City survive a late scare from Crystal Palace to earn back-to-back league wins and spoil Thomas Frank's first home league game in charge.",
+   "date": "2026-11-29T20:00:02+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11b9/live/7ec3ecf0-ec0f-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Newcastle earn needed win against high-flying Brighton",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
+   "summary": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting the Seagulls' first home defeat of the season and their second league loss in a row.",
+   "date": "2026-11-29T19:59:57+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa2/live/6ff21770-ec0e-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "'We made life very difficult for ourselves' - Arteta",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmd71yq0e71qo?at_medium=RSS&at_campaign=rss",
+   "summary": "Arsenal manager Mikel Arteta is left to rue mistakes his side made in their draw with Man City, both on the ball and in front of goal, saying he doesn't know why they occured.",
+   "date": "2026-11-29T19:46:05+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383c/live/f80b67a0-ec28-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "source": "BBC Sport",
    "title": "Police charge Hearts fan over alleged hate crime at Celtic match",
    "link": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=RSS&at_campaign=rss",
    "summary": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
@@ -10,80 +74,80 @@
   },
   {
    "source": "The Guardian",
-   "title": "Arsenal 2-2 Manchester City: Premier League \u2013 live",
-   "link": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates",
-   "summary": "\u26bd\ufe0f Premier League reaction from the 4.30pm GMT kick-off\u26bd\ufe0f Live match centre | Latest table | Follow us on BlueSkyDeclan Rice is the shock absentee from the Arsenal team. He picked up a dead leg in the Champions League\u2026",
-   "date": "2026-11-29T18:58:58+00:00",
-   "image": "https://i.guim.co.uk/img/media/28c4c2598555bdf0c0d9fcf4b6884353cf313a97/243_0_2426_1940/master/2426.jpg?width=140&quality=85&auto=format&fit=max&s=19e9e43cf155d00e50abd2043cdd3e3d"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=RSS&at_campaign=rss",
-   "summary": "How Arsenal and Man City players rated in Sunday's Premier League match.",
-   "date": "2026-11-29T18:34:56+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b27/live/3dc1d310-ec1f-11f1-b11d-3991e70125bb.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Palace 'embarrassing' in defeat but can they turn it around?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o?at_medium=RSS&at_campaign=rss",
-   "summary": "Crystal Palace's 3-2 home defeat by Hull in a \"must-win\" game was \"embarrassing\" according to goalscorer Jorgen Strand Larsen - but he still sees a way out of trouble for the Eagles.",
-   "date": "2026-11-29T18:08:47+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d97/live/2d21fbb0-ec1b-11f1-b11d-3991e70125bb.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Bayern keeper Neuer to retire at end of season",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o?at_medium=RSS&at_campaign=rss",
-   "summary": "Injured Bayern Munich goalkeeper Manuel Neuer says he expects to retire at the end of this season.",
-   "date": "2026-11-29T17:58:44+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d81/live/35c2f4f0-ec1a-11f1-b11d-3991e70125bb.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "When is a hair pull not a hair pull? Why Timber didn't see red for Arsenal",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
-   "summary": "Manchester City were furious when Jurrien Timber escaped a red card for pulling Jeremy Doku's hair. Were they right?",
-   "date": "2026-11-29T17:52:23+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1e2/live/090a2280-ec1a-11f1-b11d-3991e70125bb.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss",
-   "summary": "It never rains but it pours for Sunderland \u2013 and that's not just a comment on winter in the north east of England.",
-   "date": "2026-11-29T17:33:55+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3404/live/a96fad20-ec16-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Crystal Palace need to strengthen in January - Frank",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo?at_medium=RSS&at_campaign=rss",
-   "summary": "Crystal Palace manager Thomas Frank says his side have improvements to make in the January transfer window as his first home Premier League match in charge of the Eagles ends in defeat to Hull.",
-   "date": "2026-11-29T17:06:28+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e903/live/e25ed490-ec15-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "McPake\u2019s stunner helps Hearts grab slice of revenge on damaging weekend for Celtic",
-   "link": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
-   "summary": "It will take a title or even trophy win for Hearts at the expense of Celtic to mean true redemption for events of May. Nonetheless, Gorgie went giddy at this success for men who swaggered in maroon. Celtic, who thumped\u2026",
-   "date": "2026-11-29T16:59:37+00:00",
-   "image": "https://i.guim.co.uk/img/media/b6451bf0c983223be021c3ce33a443e44556fec7/683_4_4709_3767/master/4709.jpg?width=140&quality=85&auto=format&fit=max&s=52a8df5b35366d683a03448c2570e250"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "A privilege to have 'special' Maddison - De Zerbi",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cqdj12vmg1vxo?at_medium=RSS&at_campaign=rss",
-   "summary": "Tottenham head coach Roberto De Zerbi praises the performance of James Maddison, who scored twice in their win at Sunderland in the Premier League.",
-   "date": "2026-11-29T16:54:41+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2991/live/0d5f5a90-ec14-11f1-a094-5fdc692f3e33.jpg"
+   "title": "Timber earns Arsenal dramatic draw with Manchester City before late VAR controversy",
+   "link": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
+   "summary": "Manchester City are not in the best position to talk about injustice. Their breaches of more than 100 of the Premier League\u2019s financial rules have seen to that. They continue to await the result of their appeal against\u2026",
+   "date": "2026-11-29T18:54:34+00:00",
+   "image": "https://i.guim.co.uk/img/media/eff060b479a0a243ad9bcdbefd8a7747b0b9da6c/328_0_3600_2881/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=955edf1ba79af897cce3b68ba2db33c3"
   }
  ],
  "news_all": [
   {
    "source": "BBC Sport",
+   "title": "Impressive Bournemouth emerging as Champions League contenders",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=RSS&at_campaign=rss",
+   "summary": "After beating Fulham to earn a sixth straight win in the Premier League, will Bournemouth disrupt the established order and qualify for the Champions League this season?",
+   "date": "2026-11-29T20:00:30+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40ab/live/7c25ab50-ec23-11f1-b11d-3991e70125bb.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Everton hold Liverpool in entertaining Merseyside derby",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&at_campaign=rss",
+   "summary": "Everton fight back after Dominik Szoboszlai gives Liverpool an early lead, putting on an impressive display at the Hill Dickinson Stadium to claim a well-earned point in another Merseyside derby spectacle.",
+   "date": "2026-11-29T20:00:29+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98e0/live/b84ef8b0-ec2e-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Arsenal and Man City play out controversy-filled draw",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
+   "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
+   "date": "2026-11-29T20:00:10+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b9/live/0fd39010-ec2e-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Maddison stars in Spurs victory over 10-man Sunderland",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
+   "summary": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's straight red card.",
+   "date": "2026-11-29T20:00:07+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b18/live/12373020-ec0e-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Bournemouth continue incredible run with win at Fulham",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=RSS&at_campaign=rss",
+   "summary": "Bournemouth extend their Premier League win streak to six games following tight affair against Fulham, with substitute Justin Kluivert scoring the winner before seeing red.",
+   "date": "2026-11-29T20:00:05+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f437/live/57765240-ec10-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Hull hold off late Palace push for back-to-back wins",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=RSS&at_campaign=rss",
+   "summary": "Hull City survive a late scare from Crystal Palace to earn back-to-back league wins and spoil Thomas Frank's first home league game in charge.",
+   "date": "2026-11-29T20:00:02+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11b9/live/7ec3ecf0-ec0f-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Newcastle earn needed win against high-flying Brighton",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
+   "summary": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting the Seagulls' first home defeat of the season and their second league loss in a row.",
+   "date": "2026-11-29T19:59:57+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa2/live/6ff21770-ec0e-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "'We made life very difficult for ourselves' - Arteta",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmd71yq0e71qo?at_medium=RSS&at_campaign=rss",
+   "summary": "Arsenal manager Mikel Arteta is left to rue mistakes his side made in their draw with Man City, both on the ball and in front of goal, saying he doesn't know why they occured.",
+   "date": "2026-11-29T19:46:05+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383c/live/f80b67a0-ec28-11f1-a094-5fdc692f3e33.jpg"
+  },
+  {
+   "source": "BBC Sport",
    "title": "Police charge Hearts fan over alleged hate crime at Celtic match",
    "link": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=RSS&at_campaign=rss",
    "summary": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
@@ -92,11 +156,11 @@
   },
   {
    "source": "The Guardian",
-   "title": "Arsenal 2-2 Manchester City: Premier League \u2013 live",
-   "link": "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates",
-   "summary": "\u26bd\ufe0f Premier League reaction from the 4.30pm GMT kick-off\u26bd\ufe0f Live match centre | Latest table | Follow us on BlueSkyDeclan Rice is the shock absentee from the Arsenal team. He picked up a dead leg in the Champions League\u2026",
-   "date": "2026-11-29T18:58:58+00:00",
-   "image": "https://i.guim.co.uk/img/media/28c4c2598555bdf0c0d9fcf4b6884353cf313a97/243_0_2426_1940/master/2426.jpg?width=140&quality=85&auto=format&fit=max&s=19e9e43cf155d00e50abd2043cdd3e3d"
+   "title": "Timber earns Arsenal dramatic draw with Manchester City before late VAR controversy",
+   "link": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
+   "summary": "Manchester City are not in the best position to talk about injustice. Their breaches of more than 100 of the Premier League\u2019s financial rules have seen to that. They continue to await the result of their appeal against\u2026",
+   "date": "2026-11-29T18:54:34+00:00",
+   "image": "https://i.guim.co.uk/img/media/eff060b479a0a243ad9bcdbefd8a7747b0b9da6c/328_0_3600_2881/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=955edf1ba79af897cce3b68ba2db33c3"
   },
   {
    "source": "BBC Sport",
@@ -131,6 +195,14 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1e2/live/090a2280-ec1a-11f1-b11d-3991e70125bb.jpg"
   },
   {
+   "source": "The Guardian",
+   "title": "European football: Raphinha scores hat-trick as five-star Barcelona thrash Deportivo",
+   "link": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+   "summary": "Barcelona move five points clear at La Liga summitNapoli\u2019s faltering season continues against SassuoloRaphinha hit a \u2060second-half hat-trick as Barcelona crushed \u2060Deportivo A \u2060Coru\u00f1a \u200b5-1 at Riazor on Sunday \u2060to move\u2026",
+   "date": "2026-11-29T17:42:42+00:00",
+   "image": "https://i.guim.co.uk/img/media/03841a046e0ada6a0d87af8b845ae3209140f44f/446_116_3492_2793/master/3492.jpg?width=140&quality=85&auto=format&fit=max&s=34480406d4f7bf78a9336b3d069c8a8b"
+  },
+  {
    "source": "BBC Sport",
    "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss",
@@ -148,9 +220,9 @@
   },
   {
    "source": "The Guardian",
-   "title": "McPake\u2019s stunner helps Hearts grab slice of revenge on damaging weekend for Celtic",
+   "title": "McPake\u2019s stunner helps Hearts gain revenge on dismal weekend for Celtic",
    "link": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
-   "summary": "It will take a title or even trophy win for Hearts at the expense of Celtic to mean true redemption for events of May. Nonetheless, Gorgie went giddy at this success for men who swaggered in maroon. Celtic, who thumped\u2026",
+   "summary": "Hearts and their supporters had waited six long months for this. Only a trophy win for the Edinburgh club at the expense of Celtic may exorcise ghosts from May, when the 2025-26 season concluded in agonising \u00adfashion\u2026",
    "date": "2026-11-29T16:59:37+00:00",
    "image": "https://i.guim.co.uk/img/media/b6451bf0c983223be021c3ce33a443e44556fec7/683_4_4709_3767/master/4709.jpg?width=140&quality=85&auto=format&fit=max&s=52a8df5b35366d683a03448c2570e250"
   },
@@ -174,7 +246,7 @@
    "source": "The Guardian",
    "title": "Newcastle hold on after Barnes\u2019s early penalty and bring Brighton back down to earth",
    "link": "https://www.theguardian.com/football/2026/nov/29/brighton-newcastle-premier-league-match-report",
-   "summary": "Another defeat for Brighton. Their dream sequence is coming to a halt. A resetting of targets is in order, fantasies of a title challenge slipping from reality. Champions League football next season remains very much\u2026",
+   "summary": "Another defeat for Brighton. Their dream sequence is grinding to a halt. A resetting of targets is in order, fantasies of a title challenge slipping from reality. Champions League football next season remains very much\u2026",
    "date": "2026-11-29T16:25:20+00:00",
    "image": "https://i.guim.co.uk/img/media/755dc6894848f88ff60e8fe7815745eed409b594/348_455_2738_2190/master/2738.jpg?width=140&quality=85&auto=format&fit=max&s=ca74bcb94276dadc85b8b05db819cdf7"
   },
@@ -190,7 +262,7 @@
    "source": "The Guardian",
    "title": "McBurnie on target again for Hull to give Crystal Palace and Frank sinking feeling",
    "link": "https://www.theguardian.com/football/2026/nov/29/crystal-palace-hull-premier-league-match-report",
-   "summary": "A match that began in autumn sunshine ended in wintry darkness and you don\u2019t need the mind of a poet to see a message for Crystal Palace there. After conceding three goals to a newly promoted side for the third time\u2026",
+   "summary": "A match that began in autumn sunshine ended in wintry darkness and you don\u2019t need the mind of a poet to see a message for Crystal Palace there. After conceding three goals to a promoted side for the third time this\u2026",
    "date": "2026-11-29T16:17:49+00:00",
    "image": "https://i.guim.co.uk/img/media/8cdde516560c1b0e4c3e0376c4377a983a077033/486_0_4815_3853/master/4815.jpg?width=140&quality=85&auto=format&fit=max&s=a1dd0fef54db2e6a262d3fc2ba4e99bd"
   },
@@ -198,9 +270,17 @@
    "source": "The Guardian",
    "title": "Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
    "link": "https://www.theguardian.com/football/2026/nov/29/fulham-bournemouth-premier-league-match-report",
-   "summary": "Bournemouth extended their club-record winning streak to 11 matches as Justin Kluivert\u2019s second-half goal secured a 2-1 triumph over Fulham at Craven Cottage.This astonishing run from Marco Rose\u2019s side is beginning to\u2026",
+   "summary": "Marco Rose knows his Bournemouth side will get \u201cno trophy\u201d for being Europe\u2019s most in-form side after they extended their winning run to 11 in all competitions with victory at Fulham.That, combined with Real Madrid\u2019s\u2026",
    "date": "2026-11-29T16:17:21+00:00",
    "image": "https://i.guim.co.uk/img/media/f22fa9a8d956c39626148d5d539a2a184100d803/440_0_4399_3519/master/4399.jpg?width=140&quality=85&auto=format&fit=max&s=6fc237152a177aaa77526ace7534595c"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Iraola frustrated by Liverpool\u2019s lack of \u2018sharpness\u2019 in derby draw with Everton",
+   "link": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
+   "summary": "Liverpool head coach says draw \u2018not a good point for us\u2019David Moyes pleased with \u2018a committed performance\u2019Andoni Iraola lamented a lack of \u201ccleanness and sharpness\u201d from Liverpool as their impressive recent run came to\u2026",
+   "date": "2026-11-29T15:54:34+00:00",
+   "image": "https://i.guim.co.uk/img/media/699633f974ed7250ea75b91f933845ff2d4144f4/406_0_4565_3652/master/4565.jpg?width=140&quality=85&auto=format&fit=max&s=108912700ca93453d8810585c8acf890"
   },
   {
    "source": "BBC Sport",
@@ -257,14 +337,6 @@
    "summary": "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1.",
    "date": "2026-11-29T14:45:28+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ae3/live/4c7c1a00-ec01-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Everton battle back to draw with Liverpool in frantic Merseyside derby",
-   "link": "https://www.theguardian.com/football/2026/nov/29/everton-liverpool-premier-league-match-report",
-   "summary": "Andoni Iraola wanted the perfect ending to a perfect week for Liverpool and David Moyes a reaction to one of his worst since returning as Everton manager. As their contrasting takes on an entertaining 249th Merseyside\u2026",
-   "date": "2026-11-29T14:08:52+00:00",
-   "image": "https://i.guim.co.uk/img/media/1ec4d62a01dbf6b2e137032576bd2a0bd709a6dd/409_0_4239_3392/master/4239.jpg?width=140&quality=85&auto=format&fit=max&s=d7fc529db04787cf495e9a34cd401179"
   },
   {
    "source": "The Guardian",
@@ -364,35 +436,11 @@
   },
   {
    "source": "BBC Sport",
-   "title": "La Liga condemns racist abuse of Williams brothers",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o?at_medium=RSS&at_campaign=rss",
-   "summary": "Brothers Nico and Inaki Williams are allegedly racially abused during Athletic Club's 4-3 win at Malaga.",
-   "date": "2026-11-28T22:30:30+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7a9/live/7add8e70-eb74-11f1-94c8-71bc9a2f4525.jpg"
-  },
-  {
-   "source": "BBC Sport",
    "title": "Watch: Saturday's Scottish Premiership highlights",
    "link": "https://www.bbc.co.uk/sport/videos/cq0k6ndr73zko?at_medium=RSS&at_campaign=rss",
    "summary": "Watch highlights of Saturday's Scottish Premiership games as Rangers go top by beating Falkirk, St Johnstone fire seven past Dundee United, while there are wins for Aberdeen, Kilmarnock and Motherwell.",
    "date": "2026-11-28T22:28:25+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c4d/live/f96d66b0-eb7a-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
-   "summary": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
-   "date": "2026-11-28T21:26:08+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bad/live/ce6bb920-eb85-11f1-99a1-253766e7ad8b.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Listen: Late Ibrox drama puts Rangers top as Saints stun United",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pqfswp?at_medium=RSS&at_campaign=rss",
-   "summary": "Reaction to Saturday's Premiership matches following a dramatic afternoon.",
-   "date": "2026-11-28T21:22:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg"
   },
   {
    "source": "BBC Sport",
@@ -476,27 +524,11 @@
   },
   {
    "source": "BBC Sport",
-   "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
-   "summary": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance.",
-   "date": "2026-11-28T17:49:50+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e04/live/15310b10-eb51-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "source": "BBC Sport",
    "title": "Difficult to be positive after Brentford loss - Pochettino",
    "link": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
    "summary": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
    "date": "2026-11-28T17:42:12+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9049/live/f46a1fb0-eb51-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Europe-chasing Leeds can 'dream big' - Farke",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss",
-   "summary": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003.",
-   "date": "2026-11-28T17:23:45+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dd9/live/9a30f700-eb4f-11f1-99a1-253766e7ad8b.jpg"
   },
   {
    "source": "The Guardian",
@@ -505,14 +537,6 @@
    "summary": "Utter despair for Mauricio Pochettino\u2019s new Manchester United project; sheer deserving delight for Brentford who ended an 89-year wait to win here. They made this fine history because they were ruthless \u2013 Callum\u2026",
    "date": "2026-11-28T17:03:40+00:00",
    "image": "https://i.guim.co.uk/img/media/64adb25703d22000b4f33f6855b3beee784ba086/209_0_3557_2848/master/3557.jpg?width=140&quality=85&auto=format&fit=max&s=b2361c9d8718f844cf3c3ede00902eb1"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
-   "link": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
-   "summary": "Leeds are becoming the poster boys of evolutionary progress in the Premier League. In their second season back in the top flight, they sit sixth after almost a third of the season, having made light work of a meek\u2026",
-   "date": "2026-11-28T16:54:51+00:00",
-   "image": "https://i.guim.co.uk/img/media/0b29e92ef8cd081db9486b4898c4ef723cbef28d/139_0_3444_2756/master/3444.jpg?width=140&quality=85&auto=format&fit=max&s=8be704037429c136f5e4915d3c4f284b"
   },
   {
    "source": "The Guardian",
@@ -537,33 +561,39 @@
    "summary": "Who are the greatest free-kick specialists in Premier League history? BBC Sport delves into the stats and ranks the top 10.",
    "date": "2026-11-28T08:14:24+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d9c/live/aafa5b20-e8fd-11f1-99a1-253766e7ad8b.png"
-  },
-  {
-   "source": "The Guardian",
-   "title": "The Ren\u00e9essance is over but Arsenal\u2019s chaotic cycle will go on without further change | Suzanne Wrack",
-   "link": "https://www.theguardian.com/football/2026/nov/28/renee-slegers-arsenal-womens-super-league",
-   "summary": "Ren\u00e9e Slegers\u2019 exit, 18 months on from European glory, was inevitable but much of the blame lies with those higher upThe Ren\u00e9essance is over. Three down, how many more to go? The exit of Arsenal manager, Ren\u00e9e Slegers,\u2026",
-   "date": "2026-11-28T08:00:33+00:00",
-   "image": "https://i.guim.co.uk/img/media/f4c403024ae5db490d637b50f06239add4c1ee13/723_0_4522_3618/master/4522.jpg?width=140&quality=85&auto=format&fit=max&s=a7952de57d24f3c087ab3b645e8662b3"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Why have things started to go wrong for Manchester City under Enzo Maresca?",
-   "link": "https://www.theguardian.com/football/2026/nov/27/why-things-started-go-wrong-manchester-city-under-enzo-maresca",
-   "summary": "A sensational start for the Italian was swiftly followed by a dismal run and long faces in the teamThis is the great known unknown in Manchester City\u2019s run of one win \u2013 in addition to victory on penalties against\u2026",
-   "date": "2026-11-27T20:00:19+00:00",
-   "image": "https://i.guim.co.uk/img/media/1ca1a3077752bfe3e419bf3fe0f79332fe196e1d/0_0_5000_3999/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e139643dd7b564ec7ede3da8ea306e11"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Football Daily | Watford, the Pozzos and the hottest managerial seat in the game",
-   "link": "https://www.theguardian.com/football/2026/nov/27/watford-hottest-managerial-seat-pozzos-football-daily-newsletter",
-   "summary": "Sign up now! Sign up now! Sign up now? Sign up now!A few weeks ago, Alessio Dionisi was forced to deny the \u201cfake news\u201d he had joined Sean Dyche, Gianfranco Zola, Beppe Sannino, \u00d3scar Garc\u00eda, Billy McKinlay, Slavisa\u2026",
-   "date": "2026-11-27T16:36:35+00:00",
-   "image": "https://i.guim.co.uk/img/media/03f2e5f884ea65772c1f48abc064660898491c61/0_0_1751_1401/master/1751.jpg?width=140&quality=85&auto=format&fit=max&s=5d305b7bd46cd63ee227a3c34e31ef91"
   }
  ],
  "videos": [
+  {
+   "channel": "Serie A",
+   "id": "E8iAvmUfUAo",
+   "title": "Arriva un Punto per i Neroverdi | SASSUOLO-NAPOLI | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+   "date": "2026-11-29T19:59:10+00:00"
+  },
+  {
+   "channel": "Serie A",
+   "id": "XcHrMAeOiTo",
+   "title": "Another Haul for the Giallorossi! | ROMA-MONZA | HIGHLIGHTS | Serie A 2026/27",
+   "date": "2026-11-29T19:44:47+00:00"
+  },
+  {
+   "channel": "beIN SPORTS",
+   "id": "_RHdzGO25ek",
+   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0622\u0631\u0633\u0646\u0627\u0644 \u0648\u0645\u0627\u0646\u0634\u0633\u062a\u0631 \u0633\u064a\u062a\u064a | \u0627\u0644\u062f\u0648\u0631\u064a \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a \u0627\u0644\u0645\u0645\u062a\u0627\u0632 - \u0627\u0644\u062c\u0648\u0644\u0629 12",
+   "date": "2026-11-29T19:44:16+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "-BgzTN6d42Q",
+   "title": "CELTA 1 - 2 VILLARREAL CF | RESUMEN LALIGA EA SPORTS",
+   "date": "2026-11-29T19:37:26+00:00"
+  },
+  {
+   "channel": "beIN SPORTS",
+   "id": "062zu5JHOWQ",
+   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0627\u0644\u0623\u0647\u0644\u064a \u0627\u0644\u0645\u0635\u0631\u064a \u0648\u0628\u0631\u064a\u0645\u064a\u0631\u0648 \u062f\u064a \u0623\u063a\u0648\u0633\u062a\u0648 | \u0643\u0623\u0633 \u0627\u0644\u0627\u062a\u062d\u0627\u062f \u0627\u0644\u0625\u0641\u0631\u064a\u0642\u064a - \u0627\u0644\u062c\u0648\u0644\u0629 1",
+   "date": "2026-11-29T19:24:03+00:00"
+  },
   {
    "channel": "Bundesliga",
    "id": "DX4tBHeCMFM",
@@ -583,22 +613,10 @@
    "date": "2026-11-29T17:29:08+00:00"
   },
   {
-   "channel": "LaLiga",
-   "id": "vs2MdiqjJkM",
-   "title": "RC DEPORTIVO 1 - 5 FC BARCELONA | RESUMEN LALIGA EA SPORTS",
-   "date": "2026-11-29T17:22:50+00:00"
-  },
-  {
    "channel": "Bundesliga",
    "id": "8nyJeEVu42g",
    "title": "LAST-MINUTE EQUALIZER! | SC FREIBURG - RB LEIPZIG | Highlights | Matchday 11 \u2013 Bundesliga 2026/27",
    "date": "2026-11-29T16:39:32+00:00"
-  },
-  {
-   "channel": "Serie A",
-   "id": "E8iAvmUfUAo",
-   "title": "Arriva un Punto per i Neroverdi | SASSUOLO-NAPOLI | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-   "date": "2026-11-29T16:38:52+00:00"
   },
   {
    "channel": "Serie A",
@@ -637,22 +655,10 @@
    "date": "2026-11-28T23:24:35+00:00"
   },
   {
-   "channel": "beIN SPORTS",
-   "id": "Z2H2wZDhlp4",
-   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0631\u064a\u0627\u0644 \u0645\u062f\u0631\u064a\u062f \u0648\u062f\u064a\u0628\u0648\u0631\u062a\u064a\u0641\u0648 \u0623\u0644\u0627\u0641\u064a\u0633 | \u0627\u0644\u062f\u0648\u0631\u064a \u0627\u0644\u0625\u0633\u0628\u0627\u0646\u064a - \u0627\u0644\u062c\u0648\u0644\u0629 14",
-   "date": "2026-11-28T22:48:52+00:00"
-  },
-  {
    "channel": "FIFA",
    "id": "BsdJ1v1-OCg",
    "title": "Hosts Keep Hopes Alive | USA v Bosnia and Herzegovina | 2026 World Cup EXTENDED HIGHLIGHTS",
    "date": "2026-11-28T22:30:09+00:00"
-  },
-  {
-   "channel": "beIN SPORTS",
-   "id": "OWi-NIz59vs",
-   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0628\u0627\u0631\u064a\u0633 \u0633\u0627\u0646 \u062c\u064a\u0631\u0645\u0627\u0646 \u0648\u0644\u0648\u0631\u064a\u0627\u0646\u00a0 | \u0627\u0644\u062f\u0648\u0631\u064a \u0627\u0644\u0641\u0631\u0646\u0633\u064a - \u00a0\u0627\u0644\u062c\u0648\u0644\u0629 12",
-   "date": "2026-11-28T22:13:28+00:00"
   },
   {
    "channel": "FIFA",
@@ -667,10 +673,22 @@
    "date": "2026-11-28T19:00:23+00:00"
   },
   {
-   "channel": "UEFA",
-   "id": "RLazyUZMNmw",
-   "title": "The BEST Goals From Matchweek 5 (UCL, UEL, UECL)",
-   "date": "2026-11-28T13:00:15+00:00"
+   "channel": "Serie A",
+   "id": "TByH99iDCkU",
+   "title": "\ud83d\udd34 PRE-MATCH LIVE | COMO-JUVENTUS | Serie A Enilive 2026/27",
+   "date": "2026-11-29T19:47:05+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "N_ekUHCkJNM",
+   "title": "Gul\u00e1csi. \u274c\u274c\u274c",
+   "date": "2026-11-29T19:29:08+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "WxL_9u4oCE8",
+   "title": "PAPE GUEYE. \ud83e\udd76",
+   "date": "2026-11-29T19:04:09+00:00"
   },
   {
    "channel": "FIFA",
@@ -689,24 +707,6 @@
    "id": "zIO6wgpWpY4",
    "title": "RC DEPORTIVO vs FC BARCELONA | RUEDA DE PRENSA",
    "date": "2026-11-29T17:58:37+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "m_DYXegUkh4",
-   "title": "\ud83d\udd34 CELTA vs VILLARREAL CF - PREVIA DEL PARTIDO",
-   "date": "2026-11-29T17:58:28+00:00"
-  },
-  {
-   "channel": "Serie A",
-   "id": "JONyKxjVauQ",
-   "title": "Winner Scored EIGHT MINUTES IN \ud83e\udd2f\ud83d\udd57",
-   "date": "2026-11-29T17:45:00+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "SKvZikD2jU0",
-   "title": "\u2708\ufe0f\u2708\ufe0f\u2708\ufe0f",
-   "date": "2026-11-29T17:43:07+00:00"
   }
  ],
  "fixtures": [
@@ -1425,9 +1425,9 @@
    "away": "Villarreal",
    "hs": "1",
    "as": "2",
-   "live": true,
-   "state": "in",
-   "clock": "81'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+6'",
    "venue": "Balaidos",
    "usa": [
     "ESPN Deportes",
@@ -1445,10 +1445,10 @@
    "home": "Borussia Dortmund",
    "away": "Bayer Leverkusen",
    "hs": "1",
-   "as": "0",
+   "as": "1",
    "live": true,
    "state": "in",
-   "clock": "41'",
+   "clock": "77'",
    "venue": "Signal Iduna Park",
    "usa": [
     "Fandango"
@@ -1466,9 +1466,9 @@
    "away": "Juventus",
    "hs": "0",
    "as": "0",
-   "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "live": true,
+   "state": "in",
+   "clock": "21'",
    "venue": "Giuseppe Sinigaglia",
    "usa": [
     "Paramount+"
@@ -1484,11 +1484,11 @@
    "date": "2026-11-29T19:45Z",
    "home": "Lyon",
    "away": "AS Monaco",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
-   "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "live": true,
+   "state": "in",
+   "clock": "23'",
    "venue": "Groupama Stadium",
    "usa": [
     "beIn Sports"
@@ -1505,10 +1505,10 @@
    "home": "Real Sociedad",
    "away": "Sevilla",
    "hs": "0",
-   "as": "0",
-   "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "as": "1",
+   "live": true,
+   "state": "in",
+   "clock": "4'",
    "venue": "Reale Arena",
    "usa": [
     "ESPN Deportes",
@@ -2883,6 +2883,20 @@
      {
       "group": "",
       "rank": "10",
+      "team": "Villarreal",
+      "short": "Villarreal",
+      "p": "14",
+      "w": "5",
+      "d": "3",
+      "l": "6",
+      "gd": "+2",
+      "pts": "18",
+      "zone": "##c6d1e0",
+      "zone_name": "Europa League"
+     },
+     {
+      "group": "",
+      "rank": "11",
       "team": "Osasuna",
       "short": "Osasuna",
       "p": "14",
@@ -2891,20 +2905,6 @@
       "l": "6",
       "gd": "-10",
       "pts": "16",
-      "zone": "##c6d1e0",
-      "zone_name": "Europa League"
-     },
-     {
-      "group": "",
-      "rank": "11",
-      "team": "Villarreal",
-      "short": "Villarreal",
-      "p": "13",
-      "w": "4",
-      "d": "3",
-      "l": "6",
-      "gd": "+1",
-      "pts": "15",
       "zone": "",
       "zone_name": ""
      },
@@ -2955,11 +2955,11 @@
       "rank": "15",
       "team": "Celta Vigo",
       "short": "Celta Vigo",
-      "p": "13",
+      "p": "14",
       "w": "2",
       "d": "7",
-      "l": "4",
-      "gd": "-1",
+      "l": "5",
+      "gd": "-2",
       "pts": "13",
       "zone": "",
       "zone_name": ""
@@ -5445,18 +5445,18 @@
    },
    {
     "l": "esp",
-    "name": "Osasuna",
-    "short": "Osasuna",
-    "keys": [
-     "osasuna"
-    ]
-   },
-   {
-    "l": "esp",
     "name": "Villarreal",
     "short": "Villarreal",
     "keys": [
      "villarreal"
+    ]
+   },
+   {
+    "l": "esp",
+    "name": "Osasuna",
+    "short": "Osasuna",
+    "keys": [
+     "osasuna"
     ]
    },
    {
@@ -13356,9 +13356,9 @@
    "away": "Villarreal",
    "hs": "1",
    "as": "2",
-   "live": true,
-   "state": "in",
-   "clock": "81'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+6'",
    "venue": "Balaidos",
    "usa": [
     "ESPN Deportes",
@@ -13376,10 +13376,10 @@
    "home": "Borussia Dortmund",
    "away": "Bayer Leverkusen",
    "hs": "1",
-   "as": "0",
+   "as": "1",
    "live": true,
    "state": "in",
-   "clock": "41'",
+   "clock": "77'",
    "venue": "Signal Iduna Park",
    "usa": [
     "Fandango"
@@ -13397,9 +13397,9 @@
    "away": "Juventus",
    "hs": "0",
    "as": "0",
-   "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "live": true,
+   "state": "in",
+   "clock": "21'",
    "venue": "Giuseppe Sinigaglia",
    "usa": [
     "Paramount+"
@@ -13415,11 +13415,11 @@
    "date": "2026-11-29T19:45Z",
    "home": "Lyon",
    "away": "AS Monaco",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
-   "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "live": true,
+   "state": "in",
+   "clock": "23'",
    "venue": "Groupama Stadium",
    "usa": [
     "beIn Sports"
@@ -13436,10 +13436,10 @@
    "home": "Real Sociedad",
    "away": "Sevilla",
    "hs": "0",
-   "as": "0",
-   "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "as": "1",
+   "live": true,
+   "state": "in",
+   "clock": "4'",
    "venue": "Reale Arena",
    "usa": [
     "ESPN Deportes",
