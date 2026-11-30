@@ -2,6 +2,46 @@
  "news": [
   {
    "source": "BBC Sport",
+   "title": "In-form McBurnie leading 'surprise package' Hull's rise",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
+   "date": "2026-11-30T07:37:15+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9388/live/4fdea0c0-ec13-11f1-9038-b16c7ad68a5b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Hassan removes Celtic mentions from social media - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmvg2jne58qpo?at_medium=RSS&at_campaign=rss",
+   "summary": "Celtic winger removes Celtic mentions from social media as veteran former Dundee United player finds new club.",
+   "date": "2026-11-30T07:33:05+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94ef/live/0ee68470-ec90-11f1-a094-5fdc692f3e33.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmp3vep47pk0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "date": "2026-11-30T06:13:33+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Underdogs Wales aim to take down 'top dogs' Norway",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o?at_medium=RSS&at_campaign=rss",
+   "summary": "Wales forward Mared Griffiths believes they can shock \"top dogs\" Norway in their World Cup play-off, with the first leg in Cardiff on Tuesday.",
+   "date": "2026-11-30T05:19:59+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/243e/live/afc17010-ea71-11f1-a828-d384c0290f6b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Football Daily",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqk4wf?at_medium=RSS&at_campaign=rss",
+   "summary": "Dale Johnson, Adam Crafton & Lars Sivertsen join Rick & Lloyd after Arsenal v Man City.",
+   "date": "2026-11-30T01:06:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pntn4g.jpg"
+  },
+  {
+   "source": "BBC Sport",
    "title": "Did 'brilliant' Maddison mean to score direct from corner?",
    "link": "https://www.bbc.co.uk/sport/football/videos/c9zr51lmpj88o?at_medium=RSS&at_campaign=rss",
    "summary": "Match of the Day's Shay Given analyses James Maddison's performance for Tottenham in their 2-0 win against Sunderland, as the midfielder found the net twice, including a magnificent strike directly from a corner.",
@@ -38,52 +78,52 @@
    "link": "https://www.espn.com/soccer/story/_/id/50618473/uswnt-qualify-womens-world-cup",
    "summary": "The U.S. women's national team's 8-0 demolition of El Salvador on Friday clinched its place in next summer's World Cup, but qualifying was the easy part.",
    "date": "2026-11-29T23:10:28+00:00",
-   "image": null
-  },
-  {
-   "source": "The Guardian",
-   "title": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
-   "link": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
-   "summary": "Deportivo 1-5 Barcelona, Dortmund 1-2 LeverkusenComo outclass Juventus, Napoli held at SassuoloRaphinha hit a \u2060second-half hat-trick as Barcelona crushed \u2060Deportivo A \u2060Coru\u00f1a \u200b5-1 at Riazor on Sunday \u2060to move five\u2026",
-   "date": "2026-11-29T23:09:40+00:00",
-   "image": "https://i.guim.co.uk/img/media/03841a046e0ada6a0d87af8b845ae3209140f44f/446_116_3492_2793/master/3492.jpg?width=140&quality=85&auto=format&fit=max&s=34480406d4f7bf78a9336b3d069c8a8b"
-  },
-  {
-   "source": "ESPN",
-   "title": "Liverpool's draw at Everton is a reality check for Premier League title ambitions",
-   "link": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league",
-   "summary": "Perhaps it was a bridge too far to expect that Liverpool would cap off a dream week with a Premier League win at Everton in the 249th Merseyside derby.",
-   "date": "2026-11-29T23:09:12+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Premier League recap: Arsenal draw Man City; Liverpool draw Everton",
-   "link": "https://www.espn.com/soccer/story/_/id/50614433/live-updates-everton-liverpool-arsenal-manchester-city",
-   "summary": "Liverpool drew Everton, Arsenal and Manchester City drew each other, and more! Here is how Sunday's Premier League action happened.",
-   "date": "2026-11-29T23:09:12+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Man City 'waiting for an apology' after VAR waves off Gy\u00f6keres handball",
-   "link": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball",
-   "summary": "Manchester City manager Enzo Maresca said he is \"waiting for an apology\" from Premier League referee group Pro Ref after his team was denied a stoppage-time penalty in a 2-2 draw against Arsenal on Sunday.",
-   "date": "2026-11-29T22:42:45+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Arteta 'worried' Arsenal would concede penalty against City",
-   "link": "https://www.espn.com/soccer/story/_/id/50636048/mikel-arteta-arsenal-man-city-gyokeres",
-   "summary": "Mikel Arteta has admitted he was \"super worried\" that Arsenal would concede a late penalty against Manchester City as Viktor Gy\u00f6keres escaped censure for handball.",
-   "date": "2026-11-29T22:42:45+00:00",
    "image": null
   }
  ],
  "news_all": [
   {
    "source": "BBC Sport",
+   "title": "In-form McBurnie leading 'surprise package' Hull's rise",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
+   "date": "2026-11-30T07:37:15+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9388/live/4fdea0c0-ec13-11f1-9038-b16c7ad68a5b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Hassan removes Celtic mentions from social media - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmvg2jne58qpo?at_medium=RSS&at_campaign=rss",
+   "summary": "Celtic winger removes Celtic mentions from social media as veteran former Dundee United player finds new club.",
+   "date": "2026-11-30T07:33:05+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94ef/live/0ee68470-ec90-11f1-a094-5fdc692f3e33.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmp3vep47pk0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "date": "2026-11-30T06:13:33+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Underdogs Wales aim to take down 'top dogs' Norway",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o?at_medium=RSS&at_campaign=rss",
+   "summary": "Wales forward Mared Griffiths believes they can shock \"top dogs\" Norway in their World Cup play-off, with the first leg in Cardiff on Tuesday.",
+   "date": "2026-11-30T05:19:59+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/243e/live/afc17010-ea71-11f1-a828-d384c0290f6b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Football Daily",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqk4wf?at_medium=RSS&at_campaign=rss",
+   "summary": "Dale Johnson, Adam Crafton & Lars Sivertsen join Rick & Lloyd after Arsenal v Man City.",
+   "date": "2026-11-30T01:06:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pntn4g.jpg"
+  },
+  {
+   "source": "BBC Sport",
    "title": "Did 'brilliant' Maddison mean to score direct from corner?",
    "link": "https://www.bbc.co.uk/sport/football/videos/c9zr51lmpj88o?at_medium=RSS&at_campaign=rss",
    "summary": "Match of the Day's Shay Given analyses James Maddison's performance for Tottenham in their 2-0 win against Sunderland, as the midfielder found the net twice, including a magnificent strike directly from a corner.",
@@ -150,7 +190,7 @@
    "source": "ESPN",
    "title": "Man City 'waiting for an apology' after VAR waves off Gy\u00f6keres handball",
    "link": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball",
-   "summary": "Manchester City manager Enzo Maresca said he is \"waiting for an apology\" from Premier League referee group Pro Ref after his team was denied a stoppage-time penalty in a 2-2 draw against Arsenal on Sunday.",
+   "summary": "Manchester City will write to Pro Ref, and Enzo Maresca said he is awaiting \"an apology,\" after the VAR controversy against Arsenal.",
    "date": "2026-11-29T22:42:45+00:00",
    "image": null
   },
@@ -249,14 +289,6 @@
    "summary": "Watch highlights as Heart of Midlothian defeat Celtic 3-1 to move into third place in the Scottish Premiership, with the visitors left trailing leaders Rangers by two points.",
    "date": "2026-11-29T21:20:47+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dff/live/1856ea00-ec3f-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Elliot Anderson says Arsenal \u2018protected\u2019 by officials after City denied late penalty",
-   "link": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
-   "summary": "Midfielder fumes after \u2018blatant\u2019 handballManchester City demand \u2018full explanation\u2019Manchester City have demanded a \u201cfull explanation\u201d from Pro Ref for several \u201ckey decisions\u201d after they were denied a late penalty in a\u2026",
-   "date": "2026-11-29T21:20:44+00:00",
-   "image": "https://i.guim.co.uk/img/media/1c3b2c6a7b44663cce564110bcf356e8214bb8d8/255_0_2546_2037/master/2546.jpg?width=140&quality=85&auto=format&fit=max&s=5a7e2db016bee8750f5df6f5bf9c20d2"
   },
   {
    "source": "BBC Sport",
@@ -385,14 +417,6 @@
    "summary": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
    "date": "2026-11-29T19:02:26+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81e2/live/9c0b3b90-ec1b-11f1-b11d-3991e70125bb.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo?at_medium=RSS&at_campaign=rss",
-   "summary": "How Arsenal and Man City players rated in Sunday's Premier League match.",
-   "date": "2026-11-29T18:34:56+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/b88d59e0-ec31-11f1-99a1-253766e7ad8b.jpg"
   },
   {
    "source": "BBC Sport",
@@ -537,33 +561,15 @@
    "summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
    "date": "2026-11-29T14:59:24+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c7d/live/400cefd0-ec04-11f1-869f-09f725991889.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Point not good enough for Liverpool - Iraola",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cqd01d9k4k0zo?at_medium=RSS&at_campaign=rss",
-   "summary": "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1.",
-   "date": "2026-11-29T14:45:28+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ae3/live/4c7c1a00-ec01-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "source": "ESPN",
-   "title": "Forget January, Man United's fight to avoid relegation starts now",
-   "link": "https://www.espn.com/soccer/story/_/id/50623674/manchester-united-pochettino-relegation-december",
-   "summary": "Mauricio Pochettino has a favorable run of matches to turn his new team's season around, but in the battle for Premier League survival, there is no longer any margin for error",
-   "date": "2026-11-29T14:12:19+00:00",
-   "image": null
-  },
-  {
-   "source": "The Guardian",
-   "title": "Swansea soar to take south Wales derby spoils and leave Cardiff flagging",
-   "link": "https://www.theguardian.com/football/2026/nov/29/swansea-cardiff-championship-match-report",
-   "summary": "Swansea claimed the south Wales derby bragging rights with a 3-0 win over Cardiff to return to the Championship playoff places. Joseph Opoku, the Cardiff-born captain Ben Cabango and Zan Vipotnik were on target as\u2026",
-   "date": "2026-11-29T14:05:34+00:00",
-   "image": "https://i.guim.co.uk/img/media/21e38017091a9eabe74fd73d85f332a3c8514152/456_136_4830_3864/master/4830.jpg?width=140&quality=85&auto=format&fit=max&s=20e476ff5ea9b01bf17295219aa64f7e"
   }
  ],
  "videos": [
+  {
+   "channel": "FIFA",
+   "id": "Rdm_xCQZYIU",
+   "title": "Switzerland v Colombia | Round of 16 | 2026 World Cup EXTENDED HIGHLIGHTS",
+   "date": "2026-11-30T06:30:24+00:00"
+  },
   {
    "channel": "FIFA",
    "id": "gYgisl-JGXk",
@@ -665,12 +671,6 @@
    "id": "rr2jU3wKMsA",
    "title": "REAL SOCIEDAD 2 - 4 SEVILLA FC | RESUMEN LALIGA EA SPORTS",
    "date": "2026-11-29T22:13:07+00:00"
-  },
-  {
-   "channel": "Premier League",
-   "id": "gha7xIkWFgo",
-   "title": "EVERY Goal In Matchweek 12 | 2026/27 Premier League Highlights",
-   "date": "2026-11-29T22:01:16+00:00"
   },
   {
    "channel": "LaLiga",
