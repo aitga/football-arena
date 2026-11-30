@@ -2,11 +2,19 @@
  "news": [
   {
    "source": "BBC Sport",
-   "title": "Listen: The Monday Night Club",
-   "link": "https://www.bbc.co.uk/sounds/play/m00352cn?at_medium=RSS&at_campaign=rss",
-   "summary": "Mark Chapman and guests debate the weekend's football.",
-   "date": "2026-11-30T21:00:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg"
+   "title": "Football Daily",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqpyml?at_medium=RSS&at_campaign=rss",
+   "summary": "Mark Chapman is joined by Chris Sutton, Andros Townsend and Rory Smith.",
+   "date": "2026-11-30T21:23:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pnbcz4.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "VAR is not going to go away and it may have just done Manchester City a favour | Barney Ronay",
+   "link": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
+   "summary": "Rather than bemoan a system that broadcasters love in the age of endless content, City would be better off using rage over the Gy\u00f6keres event to fuel their season\u201cThe monkey\u2019s out of the bottle, man.\u201d \u201cThat\u2019s not, like,\u2026",
+   "date": "2026-11-30T21:00:40+00:00",
+   "image": "https://i.guim.co.uk/img/media/74d7a21151541abfc22707cfcf86e820131bf6bc/691_373_3613_2892/master/3613.jpg?width=140&quality=85&auto=format&fit=max&s=6d095b85b1446aed74bfccd7ad7c9a00"
   },
   {
    "source": "BBC Sport",
@@ -46,7 +54,7 @@
    "link": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
    "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
    "date": "2026-11-30T18:59:27+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4eed/live/36585e70-ecdb-11f1-bea7-dbdff43ac2cf.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebd4/live/25077e60-ed0a-11f1-80a2-134e283dd7fd.jpg"
   },
   {
    "source": "The Guardian",
@@ -71,24 +79,24 @@
    "summary": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
    "date": "2026-11-30T18:08:40+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "How to follow Women's World Cup play-off qualifiers on BBC",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o?at_medium=RSS&at_campaign=rss",
-   "summary": "Our Ask Me Anything team tell you how to follow the Women's World Cup play-off qualifiers on the BBC.",
-   "date": "2026-11-30T17:54:33+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713c/live/37e40dc0-e989-11f1-a094-5fdc692f3e33.png"
   }
  ],
  "news_all": [
   {
    "source": "BBC Sport",
-   "title": "Listen: The Monday Night Club",
-   "link": "https://www.bbc.co.uk/sounds/play/m00352cn?at_medium=RSS&at_campaign=rss",
-   "summary": "Mark Chapman and guests debate the weekend's football.",
-   "date": "2026-11-30T21:00:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg"
+   "title": "Football Daily",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqpyml?at_medium=RSS&at_campaign=rss",
+   "summary": "Mark Chapman is joined by Chris Sutton, Andros Townsend and Rory Smith.",
+   "date": "2026-11-30T21:23:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pnbcz4.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "VAR is not going to go away and it may have just done Manchester City a favour | Barney Ronay",
+   "link": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
+   "summary": "Rather than bemoan a system that broadcasters love in the age of endless content, City would be better off using rage over the Gy\u00f6keres event to fuel their season\u201cThe monkey\u2019s out of the bottle, man.\u201d \u201cThat\u2019s not, like,\u2026",
+   "date": "2026-11-30T21:00:40+00:00",
+   "image": "https://i.guim.co.uk/img/media/74d7a21151541abfc22707cfcf86e820131bf6bc/691_373_3613_2892/master/3613.jpg?width=140&quality=85&auto=format&fit=max&s=6d095b85b1446aed74bfccd7ad7c9a00"
   },
   {
    "source": "BBC Sport",
@@ -128,7 +136,7 @@
    "link": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
    "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
    "date": "2026-11-30T18:59:27+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4eed/live/36585e70-ecdb-11f1-bea7-dbdff43ac2cf.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebd4/live/25077e60-ed0a-11f1-80a2-134e283dd7fd.jpg"
   },
   {
    "source": "The Guardian",
@@ -217,14 +225,6 @@
    "summary": "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France.",
    "date": "2026-11-30T14:48:06+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51d6/live/99091de0-ecc5-11f1-b324-798a232d0975.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Manchester City cheats verdict leaves feeling in squad that referees are doing them no favours",
-   "link": "https://www.theguardian.com/football/2026/nov/30/manchester-city-feeling-in-squad-referees-no-favours-cheats-verdict-arsenal-premier-league",
-   "summary": "City reportedly complain about five calls in Arsenal drawPlayers reluctant to go public with appeal result pendingManchester City continue to rage about the refereeing decisions in the 2-2 draw at Arsenal on Sunday,\u2026",
-   "date": "2026-11-30T14:20:55+00:00",
-   "image": "https://i.guim.co.uk/img/media/932a76f952bd080f39beb6f994aedf2e2d483961/179_0_2412_1930/master/2412.jpg?width=140&quality=85&auto=format&fit=max&s=9ca54d3b51a63b4fd19a8d4183fed46b"
   },
   {
    "source": "The Guardian",
@@ -377,14 +377,6 @@
    "summary": "Wales forward Mared Griffiths believes they can shock \"top dogs\" Norway in their World Cup play-off, with the first leg in Cardiff on Tuesday.",
    "date": "2026-11-30T05:19:59+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/243e/live/afc17010-ea71-11f1-a828-d384c0290f6b.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Football Daily",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pqk4wf?at_medium=RSS&at_campaign=rss",
-   "summary": "Dale Johnson, Adam Crafton & Lars Sivertsen join Rick & Lloyd after Arsenal v Man City.",
-   "date": "2026-11-30T01:06:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pntn4g.jpg"
   },
   {
    "source": "BBC Sport",
@@ -561,9 +553,23 @@
    "summary": "Bournemouth head coach Marco Rose highlights the \"quality\" and \"togetherness\" of his side in their sixth successive victory in the Premier League, this time defeating Fulham at Craven Cottage.",
    "date": "2026-11-29T16:48:06+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd2b/live/23881290-ec13-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Newcastle hold on after Barnes\u2019s early penalty and bring Brighton back down to earth",
+   "link": "https://www.theguardian.com/football/2026/nov/29/brighton-newcastle-premier-league-match-report",
+   "summary": "Another defeat for Brighton. Their dream sequence is grinding to a halt. A resetting of targets is in order, fantasies of a title challenge slipping from reality. Champions League football next season remains very much\u2026",
+   "date": "2026-11-29T16:25:20+00:00",
+   "image": "https://i.guim.co.uk/img/media/755dc6894848f88ff60e8fe7815745eed409b594/348_455_2738_2190/master/2738.jpg?width=140&quality=85&auto=format&fit=max&s=ca74bcb94276dadc85b8b05db819cdf7"
   }
  ],
  "videos": [
+  {
+   "channel": "LaLiga",
+   "id": "r7LqscBwV0Y",
+   "title": "RCD ESPANYOL 0 - 0 GETAFE CF | RESUMEN LALIGA EA SPORTS",
+   "date": "2026-11-30T22:10:53+00:00"
+  },
   {
    "channel": "Serie A",
    "id": "Fo5SOIdAiQ0",
@@ -667,10 +673,22 @@
    "date": "2026-11-29T23:00:20+00:00"
   },
   {
-   "channel": "Bundesliga",
-   "id": "tVlC7DCIzsM",
-   "title": "All Highlights | Bundesliga | Matchday 11",
-   "date": "2026-11-29T23:00:14+00:00"
+   "channel": "LaLiga",
+   "id": "Qt-fV4SptJI",
+   "title": "\u00a1Qu\u00e9 parad\u00f3n! \ud83e\udd2f",
+   "date": "2026-11-30T22:16:23+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "xTQNjvQGwDI",
+   "title": "\ud83e\udee3\ud83e\udee3\ud83e\udee3",
+   "date": "2026-11-30T21:56:54+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "f9dzZ3uJ044",
+   "title": "\ud835\uddd7\ud835\uddd4\ud835\udde9\ud835\udddc\ud835\uddd7 \ud835\udde6\ud835\udde2\ud835\udde5\ud835\udddc\ud835\uddd4. \ud83e\udde4",
+   "date": "2026-11-30T21:38:10+00:00"
   },
   {
    "channel": "LaLiga",
@@ -689,24 +707,6 @@
    "id": "033m1IQ-tFc",
    "title": "\ud83d\udd34 PRE-MATCH LIVE | CAGLIARI-MILAN | Serie A Enilive 2026/27",
    "date": "2026-11-30T19:43:17+00:00"
-  },
-  {
-   "channel": "Premier League",
-   "id": "BN5fuhs00I0",
-   "title": "Ayyoub Bouaddi Is Magic! \ud83e\ude84",
-   "date": "2026-11-30T18:00:09+00:00"
-  },
-  {
-   "channel": "Premier League",
-   "id": "1Zcemc-6Puk",
-   "title": "Targeting Liverpool assets over festive fixtures | FPL Podcast 2026/27",
-   "date": "2026-11-30T17:01:13+00:00"
-  },
-  {
-   "channel": "Serie A",
-   "id": "uvM-pEGtxqU",
-   "title": "Como's football is something else \ud83e\ude84",
-   "date": "2026-11-30T17:00:08+00:00"
   }
  ],
  "fixtures": [
@@ -1149,9 +1149,9 @@
    "away": "AC Milan",
    "hs": "0",
    "as": "1",
-   "live": true,
-   "state": "in",
-   "clock": "59'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+4'",
    "venue": "Unipol Domus",
    "usa": [
     "Paramount+"
@@ -1169,9 +1169,9 @@
    "away": "Getafe",
    "hs": "0",
    "as": "0",
-   "live": true,
-   "state": "in",
-   "clock": "45'+1'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+6'",
    "venue": "RCDE Stadium",
    "usa": [
     "ESPN Deportes",
@@ -2812,6 +2812,20 @@
      {
       "group": "",
       "rank": "11",
+      "team": "Espanyol",
+      "short": "Espanyol",
+      "p": "14",
+      "w": "4",
+      "d": "4",
+      "l": "6",
+      "gd": "0",
+      "pts": "16",
+      "zone": "",
+      "zone_name": ""
+     },
+     {
+      "group": "",
+      "rank": "12",
       "team": "Osasuna",
       "short": "Osasuna",
       "p": "14",
@@ -2820,20 +2834,6 @@
       "l": "6",
       "gd": "-10",
       "pts": "16",
-      "zone": "",
-      "zone_name": ""
-     },
-     {
-      "group": "",
-      "rank": "12",
-      "team": "Espanyol",
-      "short": "Espanyol",
-      "p": "13",
-      "w": "4",
-      "d": "3",
-      "l": "6",
-      "gd": "0",
-      "pts": "15",
       "zone": "",
       "zone_name": ""
      },
@@ -2896,6 +2896,20 @@
      {
       "group": "",
       "rank": "17",
+      "team": "Getafe",
+      "short": "Getafe",
+      "p": "14",
+      "w": "3",
+      "d": "4",
+      "l": "7",
+      "gd": "-13",
+      "pts": "13",
+      "zone": "",
+      "zone_name": ""
+     },
+     {
+      "group": "",
+      "rank": "18",
       "team": "Levante",
       "short": "Levante",
       "p": "14",
@@ -2903,20 +2917,6 @@
       "d": "6",
       "l": "6",
       "gd": "-7",
-      "pts": "12",
-      "zone": "",
-      "zone_name": ""
-     },
-     {
-      "group": "",
-      "rank": "18",
-      "team": "Getafe",
-      "short": "Getafe",
-      "p": "13",
-      "w": "3",
-      "d": "3",
-      "l": "7",
-      "gd": "-13",
       "pts": "12",
       "zone": "#FF7F84",
       "zone_name": "Relegation"
@@ -3097,6 +3097,20 @@
      {
       "group": "",
       "rank": "4",
+      "team": "AC Milan",
+      "short": "Milan",
+      "p": "13",
+      "w": "9",
+      "d": "3",
+      "l": "1",
+      "gd": "+15",
+      "pts": "30",
+      "zone": "#81D6AC",
+      "zone_name": "Champions League"
+     },
+     {
+      "group": "",
+      "rank": "5",
       "team": "Como",
       "short": "Como",
       "p": "13",
@@ -3105,20 +3119,6 @@
       "l": "2",
       "gd": "+13",
       "pts": "29",
-      "zone": "#81D6AC",
-      "zone_name": "Champions League"
-     },
-     {
-      "group": "",
-      "rank": "5",
-      "team": "AC Milan",
-      "short": "Milan",
-      "p": "12",
-      "w": "8",
-      "d": "3",
-      "l": "1",
-      "gd": "+14",
-      "pts": "27",
       "zone": "#B2BFD0",
       "zone_name": "Europa League"
      },
@@ -3195,12 +3195,12 @@
      {
       "group": "",
       "rank": "11",
-      "team": "Cagliari",
-      "short": "Cagliari",
-      "p": "12",
+      "team": "Genoa",
+      "short": "Genoa",
+      "p": "13",
       "w": "5",
       "d": "1",
-      "l": "6",
+      "l": "7",
       "gd": "-7",
       "pts": "16",
       "zone": "",
@@ -3209,13 +3209,13 @@
      {
       "group": "",
       "rank": "12",
-      "team": "Genoa",
-      "short": "Genoa",
+      "team": "Cagliari",
+      "short": "Cagliari",
       "p": "13",
       "w": "5",
       "d": "1",
       "l": "7",
-      "gd": "-7",
+      "gd": "-8",
       "pts": "16",
       "zone": "",
       "zone_name": ""
@@ -5368,18 +5368,18 @@
    },
    {
     "l": "esp",
-    "name": "Osasuna",
-    "short": "Osasuna",
-    "keys": [
-     "osasuna"
-    ]
-   },
-   {
-    "l": "esp",
     "name": "Espanyol",
     "short": "Espanyol",
     "keys": [
      "espanyol"
+    ]
+   },
+   {
+    "l": "esp",
+    "name": "Osasuna",
+    "short": "Osasuna",
+    "keys": [
+     "osasuna"
     ]
    },
    {
@@ -5418,18 +5418,18 @@
    },
    {
     "l": "esp",
-    "name": "Levante",
-    "short": "Levante",
-    "keys": [
-     "levante"
-    ]
-   },
-   {
-    "l": "esp",
     "name": "Getafe",
     "short": "Getafe",
     "keys": [
      "getafe"
+    ]
+   },
+   {
+    "l": "esp",
+    "name": "Levante",
+    "short": "Levante",
+    "keys": [
+     "levante"
     ]
    },
    {
@@ -5476,19 +5476,19 @@
    },
    {
     "l": "ita",
-    "name": "Como",
-    "short": "Como",
-    "keys": [
-     "como"
-    ]
-   },
-   {
-    "l": "ita",
     "name": "AC Milan",
     "short": "Milan",
     "keys": [
      "ac milan",
      "milan"
+    ]
+   },
+   {
+    "l": "ita",
+    "name": "Como",
+    "short": "Como",
+    "keys": [
+     "como"
     ]
    },
    {
@@ -5534,18 +5534,18 @@
    },
    {
     "l": "ita",
-    "name": "Cagliari",
-    "short": "Cagliari",
-    "keys": [
-     "cagliari"
-    ]
-   },
-   {
-    "l": "ita",
     "name": "Genoa",
     "short": "Genoa",
     "keys": [
      "genoa"
+    ]
+   },
+   {
+    "l": "ita",
+    "name": "Cagliari",
+    "short": "Cagliari",
+    "keys": [
+     "cagliari"
     ]
    },
    {
@@ -13393,9 +13393,9 @@
    "away": "AC Milan",
    "hs": "0",
    "as": "1",
-   "live": true,
-   "state": "in",
-   "clock": "59'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+4'",
    "venue": "Unipol Domus",
    "usa": [
     "Paramount+"
@@ -13413,9 +13413,9 @@
    "away": "Getafe",
    "hs": "0",
    "as": "0",
-   "live": true,
-   "state": "in",
-   "clock": "45'+1'",
+   "live": false,
+   "state": "post",
+   "clock": "90'+6'",
    "venue": "RCDE Stadium",
    "usa": [
     "ESPN Deportes",
