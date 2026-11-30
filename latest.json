@@ -1,87 +1,239 @@
 {
  "news": [
   {
-   "source": "BBC Sport",
-   "title": "In-form McBurnie leading 'surprise package' Hull's rise",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
-   "date": "2026-11-30T07:37:15+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9388/live/4fdea0c0-ec13-11f1-9038-b16c7ad68a5b.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Hassan removes Celtic mentions from social media - gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmvg2jne58qpo?at_medium=RSS&at_campaign=rss",
-   "summary": "Celtic winger removes Celtic mentions from social media as veteran former Dundee United player finds new club.",
-   "date": "2026-11-30T07:33:05+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94ef/live/0ee68470-ec90-11f1-a094-5fdc692f3e33.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmp3vep47pk0o?at_medium=RSS&at_campaign=rss",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "date": "2026-11-30T06:13:33+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Underdogs Wales aim to take down 'top dogs' Norway",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c3y0xq4050z5o?at_medium=RSS&at_campaign=rss",
-   "summary": "Wales forward Mared Griffiths believes they can shock \"top dogs\" Norway in their World Cup play-off, with the first leg in Cardiff on Tuesday.",
-   "date": "2026-11-30T05:19:59+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/243e/live/afc17010-ea71-11f1-a828-d384c0290f6b.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Football Daily",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pqk4wf?at_medium=RSS&at_campaign=rss",
-   "summary": "Dale Johnson, Adam Crafton & Lars Sivertsen join Rick & Lloyd after Arsenal v Man City.",
-   "date": "2026-11-30T01:06:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pntn4g.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Did 'brilliant' Maddison mean to score direct from corner?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c9zr51lmpj88o?at_medium=RSS&at_campaign=rss",
-   "summary": "Match of the Day's Shay Given analyses James Maddison's performance for Tottenham in their 2-0 win against Sunderland, as the midfielder found the net twice, including a magnificent strike directly from a corner.",
-   "date": "2026-11-30T00:21:19+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4150/live/472abd20-ec53-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&at_campaign=rss",
-   "summary": "Match of the Day's Shay Given believes that Arsenal's second goal should not have stood, as he says Gabriel fouled Man City goalkeeper Gianluigi Donnarumma in an incident that was checked by VAR.",
-   "date": "2026-11-30T00:05:05+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dcf/live/b2b54d30-ec49-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "'Clear as day!' - pundits baffled by Gyokeres handball call",
-   "link": "https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o?at_medium=RSS&at_campaign=rss",
-   "summary": "Match of the Day's Gabby Logan, Conor Coady and Shay Given question the decision not to award a penalty for handball by Viktor Gyokeres in Arsenal's draw with Man City.",
-   "date": "2026-11-30T00:05:03+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a67e/live/be7ed6a0-ec48-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Has Scotland got another three-team title race on its hands?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss",
-   "summary": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
-   "date": "2026-11-29T23:16:23+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77cc/live/96c76120-ec4a-11f1-a094-5fdc692f3e33.png"
+   "source": "ESPN",
+   "title": "Transfer rumors, news: Is Spurs' Richarlison the answer to Man United woes?",
+   "link": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison",
+   "summary": "Tottenham Hotspur striker Richarlison may be out of favor at his club, but Manchester United are considering a January swoop. Transfer Talk has the latest.",
+   "date": "2026-11-30T09:07:19+00:00",
+   "image": null
   },
   {
    "source": "ESPN",
-   "title": "The USWNT is going to the World Cup. Now the real work begins",
-   "link": "https://www.espn.com/soccer/story/_/id/50618473/uswnt-qualify-womens-world-cup",
-   "summary": "The U.S. women's national team's 8-0 demolition of El Salvador on Friday clinched its place in next summer's World Cup, but qualifying was the easy part.",
-   "date": "2026-11-29T23:10:28+00:00",
+   "title": "Of the USMNT players linked to Man United, who could help?",
+   "link": "https://www.espn.com/soccer/story/_/id/50607825/usmnt-man-united-pochettino-transfers-sign-premier-league-usa",
+   "summary": "Now that USMNT manager Mauricio Pochettino has taken over Man United, would it make sense for USMNT players to join their ex-coach?",
+   "date": "2026-11-30T09:06:53+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "VAR review: Man City robbed of deserved penalty vs. Arsenal in huge error",
+   "link": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+   "summary": "Manchester City felt they should have had a late penalty when the ball appeared to strike the arm of Arsenal's Viktor Gy\u00f6keres. Our resident ref, Andy Davies, explains all.",
+   "date": "2026-11-30T08:41:53+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Inter Miami's lost identity cost the team, Lionel Messi another shot at MLS Cup",
+   "link": "https://www.espn.com/soccer/story/_/id/50620427/lionel-messi-inter-miami-mls-cup",
+   "summary": "The holders' bid to retain ended in Round 1 of the playoffs after a season of multiple coaching changes and an over-reliance on their star player.",
+   "date": "2026-11-30T08:40:16+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Liverpool's draw at Everton is a reality check for Premier League title ambitions",
+   "link": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league",
+   "summary": "Perhaps it was a bridge too far to expect that Liverpool would cap off a dream week with a Premier League win at Everton in the 249th Merseyside derby.",
+   "date": "2026-11-30T08:38:57+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Man City demand answers from Pro Ref over Arsenal VAR controversy",
+   "link": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball",
+   "summary": "Manchester City will write to Pro Ref, and Enzo Maresca said he is awaiting \"an apology,\" after the VAR controversy against Arsenal.",
+   "date": "2026-11-30T08:37:55+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Arteta 'worried' Arsenal would concede penalty against City",
+   "link": "https://www.espn.com/soccer/story/_/id/50636048/mikel-arteta-arsenal-man-city-gyokeres",
+   "summary": "Mikel Arteta has admitted he was \"super worried\" that Arsenal would concede a late penalty against Manchester City as Viktor Gy\u00f6keres escaped censure for handball.",
+   "date": "2026-11-30T08:37:55+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Flick in awe of Raphinha's 'hunger' after third hat trick of season for Bar\u00e7a",
+   "link": "https://www.espn.com/soccer/story/_/id/50634597/flick-awe-raphinha-third-hat-trick-barcelona",
+   "summary": "Barcelona coach Hansi Flick is in awe of Raphinha's hunger for goals after the Brazilian netted his third hat-trick of the season in Sunday's 5-1 victory over Deportivo A Coru\u00f1a in LaLiga.",
+   "date": "2026-11-30T08:37:55+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Kolo Muani sent off for forceful slap to Como defender's face as Juventus lose",
+   "link": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
+   "summary": "Juventus forward Randal Kolo Muani was sent off in the fifth minute for slapping Como defender \u00c1lex Valle in the face in a Serie A match on Sunday.",
+   "date": "2026-11-30T08:37:55+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Man United avoid humiliating drop to bottom of Premier League table",
+   "link": "https://www.espn.com/soccer/story/_/id/50632397/man-united-premier-league",
+   "summary": "Manchester United avoided the humiliation of dropping to the bottom of the Premier League table on Sunday after Crystal Palace lost 3-2 at home to Hull City.",
+   "date": "2026-11-30T08:37:55+00:00",
    "image": null
   }
  ],
  "news_all": [
+  {
+   "source": "ESPN",
+   "title": "Transfer rumors, news: Is Spurs' Richarlison the answer to Man United woes?",
+   "link": "https://www.espn.com/soccer/story/_/id/50643017/transfer-rumors-news-man-united-spurs-richarlison",
+   "summary": "Tottenham Hotspur striker Richarlison may be out of favor at his club, but Manchester United are considering a January swoop. Transfer Talk has the latest.",
+   "date": "2026-11-30T09:07:19+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Of the USMNT players linked to Man United, who could help?",
+   "link": "https://www.espn.com/soccer/story/_/id/50607825/usmnt-man-united-pochettino-transfers-sign-premier-league-usa",
+   "summary": "Now that USMNT manager Mauricio Pochettino has taken over Man United, would it make sense for USMNT players to join their ex-coach?",
+   "date": "2026-11-30T09:06:53+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "VAR review: Man City robbed of deserved penalty vs. Arsenal in huge error",
+   "link": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+   "summary": "Manchester City felt they should have had a late penalty when the ball appeared to strike the arm of Arsenal's Viktor Gy\u00f6keres. Our resident ref, Andy Davies, explains all.",
+   "date": "2026-11-30T08:41:53+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Inter Miami's lost identity cost the team, Lionel Messi another shot at MLS Cup",
+   "link": "https://www.espn.com/soccer/story/_/id/50620427/lionel-messi-inter-miami-mls-cup",
+   "summary": "The holders' bid to retain ended in Round 1 of the playoffs after a season of multiple coaching changes and an over-reliance on their star player.",
+   "date": "2026-11-30T08:40:16+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Liverpool's draw at Everton is a reality check for Premier League title ambitions",
+   "link": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league",
+   "summary": "Perhaps it was a bridge too far to expect that Liverpool would cap off a dream week with a Premier League win at Everton in the 249th Merseyside derby.",
+   "date": "2026-11-30T08:38:57+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Man City demand answers from Pro Ref over Arsenal VAR controversy",
+   "link": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball",
+   "summary": "Manchester City will write to Pro Ref, and Enzo Maresca said he is awaiting \"an apology,\" after the VAR controversy against Arsenal.",
+   "date": "2026-11-30T08:37:55+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Arteta 'worried' Arsenal would concede penalty against City",
+   "link": "https://www.espn.com/soccer/story/_/id/50636048/mikel-arteta-arsenal-man-city-gyokeres",
+   "summary": "Mikel Arteta has admitted he was \"super worried\" that Arsenal would concede a late penalty against Manchester City as Viktor Gy\u00f6keres escaped censure for handball.",
+   "date": "2026-11-30T08:37:55+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Flick in awe of Raphinha's 'hunger' after third hat trick of season for Bar\u00e7a",
+   "link": "https://www.espn.com/soccer/story/_/id/50634597/flick-awe-raphinha-third-hat-trick-barcelona",
+   "summary": "Barcelona coach Hansi Flick is in awe of Raphinha's hunger for goals after the Brazilian netted his third hat-trick of the season in Sunday's 5-1 victory over Deportivo A Coru\u00f1a in LaLiga.",
+   "date": "2026-11-30T08:37:55+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Kolo Muani sent off for forceful slap to Como defender's face as Juventus lose",
+   "link": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
+   "summary": "Juventus forward Randal Kolo Muani was sent off in the fifth minute for slapping Como defender \u00c1lex Valle in the face in a Serie A match on Sunday.",
+   "date": "2026-11-30T08:37:55+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Man United avoid humiliating drop to bottom of Premier League table",
+   "link": "https://www.espn.com/soccer/story/_/id/50632397/man-united-premier-league",
+   "summary": "Manchester United avoided the humiliation of dropping to the bottom of the Premier League table on Sunday after Crystal Palace lost 3-2 at home to Hull City.",
+   "date": "2026-11-30T08:37:55+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Bayern Munich's Manuel Neuer hints at retirement at the end of the season",
+   "link": "https://www.espn.com/soccer/story/_/id/50636837/manuel-neuer-bayern-munich",
+   "summary": "Bayern Munich goalkeeper Manuel Neuer has indicated he will retire at the end of the season, bringing to an end a career which shaped how modern goalkeepers play.",
+   "date": "2026-11-30T08:37:55+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Liverpool's Iraola backs Frimpong after derby own goal: 'He played really well'",
+   "link": "https://www.espn.com/soccer/story/_/id/50632805/iraola-backs-frimpong-own-goal-everton",
+   "summary": "Liverpool boss Andoni Iraola has backed Jeremie Frimpong after the defender scored an own goal in his team's 1-1 draw with Everton on Sunday.",
+   "date": "2026-11-30T08:37:55+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Ibrahimovic-owned club beaten by minnows to Swedish title",
+   "link": "https://www.espn.com/soccer/story/_/id/50634100/ibrahimovic-owned-club-lose-swedish-league-title",
+   "summary": "A year after a team from a fishing village won the title, the Swedish league has another unlikely first-time champion as Sirius beat Hammarby -- the club co-owned by Zlatan Ibrahimovic -- to the title.",
+   "date": "2026-11-30T08:37:55+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "\u2728 Maddison joins U.S. stars Rapinoe, Pulisic in pantheon of great Olimpico goals",
+   "link": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals",
+   "summary": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
+   "date": "2026-11-30T08:37:55+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "How City (almost) beat Arsenal by embracing a more physical style",
+   "link": "https://www.espn.com/soccer/story/_/id/50642037/manchester-city-arsenal-premier-league-tactics-analysis",
+   "summary": "Manchester City matched Arsenal's physicality, finally using Erling Haaland as a target man to reap rewards.",
+   "date": "2026-11-30T08:36:41+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "A thriller between the Premier League's top 2 teams is overshadowed by controversy",
+   "link": "https://www.espn.com/soccer/story/_/id/50634488/arsenal-man-city-referee-controversy-var-penalty-thriller-premier-league",
+   "summary": "Arsenal and Man City gave us a top-of-the-table thriller with lots to dig into -- instead, everyone's talking about the referee.",
+   "date": "2026-11-30T08:35:20+00:00",
+   "image": null
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Brazil legend Neymar passes 500 career goals",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+   "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+   "date": "2026-11-30T08:07:46+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8385/live/1c46b370-ec8f-11f1-bf89-5bbb1169d5f9.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Premier League: 10 talking points from the weekend\u2019s action",
+   "link": "https://www.theguardian.com/football/2026/nov/30/premier-league-10-talking-points-from-the-weekend-action",
+   "summary": "Manchester City\u2019s new midfield clicks into gear, Brentford race away from United and Bradley Barcola strugglesPremier League table | Top scorers | Get Football DailyManchester City left the Emirates feeling aggrieved\u2026",
+   "date": "2026-11-30T08:00:33+00:00",
+   "image": "https://i.guim.co.uk/img/media/9566b6204d8cb3c1bd9bbe18a6eb142913226a99/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c1ab80976566e98be29f4104deecbc23"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Podcast: Why McPake is impossible to ignore & is Scottish football improving?",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqk0vs?at_medium=RSS&at_campaign=rss",
+   "summary": "A deep dive into Josh McPake's impressive form and the recent Premiership goal glut.",
+   "date": "2026-11-30T08:00:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqk0x8.jpg"
+  },
   {
    "source": "BBC Sport",
    "title": "In-form McBurnie leading 'surprise package' Hull's rise",
@@ -171,94 +323,6 @@
    "image": "https://i.guim.co.uk/img/media/03841a046e0ada6a0d87af8b845ae3209140f44f/446_116_3492_2793/master/3492.jpg?width=140&quality=85&auto=format&fit=max&s=34480406d4f7bf78a9336b3d069c8a8b"
   },
   {
-   "source": "ESPN",
-   "title": "Liverpool's draw at Everton is a reality check for Premier League title ambitions",
-   "link": "https://www.espn.com/soccer/story/_/id/50633431/liverpool-everton-merseyside-derby-premier-league",
-   "summary": "Perhaps it was a bridge too far to expect that Liverpool would cap off a dream week with a Premier League win at Everton in the 249th Merseyside derby.",
-   "date": "2026-11-29T23:09:12+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Premier League recap: Arsenal draw Man City; Liverpool draw Everton",
-   "link": "https://www.espn.com/soccer/story/_/id/50614433/live-updates-everton-liverpool-arsenal-manchester-city",
-   "summary": "Liverpool drew Everton, Arsenal and Manchester City drew each other, and more! Here is how Sunday's Premier League action happened.",
-   "date": "2026-11-29T23:09:12+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Man City 'waiting for an apology' after VAR waves off Gy\u00f6keres handball",
-   "link": "https://www.espn.com/soccer/story/_/id/50635950/man-city-apology-var-gyokeres-handball",
-   "summary": "Manchester City will write to Pro Ref, and Enzo Maresca said he is awaiting \"an apology,\" after the VAR controversy against Arsenal.",
-   "date": "2026-11-29T22:42:45+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Arteta 'worried' Arsenal would concede penalty against City",
-   "link": "https://www.espn.com/soccer/story/_/id/50636048/mikel-arteta-arsenal-man-city-gyokeres",
-   "summary": "Mikel Arteta has admitted he was \"super worried\" that Arsenal would concede a late penalty against Manchester City as Viktor Gy\u00f6keres escaped censure for handball.",
-   "date": "2026-11-29T22:42:45+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Flick in awe of Raphinha's 'hunger' after third hat trick of season for Bar\u00e7a",
-   "link": "https://www.espn.com/soccer/story/_/id/50634597/flick-awe-raphinha-third-hat-trick-barcelona",
-   "summary": "Barcelona coach Hansi Flick is in awe of Raphinha's hunger for goals after the Brazilian netted his third hat-trick of the season in Sunday's 5-1 victory over Deportivo A Coru\u00f1a in LaLiga.",
-   "date": "2026-11-29T22:42:45+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Man United avoid humiliating drop to bottom of Premier League table",
-   "link": "https://www.espn.com/soccer/story/_/id/50632397/man-united-premier-league",
-   "summary": "Manchester United avoided the humiliation of dropping to the bottom of the Premier League table on Sunday after Crystal Palace lost 3-2 at home to Hull City.",
-   "date": "2026-11-29T22:42:45+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Bayern Munich's Manuel Neuer hints at retirement at the end of the season",
-   "link": "https://www.espn.com/soccer/story/_/id/50636837/manuel-neuer-bayern-munich",
-   "summary": "Bayern Munich goalkeeper Manuel Neuer has indicated he will retire at the end of the season, bringing to an end a career which shaped how modern goalkeepers play.",
-   "date": "2026-11-29T22:42:45+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Liverpool's Iraola backs Frimpong after derby own goal: 'He played really well'",
-   "link": "https://www.espn.com/soccer/story/_/id/50632805/iraola-backs-frimpong-own-goal-everton",
-   "summary": "Liverpool boss Andoni Iraola has backed Jeremie Frimpong after the defender scored an own goal in his team's 1-1 draw with Everton on Sunday.",
-   "date": "2026-11-29T22:42:45+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Ibrahimovic-owned club beaten by minnows to Swedish title",
-   "link": "https://www.espn.com/soccer/story/_/id/50634100/ibrahimovic-owned-club-lose-swedish-league-title",
-   "summary": "A year after a team from a fishing village won the title, the Swedish league has another unlikely first-time champion as Sirius beat Hammarby -- the club co-owned by Zlatan Ibrahimovic -- to the title.",
-   "date": "2026-11-29T22:42:45+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "\u2728 Maddison joins U.S. stars Rapinoe, Pulisic in pantheon of great Olimpico goals",
-   "link": "https://www.espn.com/soccer/story/_/id/46407078/celebrating-olimpico-one-soccers-most-audacious-goals",
-   "summary": "Tottenham's James Maddison joined an elite list by scoring a goal direct from a corner. Known in soccer as an Olimpico, here are some of the very best.",
-   "date": "2026-11-29T22:42:45+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Kolo Muani sent off for forceful slap to Como defender's face as Juventus lose",
-   "link": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
-   "summary": "Juventus forward Randal Kolo Muani was sent off in the fifth minute for slapping Como defender \u00c1lex Valle in the face in a Serie A match on Sunday.",
-   "date": "2026-11-29T22:42:44+00:00",
-   "image": null
-  },
-  {
    "source": "The Guardian",
    "title": "Gy\u00f6keres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
    "link": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league",
@@ -302,7 +366,7 @@
    "source": "BBC Sport",
    "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
    "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
-   "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+   "summary": "Manchester City will make an official complaint about a number of key decisions in their draw at Arsenal. Were they right?",
    "date": "2026-11-29T20:44:18+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg"
   },
@@ -395,22 +459,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383c/live/f80b67a0-ec28-11f1-a094-5fdc692f3e33.jpg"
   },
   {
-   "source": "ESPN",
-   "title": "A thriller between the Premier League's top two teams is overshadowed by controversy",
-   "link": "https://www.espn.com/soccer/story/_/id/50634488/arsenal-man-city-referee-controversy-var-penalty-thriller-premier-league",
-   "summary": "Arsenal and Man City gave us a top-of-the-table thriller with lots to dig into -- instead, everyone's talking about the referee.",
-   "date": "2026-11-29T19:32:11+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "VAR review: Should Arsenal have seen red over hair pull?",
-   "link": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-   "summary": "VAR often causes controversy, but how are decisions made? Our resident ref, Andy Davies, explains all.",
-   "date": "2026-11-29T19:32:11+00:00",
-   "image": null
-  },
-  {
    "source": "BBC Sport",
    "title": "Police charge Hearts fan over alleged hate crime at Celtic match",
    "link": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=RSS&at_campaign=rss",
@@ -433,14 +481,6 @@
    "summary": "Injured Bayern Munich goalkeeper Manuel Neuer says he expects to retire at the end of this season.",
    "date": "2026-11-29T17:58:44+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d81/live/35c2f4f0-ec1a-11f1-b11d-3991e70125bb.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Listen: Reaction as Hearts overwhelm Celtic to claim vital three points",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pqjkb4?at_medium=RSS&at_campaign=rss",
-   "summary": "Richard Gordon, Michael Stewart and Pat Bonner review Hearts 3-1 Celtic",
-   "date": "2026-11-29T17:48:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg"
   },
   {
    "source": "BBC Sport",
@@ -521,46 +561,6 @@
    "summary": "Liverpool head coach says draw \u2018not a good point for us\u2019David Moyes pleased with \u2018a committed performance\u2019Andoni Iraola lamented a lack of \u201ccleanness and sharpness\u201d from Liverpool as their impressive recent run came to\u2026",
    "date": "2026-11-29T15:54:34+00:00",
    "image": "https://i.guim.co.uk/img/media/699633f974ed7250ea75b91f933845ff2d4144f4/406_0_4565_3652/master/4565.jpg?width=140&quality=85&auto=format&fit=max&s=108912700ca93453d8810585c8acf890"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Reality bites for 'pathetic' Cardiff in derby loss",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c674292k81wxo?at_medium=RSS&at_campaign=rss",
-   "summary": "Cardiff City's lack of depth is exposed and their defending labelled \"pathetic\" as they are beaten 3-0 by Swansea City.",
-   "date": "2026-11-29T15:46:33+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd7b/live/fee69f60-ec03-11f1-869f-09f725991889.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss",
-   "summary": "Kiernan Dewsbury-Hall was Everton's shining light again but will make an appearance for England?",
-   "date": "2026-11-29T15:43:50+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98c5/live/55f75af0-ec32-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Police called to Manchester United\u2019s training ground after fan protest",
-   "link": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
-   "summary": "GMP called to Carrington training complex on SundayNo arrests after protest \u2018passed peacefully and dispersed\u2019Police were called to attend a protest outside Manchester United\u2019s training ground on Sunday, but no arrests\u2026",
-   "date": "2026-11-29T15:20:07+00:00",
-   "image": "https://i.guim.co.uk/img/media/3623a94dcea17a2f19594d0045bf89b9d7fdbcbf/295_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=37b58615e20794bd930d934d49d6ea1f"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "'100% sure there was contact' - Bellingham denies diving",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
-   "summary": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday.",
-   "date": "2026-11-29T15:11:52+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfcc/live/59c5c8e0-ec02-11f1-869f-09f725991889.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Police at Man Utd training ground over fan protest",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
-   "summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
-   "date": "2026-11-29T14:59:24+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c7d/live/400cefd0-ec04-11f1-869f-09f725991889.png"
   }
  ],
  "videos": [
@@ -674,6 +674,18 @@
   },
   {
    "channel": "LaLiga",
+   "id": "hoo7zp6RZpI",
+   "title": "Reencuentro entre Casad\u00f3 y Lamine Yamal",
+   "date": "2026-11-30T09:00:13+00:00"
+  },
+  {
+   "channel": "Premier League",
+   "id": "LN2e8sKeXSU",
+   "title": "Goalmouth Scramble CHAOS! \ud83e\udd2a",
+   "date": "2026-11-30T08:00:17+00:00"
+  },
+  {
+   "channel": "LaLiga",
    "id": "YhROmQ6HLlQ",
    "title": "Raphinha x3 \u26bd\ufe0f",
    "date": "2026-11-30T03:00:05+00:00"
@@ -695,18 +707,6 @@
    "id": "PrnPqZIpJtk",
    "title": "OGC NICE - ESTAC TROYES (4-1) | Week 12 - Ligue 1 McDonald's 26/27",
    "date": "2026-11-29T23:00:40+00:00"
-  },
-  {
-   "channel": "Premier League",
-   "id": "a9QctW_2PYA",
-   "title": "Gvardiol Makes It Look So Easy \u2728",
-   "date": "2026-11-29T23:00:38+00:00"
-  },
-  {
-   "channel": "Ligue 1",
-   "id": "hug_ugdnQq8",
-   "title": "BIJOU de Mayulu, le PSG PREND de l'AVANCE apr\u00e8s Lorient | 12\u00e8me journ\u00e9e - Ligue 1 McDonald's 26/27",
-   "date": "2026-11-29T23:00:37+00:00"
   }
  ],
  "fixtures": [
@@ -2566,26 +2566,32 @@
      {
       "player": "Erling Haaland",
       "team": "Manchester City",
-      "value": 9,
-      "matches": "11"
+      "value": 10,
+      "matches": "12"
      },
      {
       "player": "Alexander Isak",
       "team": "Liverpool",
       "value": 7,
-      "matches": "10"
+      "matches": "11"
+     },
+     {
+      "player": "Marcus Tavernier",
+      "team": "AFC Bournemouth",
+      "value": 6,
+      "matches": "12"
      },
      {
       "player": "Evanilson",
       "team": "AFC Bournemouth",
       "value": 6,
-      "matches": "11"
+      "matches": "12"
      },
      {
       "player": "Thierno Barry",
       "team": "Everton",
       "value": 6,
-      "matches": "11"
+      "matches": "12"
      },
      {
       "player": "Nicolas Jackson",
@@ -2600,31 +2606,37 @@
       "matches": "12"
      },
      {
+      "player": "Oliver McBurnie",
+      "team": "Hull City",
+      "value": 5,
+      "matches": "12"
+     },
+     {
       "player": "Dominic Calvert-Lewin",
       "team": "Leeds United",
       "value": 5,
       "matches": "12"
      },
      {
-      "player": "Marcus Tavernier",
-      "team": "AFC Bournemouth",
-      "value": 5,
-      "matches": "11"
-     },
-     {
       "player": "Rayan Cherki",
       "team": "Manchester City",
       "value": 5,
       "matches": "10"
-     },
-     {
-      "player": "Jo\u00e3o Pedro",
-      "team": "Chelsea",
-      "value": 5,
-      "matches": "6"
      }
     ],
     "assists": [
+     {
+      "player": "Evanilson",
+      "team": "AFC Bournemouth",
+      "value": 5,
+      "matches": "12"
+     },
+     {
+      "player": "Florian Wirtz",
+      "team": "Liverpool",
+      "value": 5,
+      "matches": "12"
+     },
      {
       "player": "Declan Rice",
       "team": "Arsenal",
@@ -2632,28 +2644,16 @@
       "matches": "11"
      },
      {
-      "player": "John McGinn",
-      "team": "Aston Villa",
+      "player": "Pascal Gross",
+      "team": "Brighton & Hove Albion",
       "value": 4,
       "matches": "12"
      },
      {
-      "player": "Pascal Gross",
-      "team": "Brighton & Hove Albion",
+      "player": "John McGinn",
+      "team": "Aston Villa",
       "value": 4,
-      "matches": "11"
-     },
-     {
-      "player": "Evanilson",
-      "team": "AFC Bournemouth",
-      "value": 4,
-      "matches": "11"
-     },
-     {
-      "player": "Florian Wirtz",
-      "team": "Liverpool",
-      "value": 4,
-      "matches": "11"
+      "matches": "12"
      }
     ],
     "season": "2026-27 English Premier League"
@@ -2949,8 +2949,8 @@
      {
       "player": "Raphinha",
       "team": "Barcelona",
-      "value": 15,
-      "matches": "12"
+      "value": 18,
+      "matches": "13"
      },
      {
       "player": "Kylian Mbapp\u00e9",
@@ -2967,14 +2967,14 @@
      {
       "player": "Lamine Yamal",
       "team": "Barcelona",
-      "value": 10,
-      "matches": "13"
+      "value": 11,
+      "matches": "14"
      },
      {
       "player": "Ante Budimir",
       "team": "Osasuna",
       "value": 9,
-      "matches": "13"
+      "matches": "14"
      },
      {
       "player": "Ferm\u00edn L\u00f3pez",
@@ -3011,8 +3011,8 @@
      {
       "player": "Lamine Yamal",
       "team": "Barcelona",
-      "value": 9,
-      "matches": "13"
+      "value": 11,
+      "matches": "14"
      },
      {
       "player": "Javi Hernandez",
@@ -3021,22 +3021,22 @@
       "matches": "13"
      },
      {
+      "player": "Alberto Moleiro",
+      "team": "Villarreal",
+      "value": 5,
+      "matches": "14"
+     },
+     {
       "player": "Mariano D\u00edaz",
       "team": "Alav\u00e9s",
       "value": 5,
       "matches": "14"
      },
      {
-      "player": "Alberto Moleiro",
-      "team": "Villarreal",
-      "value": 5,
-      "matches": "13"
-     },
-     {
-      "player": "Ferm\u00edn L\u00f3pez",
+      "player": "Anthony Gordon",
       "team": "Barcelona",
       "value": 5,
-      "matches": "12"
+      "matches": "13"
      }
     ],
     "season": "2026-27 Spanish LALIGA"
@@ -3332,14 +3332,14 @@
      {
       "player": "Donyell Malen",
       "team": "AS Roma",
-      "value": 12,
-      "matches": "11"
+      "value": 13,
+      "matches": "12"
      },
      {
       "player": "Gustavo Varela",
       "team": "Monza",
       "value": 11,
-      "matches": "11"
+      "matches": "12"
      },
      {
       "player": "Marcus Thuram",
@@ -3352,6 +3352,12 @@
       "team": "Frosinone",
       "value": 8,
       "matches": "10"
+     },
+     {
+      "player": "Tasos Douvikas",
+      "team": "Como",
+      "value": 7,
+      "matches": "13"
      },
      {
       "player": "Nikola Krstovic",
@@ -3382,12 +3388,6 @@
       "team": "AC Milan",
       "value": 6,
       "matches": "10"
-     },
-     {
-      "player": "Giacomo Calo",
-      "team": "Frosinone",
-      "value": 5,
-      "matches": "13"
      }
     ],
     "assists": [
@@ -3407,7 +3407,7 @@
       "player": "Wesley",
       "team": "AS Roma",
       "value": 5,
-      "matches": "11"
+      "matches": "12"
      },
      {
       "player": "Juan Miranda",
@@ -3693,8 +3693,8 @@
      {
       "player": "Patrik Schick",
       "team": "Bayer Leverkusen",
-      "value": 9,
-      "matches": "10"
+      "value": 10,
+      "matches": "11"
      },
      {
       "player": "Phillip Tietz",
@@ -3712,11 +3712,23 @@
       "player": "Michael Gregoritsch",
       "team": "FC Augsburg",
       "value": 7,
-      "matches": "9"
+      "matches": "10"
      },
      {
       "player": "Jonathan Burkardt",
       "team": "Eintracht Frankfurt",
+      "value": 6,
+      "matches": "11"
+     },
+     {
+      "player": "Felix Nmecha",
+      "team": "Borussia Dortmund",
+      "value": 6,
+      "matches": "11"
+     },
+     {
+      "player": "Igor Matanovic",
+      "team": "SC Freiburg",
       "value": 6,
       "matches": "11"
      },
@@ -3730,19 +3742,7 @@
       "player": "R\u00f4mulo",
       "team": "RB Leipzig",
       "value": 6,
-      "matches": "8"
-     },
-     {
-      "player": "Stefano Marino",
-      "team": "SC Paderborn 07",
-      "value": 5,
-      "matches": "11"
-     },
-     {
-      "player": "Ermedin Demirovic",
-      "team": "VfB Stuttgart",
-      "value": 5,
-      "matches": "11"
+      "matches": "9"
      }
     ],
     "assists": [
@@ -3756,7 +3756,13 @@
       "player": "Antonio Nusa",
       "team": "RB Leipzig",
       "value": 7,
-      "matches": "10"
+      "matches": "11"
+     },
+     {
+      "player": "Fabian Rieder",
+      "team": "FC Augsburg",
+      "value": 6,
+      "matches": "11"
      },
      {
       "player": "Marco Gr\u00fcll",
@@ -3765,16 +3771,10 @@
       "matches": "9"
      },
      {
-      "player": "Fabian Rieder",
-      "team": "FC Augsburg",
-      "value": 5,
-      "matches": "10"
-     },
-     {
       "player": "Brajan Gruda",
       "team": "RB Leipzig",
       "value": 5,
-      "matches": "8"
+      "matches": "9"
      }
     ],
     "season": "2026-27 German Bundesliga"
@@ -4040,6 +4040,12 @@
     ],
     "scorers": [
      {
+      "player": "Amine Gouiri",
+      "team": "Marseille",
+      "value": 9,
+      "matches": "12"
+     },
+     {
       "player": "Lassine Sinayoko",
       "team": "Paris FC",
       "value": 9,
@@ -4052,16 +4058,10 @@
       "matches": "11"
      },
      {
-      "player": "Amine Gouiri",
-      "team": "Marseille",
-      "value": 8,
-      "matches": "11"
-     },
-     {
       "player": "Esteban Lepaul",
       "team": "Stade Rennais",
-      "value": 7,
-      "matches": "8"
+      "value": 9,
+      "matches": "9"
      },
      {
       "player": "Louis Mafouta",
@@ -4073,13 +4073,19 @@
       "player": "Cameron Archer",
       "team": "AJ Auxerre",
       "value": 6,
-      "matches": "9"
+      "matches": "10"
+     },
+     {
+      "player": "Casper Tengstedt",
+      "team": "Toulouse",
+      "value": 6,
+      "matches": "10"
      },
      {
       "player": "Boulaye Dia",
       "team": "Stade Rennais",
       "value": 6,
-      "matches": "9"
+      "matches": "10"
      },
      {
       "player": "Abdallah Sima",
@@ -4090,12 +4096,6 @@
      {
       "player": "Ludovic Ajorque",
       "team": "Brest",
-      "value": 5,
-      "matches": "12"
-     },
-     {
-      "player": "Florian Thauvin",
-      "team": "Lens",
       "value": 5,
       "matches": "12"
      }
@@ -4111,7 +4111,7 @@
       "player": "Cristian C\u00e1sseres Jr.",
       "team": "Toulouse",
       "value": 6,
-      "matches": "11"
+      "matches": "12"
      },
      {
       "player": "Lassine Sinayoko",
@@ -4120,14 +4120,14 @@
       "matches": "11"
      },
      {
-      "player": "Jonathan Clauss",
-      "team": "Nice",
+      "player": "Amine Gouiri",
+      "team": "Marseille",
       "value": 4,
       "matches": "12"
      },
      {
-      "player": "Gessime Yassine",
-      "team": "Strasbourg",
+      "player": "Jonathan Clauss",
+      "team": "Nice",
       "value": 4,
       "matches": "12"
      }
