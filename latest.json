@@ -1,12 +1,68 @@
 {
  "news": [
   {
+   "source": "BBC Sport",
+   "title": "Freedman in talks over Forest sporting director job",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65y190e0rnmo?at_medium=RSS&at_campaign=rss",
+   "summary": "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director.",
+   "date": "2026-12-01T20:55:47+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b4c/live/90b51c30-edc3-11f1-b7a3-452f692948d0.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Football Daily",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqxdqh?at_medium=RSS&at_campaign=rss",
+   "summary": "Reaction to Jason Wilcox's sacking from Manchester United.",
+   "date": "2026-12-01T20:11:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqxdrv.jpg"
+  },
+  {
    "source": "The Guardian",
-   "title": "Ukraine v England: Women\u2019s World Cup playoff first leg \u2013 live",
-   "link": "https://www.theguardian.com/football/live/2026/dec/01/ukraine-v-england-womens-world-cup-playoff-first-leg-live",
-   "summary": "Live updates from the tie in Spain; kick-off 5pm GMTRead today\u2019s Moving the Goalposts | Email Niall here4 mins: Walsh\u2019s through ball almost connects with Russo but Ukraine clear away for a throw-in. From that, Stanway\u2026",
-   "date": "2026-12-01T18:54:19+00:00",
-   "image": "https://i.guim.co.uk/img/media/9efb88fab2f3c8b64c39d539930f8550f6fac8d2/500_0_4906_3925/master/4906.jpg?width=140&quality=85&auto=format&fit=max&s=3c4dc87fd33e5627b4729547141fe08e"
+   "title": "Wilcox the latest fall guy under Ratcliffe as exit exposes cracks at Manchester United  | Jamie Jackson",
+   "link": "https://www.theguardian.com/football/2026/dec/01/wilcox-the-latest-fall-guy-under-ratcliffe-as-exit-exposes-cracks-at-manchester-united",
+   "summary": "Director of football was reduced to a well-paid minion by minority owner and his removal will not solve club\u2019s illsTwenty-four hours before Jason Wilcox departed as director of football, Manchester United\u2019s latest head\u2026",
+   "date": "2026-12-01T19:55:53+00:00",
+   "image": "https://i.guim.co.uk/img/media/8f97310d806b87ab5379f6497cfb4e9815c727d4/380_0_4199_3360/master/4199.jpg?width=140&quality=85&auto=format&fit=max&s=c29a801156becd4c7784527406ed91c4"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
+   "date": "2026-12-01T19:34:05+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb83/live/d7d23a00-edad-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "source": "ESPN",
+   "title": "Will Man United get relegated? What the data and history tell us",
+   "link": "https://www.espn.com/soccer/story/_/id/50647284/man-united-relegation-odds-data-analysis-premier-league-metrics",
+   "summary": "Let's crunch the numbers on Man United's season to see if relegation out of the Premier League is as likely as it feels.",
+   "date": "2026-12-01T19:10:36+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Ian Darke's 10 Premier League breakouts, from Gross to Ngumoha",
+   "link": "https://www.espn.com/soccer/story/_/id/50644408/premier-league-breakout-players-ian-darke",
+   "summary": "We're obsessed with superstars in world soccer, but Ian Darke has picked out 10 breakout players this season.",
+   "date": "2026-12-01T19:10:36+00:00",
+   "image": null
+  },
+  {
+   "source": "The Guardian",
+   "title": "England close on Women\u2019s World Cup after Stanway double in Ukraine playoff",
+   "link": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
+   "summary": "Ukraine 0-4 England (Olkhova 45og, Russo 63, Stanway 80 83)Stanway double all but ensures place at Brazil 2027England are 90 minutes away from securing their place at the Brazil World Cup, with Sarina Wiegman\u2019s side\u2026",
+   "date": "2026-12-01T19:09:55+00:00",
+   "image": "https://i.guim.co.uk/img/media/3351e18e626b4f0b72d8419a766a76b4851e51f0/275_185_4317_3453/master/4317.jpg?width=140&quality=85&auto=format&fit=max&s=3bebf9ba36c62cce58e1971dc6d4a79b"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Highlights: Northern Ireland beat Greece in friendly",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm04wvn0n41po?at_medium=RSS&at_campaign=rss",
+   "summary": "Watch highlights as Northern Ireland beat Greece 4-1 in a friendly international at Inver Park.",
+   "date": "2026-12-01T18:56:56+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c557/live/9bc04330-edb8-11f1-99b6-a35a62fa4264.jpg"
   },
   {
    "source": "ESPN",
@@ -20,75 +76,75 @@
    "source": "ESPN",
    "title": "Transfer rumors, news: AC Milan eye swoop for Van Dijk, Fernandes",
    "link": "https://www.espn.com/soccer/story/_/id/50651521/transfer-rumors-news-liverpool-man-united-milan-fernandes-van-dijk",
-   "summary": "Liverpool defender Virgil van Dijk and Manchester United midfielder Bruno Fernandes are on the radar of AC Milan. Transfer Talk has the latest.",
+   "summary": "Manchester United are reportedly continuing to look at options to improve their defense under Mauricio Pochettino. Transfer Talk has the latest.",
    "date": "2026-12-01T18:53:35+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: VAR alternative? Managers can challenge referees in new EFL Trophy test",
-   "link": "https://www.espn.com/soccer/story/_/id/50652426/efl-trophy-var-manager-referee",
-   "summary": "The English Football League plans to implement a pilot scheme where managers will have two challenges per game on refereeing calls, sources told ESPN.",
-   "date": "2026-12-01T18:52:39+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Wilcox leaves Man United director of football role",
-   "link": "https://www.espn.com/soccer/story/_/id/50653029/jason-wilcox-man-united-director-football",
-   "summary": "Jason Wilcox has left his role as Manchester United's director of football, the club have confirmed.",
-   "date": "2026-12-01T18:52:39+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Arteta: 'Not true' that referees favor Arsenal after Man City VAR row",
-   "link": "https://www.espn.com/soccer/story/_/id/50653872/arsenal-mikel-arteta-var-man-city",
-   "summary": "Mikel Arteta has rejected any suggestion Arsenal are unduly favoured by refereeing decisions and insisted the officials \"owe us a lot.\"",
-   "date": "2026-12-01T18:52:39+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Bayern's Kimmich gets three-game Bundesliga ban for pulling rival's hair",
-   "link": "https://www.espn.com/soccer/story/_/id/50654968/bayern-munich-kimmich-3-game-bundesliga-ban-hair-pull",
-   "summary": "Bayern Munich captain Joshua Kimmich has been banned for three Bundesliga games for pulling an opponent's hair against Hamburg SV last weekend.",
-   "date": "2026-12-01T18:52:39+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Mourinho: Madrid want 'justice' for Bellingham over second yellow",
-   "link": "https://www.espn.com/soccer/story/_/id/50654284/real-madrid-justice-bellingham-second-yellow-mourinho",
-   "summary": "Real Madrid manager Jos\u00e9 Mourinho has called for \"justice\" to be done over Jude Bellingham's sending off.",
-   "date": "2026-12-01T18:52:39+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: Mexico's Reyes under review for possible doping after failed 'A' test",
-   "link": "https://www.espn.com/soccer/story/_/id/50655178/mexico-israel-reyes-fifa-doping-positive-test-sources",
-   "summary": "Mexico international Israel Reyes is under review for possible doping after failing to pass a FIFA drug test during an international window, sources told ESPN.",
-   "date": "2026-12-01T18:52:39+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: Espanyol striker Fern\u00e1ndez among Man United options in January",
-   "link": "https://www.espn.com/soccer/story/_/id/50652653/man-united-roberto-fernandez-january-transfer-window",
-   "summary": "Espanyol striker Roberto Fern\u00e1ndez is one of a number of options being considered by Manchester United as they look to bolster their squad in January, sources have told ESPN.",
-   "date": "2026-12-01T18:52:39+00:00",
    "image": null
   }
  ],
  "news_all": [
   {
+   "source": "BBC Sport",
+   "title": "Freedman in talks over Forest sporting director job",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65y190e0rnmo?at_medium=RSS&at_campaign=rss",
+   "summary": "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director.",
+   "date": "2026-12-01T20:55:47+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b4c/live/90b51c30-edc3-11f1-b7a3-452f692948d0.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Football Daily",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqxdqh?at_medium=RSS&at_campaign=rss",
+   "summary": "Reaction to Jason Wilcox's sacking from Manchester United.",
+   "date": "2026-12-01T20:11:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqxdrv.jpg"
+  },
+  {
    "source": "The Guardian",
-   "title": "Ukraine v England: Women\u2019s World Cup playoff first leg \u2013 live",
-   "link": "https://www.theguardian.com/football/live/2026/dec/01/ukraine-v-england-womens-world-cup-playoff-first-leg-live",
-   "summary": "Live updates from the tie in Spain; kick-off 5pm GMTRead today\u2019s Moving the Goalposts | Email Niall here4 mins: Walsh\u2019s through ball almost connects with Russo but Ukraine clear away for a throw-in. From that, Stanway\u2026",
-   "date": "2026-12-01T18:54:19+00:00",
-   "image": "https://i.guim.co.uk/img/media/9efb88fab2f3c8b64c39d539930f8550f6fac8d2/500_0_4906_3925/master/4906.jpg?width=140&quality=85&auto=format&fit=max&s=3c4dc87fd33e5627b4729547141fe08e"
+   "title": "Wilcox the latest fall guy under Ratcliffe as exit exposes cracks at Manchester United  | Jamie Jackson",
+   "link": "https://www.theguardian.com/football/2026/dec/01/wilcox-the-latest-fall-guy-under-ratcliffe-as-exit-exposes-cracks-at-manchester-united",
+   "summary": "Director of football was reduced to a well-paid minion by minority owner and his removal will not solve club\u2019s illsTwenty-four hours before Jason Wilcox departed as director of football, Manchester United\u2019s latest head\u2026",
+   "date": "2026-12-01T19:55:53+00:00",
+   "image": "https://i.guim.co.uk/img/media/8f97310d806b87ab5379f6497cfb4e9815c727d4/380_0_4199_3360/master/4199.jpg?width=140&quality=85&auto=format&fit=max&s=c29a801156becd4c7784527406ed91c4"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
+   "date": "2026-12-01T19:34:05+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb83/live/d7d23a00-edad-11f1-99b6-a35a62fa4264.jpg"
+  },
+  {
+   "source": "ESPN",
+   "title": "Will Man United get relegated? What the data and history tell us",
+   "link": "https://www.espn.com/soccer/story/_/id/50647284/man-united-relegation-odds-data-analysis-premier-league-metrics",
+   "summary": "Let's crunch the numbers on Man United's season to see if relegation out of the Premier League is as likely as it feels.",
+   "date": "2026-12-01T19:10:36+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Ian Darke's 10 Premier League breakouts, from Gross to Ngumoha",
+   "link": "https://www.espn.com/soccer/story/_/id/50644408/premier-league-breakout-players-ian-darke",
+   "summary": "We're obsessed with superstars in world soccer, but Ian Darke has picked out 10 breakout players this season.",
+   "date": "2026-12-01T19:10:36+00:00",
+   "image": null
+  },
+  {
+   "source": "The Guardian",
+   "title": "England close on Women\u2019s World Cup after Stanway double in Ukraine playoff",
+   "link": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
+   "summary": "Ukraine 0-4 England (Olkhova 45og, Russo 63, Stanway 80 83)Stanway double all but ensures place at Brazil 2027England are 90 minutes away from securing their place at the Brazil World Cup, with Sarina Wiegman\u2019s side\u2026",
+   "date": "2026-12-01T19:09:55+00:00",
+   "image": "https://i.guim.co.uk/img/media/3351e18e626b4f0b72d8419a766a76b4851e51f0/275_185_4317_3453/master/4317.jpg?width=140&quality=85&auto=format&fit=max&s=3bebf9ba36c62cce58e1971dc6d4a79b"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Highlights: Northern Ireland beat Greece in friendly",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cm04wvn0n41po?at_medium=RSS&at_campaign=rss",
+   "summary": "Watch highlights as Northern Ireland beat Greece 4-1 in a friendly international at Inver Park.",
+   "date": "2026-12-01T18:56:56+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c557/live/9bc04330-edb8-11f1-99b6-a35a62fa4264.jpg"
   },
   {
    "source": "ESPN",
@@ -102,7 +158,7 @@
    "source": "ESPN",
    "title": "Transfer rumors, news: AC Milan eye swoop for Van Dijk, Fernandes",
    "link": "https://www.espn.com/soccer/story/_/id/50651521/transfer-rumors-news-liverpool-man-united-milan-fernandes-van-dijk",
-   "summary": "Liverpool defender Virgil van Dijk and Manchester United midfielder Bruno Fernandes are on the radar of AC Milan. Transfer Talk has the latest.",
+   "summary": "Manchester United are reportedly continuing to look at options to improve their defense under Mauricio Pochettino. Transfer Talk has the latest.",
    "date": "2026-12-01T18:53:35+00:00",
    "image": null
   },
@@ -176,22 +232,6 @@
    "link": "https://www.espn.com/soccer/story/_/id/50653076/manchester-city-kit-erling-haaland",
    "summary": "Manchester City raised eyebrows last week when, unannounced, they ran out against Napoli clad in a new, bright orange kit. Now it's officially released.",
    "date": "2026-12-01T18:52:39+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Will Man United get relegated? What the data and history tell us",
-   "link": "https://www.espn.com/soccer/story/_/id/50647284/man-united-relegation-odds-data-analysis-premier-league-metrics",
-   "summary": "Let's crunch the numbers on Man United's season to see if relegation out of the Premier League is as likely as it feels.",
-   "date": "2026-12-01T18:52:37+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Ian Darke's 10 Premier League breakouts, from Gross to Ngumoha",
-   "link": "https://www.espn.com/soccer/story/_/id/50644408/premier-league-breakout-players-ian-darke",
-   "summary": "We're obsessed with bonafide superstars in world soccer, but Ian Darke has picked out 10 breakout players in the Premier League this season who deserve more of your attention.",
-   "date": "2026-12-01T18:52:37+00:00",
    "image": null
   },
   {
@@ -339,14 +379,6 @@
    "image": "https://i.guim.co.uk/img/media/fd4b32b113d23f4d586a9378ba20f7e6d68d1d3e/465_183_1799_1438/master/1799.jpg?width=140&quality=85&auto=format&fit=max&s=ca5eafb6c80714106997b6c1e574a331"
   },
   {
-   "source": "The Guardian",
-   "title": "Jason Wilcox leaves Manchester United after heavy criticism from fans",
-   "link": "https://www.theguardian.com/football/2026/dec/01/jason-wilcox-leaves-manchester-united-director-of-football-criticism",
-   "summary": "Director of football goes after two and a half yearsPosition was under scrutiny with the team in 19thJason Wilcox has left his role as Manchester United\u2019s director of football after two and a half years at the club. The\u2026",
-   "date": "2026-12-01T12:21:35+00:00",
-   "image": "https://i.guim.co.uk/img/media/4b0c234b6ec00a8234389298699e2c12034ab7c1/1460_116_2513_2011/master/2513.jpg?width=140&quality=85&auto=format&fit=max&s=686a803ab612c3113994417335a8a92c"
-  },
-  {
    "source": "BBC Sport",
    "title": "Entire world needs VAR explanation - Maresca",
    "link": "https://www.bbc.co.uk/sport/football/videos/c63eg0jq2x24o?at_medium=RSS&at_campaign=rss",
@@ -425,14 +457,6 @@
    "summary": "BBC Sport speaks to a number of sources connected to the Manchester City squad in an attempt to build a picture of what players are feeling about the club's guilty verdict.",
    "date": "2026-12-01T09:20:30+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6897/live/53f30420-ed5e-11f1-9bb9-6fa67422c9c5.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Play or play-off? Conflicting priorities in Ward household",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqwy01wg5gkjo?at_medium=RSS&at_campaign=rss",
-   "summary": "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against Poland.",
-   "date": "2026-12-01T08:59:01+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff6/live/3a29d8d0-ecdb-11f1-bea7-dbdff43ac2cf.jpg"
   },
   {
    "source": "BBC Sport",
@@ -537,33 +561,21 @@
    "summary": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at\u2026",
    "date": "2026-11-30T20:06:34+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcf3/live/b7a22490-ecf7-11f1-acab-11ae6ecdc5c2.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Millwall release Baker-Boaitey after social media posts",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnp3nxlpeo?at_medium=RSS&at_campaign=rss",
-   "summary": "Millwall terminate the contract of forward Benicio Baker-Boaitey after social media posts critical of senior figures at the club.",
-   "date": "2026-11-30T19:00:59+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efda/live/fe5e1d50-ece6-11f1-bea7-dbdff43ac2cf.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "VAR-style manager challenges set for EFL Trophy trial",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
-   "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
-   "date": "2026-11-30T18:59:27+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebd4/live/25077e60-ed0a-11f1-80a2-134e283dd7fd.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "The making of Yassir Zabiri: how Racing Santander found La Liga\u2019s latest sensation",
-   "link": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
-   "summary": "A chance conversation on a flight to Uruguay, a three-minute video and a loan move to northern Spain has transformed the career of the strikerLounging in his chair and chewing gum like this was no big deal, carton of\u2026",
-   "date": "2026-11-30T18:31:18+00:00",
-   "image": "https://i.guim.co.uk/img/media/627b76df4db5bd64f8d4094e60cb0be0d04b6c91/242_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=84720f6c8fb2e2f522a61e7376e0f617"
   }
  ],
  "videos": [
+  {
+   "channel": "FIFA",
+   "id": "ctQWNl9QlPw",
+   "title": "Uzbekistan vs Ghana Highlights | FIFA Women's World Cup Brazil 2027\u2122 Play-Off Tournament",
+   "date": "2026-12-01T19:40:53+00:00"
+  },
+  {
+   "channel": "FIFA",
+   "id": "pIhm6HZ95Ps",
+   "title": "Venezuela v Algeria | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+   "date": "2026-12-01T18:50:37+00:00"
+  },
   {
    "channel": "FIFA",
    "id": "exNDOfdsp-Q",
@@ -605,18 +617,6 @@
    "id": "FFUgXnAgx94",
    "title": "ROMA MEAN BUSINESS \ud83d\udcaa | ROMA-MONZA CINEMATIC HIGHLIGHTS | Serie A 2026/27",
    "date": "2026-12-01T17:00:29+00:00"
-  },
-  {
-   "channel": "FIFA",
-   "id": "KfW9w-lP7Hs",
-   "title": "Mali v Dominican Republic | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-   "date": "2026-12-01T17:00:27+00:00"
-  },
-  {
-   "channel": "FIFA",
-   "id": "GSZemW4tfwk",
-   "title": "Australia v Senegal | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-   "date": "2026-12-01T16:40:25+00:00"
   },
   {
    "channel": "Premier League",
@@ -673,6 +673,30 @@
    "date": "2026-11-29T23:00:20+00:00"
   },
   {
+   "channel": "LaLiga",
+   "id": "ROdLdzDp_EI",
+   "title": "El momento de GIM\u00c9NEZ y RAPHINHA en el sorteo de la REFCAM",
+   "date": "2026-12-01T21:00:37+00:00"
+  },
+  {
+   "channel": "Premier League",
+   "id": "tLb-ektd6Kw",
+   "title": "THIS Florian Wirtz Chest Control! \ud83e\udee8",
+   "date": "2026-12-01T20:00:02+00:00"
+  },
+  {
+   "channel": "Premier League",
+   "id": "S0Hkc2E8PJU",
+   "title": "Sol Campbell Reacts To Messages From Premier League Legends | Hall of Fame 2026",
+   "date": "2026-12-01T19:41:17+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "yBd_dKCu2OU",
+   "title": "NICO WILLIAMS llega a 25 GOLES y 25 ASISTENCIAS en LALIGA EA SPORTS",
+   "date": "2026-12-01T19:00:10+00:00"
+  },
+  {
    "channel": "Premier League",
    "id": "6hNl15xH0y0",
    "title": "David Raya Makes Arsenal Fan's Day! \ud83e\udde4\ud83e\udd79",
@@ -683,30 +707,6 @@
    "id": "hcffq21RksY",
    "title": "FPL Deadline Countdown | Last-Minute Advice | GW13",
    "date": "2026-12-01T17:36:03+00:00"
-  },
-  {
-   "channel": "UEFA",
-   "id": "emS6T6QKqys",
-   "title": "Can Weston McKennie Guess His Team-mates From Their Fashion!",
-   "date": "2026-12-01T17:00:38+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "hQRS8H4zw6A",
-   "title": "La calidad de PEDRI es inagotable",
-   "date": "2026-12-01T17:00:22+00:00"
-  },
-  {
-   "channel": "UEFA",
-   "id": "RkgX__ZMEdc",
-   "title": "Keep an eye on the ball \ud83d\udc40",
-   "date": "2026-12-01T16:30:27+00:00"
-  },
-  {
-   "channel": "Premier League",
-   "id": "3KKDbWlyMEQ",
-   "title": "Just Rayan Cherki Being Rayan Cherki \ud83d\ude02",
-   "date": "2026-12-01T16:01:35+00:00"
   }
  ],
  "fixtures": [
@@ -779,11 +779,11 @@
    "date": "2026-12-01T20:00Z",
    "home": "Coventry City",
    "away": "Ipswich Town",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
-   "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "live": true,
+   "state": "in",
+   "clock": "53'",
    "venue": "Coventry Building Society Arena",
    "usa": [
     "USA Net",
@@ -13107,11 +13107,11 @@
    "date": "2026-12-01T20:00Z",
    "home": "Coventry City",
    "away": "Ipswich Town",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
-   "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "live": true,
+   "state": "in",
+   "clock": "53'",
    "venue": "Coventry Building Society Arena",
    "usa": [
     "USA Net",
