@@ -1,88 +1,160 @@
 {
  "news": [
   {
+   "source": "BBC Sport",
+   "title": "Celtic seek SFA answers over lack of penalty - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjzx9n3v2enwo?at_medium=RSS&at_campaign=rss",
+   "summary": "Celtic seek answers over controversial decision as Rangers players attract interest.",
+   "date": "2026-12-01T07:28:00+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6fc5/live/9aa055e0-ed58-11f1-a094-5fdc692f3e33.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "'I have team-mates whose families are on the front line'",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+   "summary": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
+   "date": "2026-12-01T07:20:44+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c49/live/9b8199f0-ecaf-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Kyra Cooney-Cross braces for \u2018emotional\u2019 Matildas homecoming after mother\u2019s death",
+   "link": "https://www.theguardian.com/football/2026/dec/01/arsenal-kyra-cooney-cross-matildas-emotional-homecoming-vs-colombia-mother-cancer",
+   "summary": "Midfielder to play in home town for first time since her mother diedAustralia host Colombia in second friendly in Geelong on 11 DecemberKyra Cooney-Cross is steeling herself for an emotional homecoming with the Matildas\u2026",
+   "date": "2026-12-01T07:06:22+00:00",
+   "image": "https://i.guim.co.uk/img/media/e301ca670b31f6f8b23b982dbf91899b7f30bb17/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2eba2ee859e29f29f47185aae1f21736"
+  },
+  {
+   "source": "The Guardian",
+   "title": "How Sirius went from ultimate choke to last-gasp Swedish title triumph",
+   "link": "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
+   "summary": "After losing seemingly unassailable lead, Uppsala team\u2019s dramatic last-day redemption seals first championship to leave rivals Hammarby disconsolateAs the news came through that the final whistle had gone in V\u00e4ster\u00e5s,\u2026",
+   "date": "2026-12-01T07:00:18+00:00",
+   "image": "https://i.guim.co.uk/img/media/845d1141e0062ca437a8246ea23821aa4a877e0d/612_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b3ed10dec2790f9ea732ced86a117731"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "After yet more VAR controversy - is a challenge system the answer?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
+   "summary": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?",
+   "date": "2026-12-01T06:47:55+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c804/live/21524490-ecc8-11f1-b324-798a232d0975.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cke893pq901no?at_medium=RSS&at_campaign=rss",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "date": "2026-12-01T06:15:39+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Southampton win Spygate showdown and Cambridge savage Posh | Football Weekly \u2013 video",
+   "link": "https://www.theguardian.com/football/video/2026/dec/01/southampton-win-spygate-showdown-and-cambridge-savage-posh-football-weekly-video",
+   "summary": "Max Rushden is joined by George Elek, Ali Maxwell and Will Unwin for an EFL special of Football Weekly Continue reading...",
+   "date": "2026-12-01T05:55:05+00:00",
+   "image": "https://i.guim.co.uk/img/media/2e95b67eaa960e46e895db2034bdf700aa8a4ce5/639_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=ea1bd230e189de335285c582e63dc7dd"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly \u2013 podcast",
+   "link": "https://www.theguardian.com/football/audio/2026/dec/01/southampton-win-spygate-showdown-cambridge-savage-posh-football-weekly-podcast",
+   "summary": "Max Rushden is joined by George Elek, Ali Maxwell and Will Unwin for an EFL special of Football WeeklyRate, review, share on Apple Podcasts and join the conversation on email.On the podcast today: an EFL special.\u2026",
+   "date": "2026-12-01T05:00:14+00:00",
+   "image": "https://i.guim.co.uk/img/media/884f746b430f45d7655c7f22ae108b8f1e39d685/503_0_2856_2285/master/2856.jpg?width=140&quality=85&auto=format&fit=max&s=a4151886998d0a0271bf962626d21247"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Can Wales shock Grainger in World Cup play-off?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
+   "summary": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway.",
+   "date": "2026-12-01T04:29:25+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51a5/live/371c7c20-ecb7-11f1-8c26-c73f200610dd.jpg"
+  },
+  {
    "source": "The Guardian",
    "title": "Ange Postecoglou calls up Cristiano Ronaldo Jr to train with father\u2019s Al-Nassr team",
    "link": "https://www.theguardian.com/football/2026/dec/01/cristiano-ronaldo-jr-trains-with-senior-al-nassr-team",
    "summary": "16-year-old trains on pitch as father works out in gymRonaldo Jr aims to play alongside five-time Ballon d\u2019Or winner, 41Cristiano Ronaldo Junior, the son of the veteran Portuguese star, has trained with his father\u2019s\u2026",
    "date": "2026-11-30T23:49:08+00:00",
    "image": "https://i.guim.co.uk/img/media/9c1afdd2dfac290d641d7ceb77d7cb2ddd9a6e01/301_0_3748_2999/master/3748.jpg?width=140&quality=85&auto=format&fit=max&s=2edf3162114bbdb27910c519fbc28ab2"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/crwy45v0x139o?at_medium=RSS&at_campaign=rss",
-   "summary": "Tottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars from Barcelona, Brentford are keen on Polish striker Wiktor Nowak, plus more.",
-   "date": "2026-11-30T22:31:20+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22d3/live/6a36d3f0-ed0a-11f1-80a2-134e283dd7fd.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Football Daily",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pqpyml?at_medium=RSS&at_campaign=rss",
-   "summary": "Mark Chapman is joined by Chris Sutton, Andros Townsend and Rory Smith.",
-   "date": "2026-11-30T21:23:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pnbcz4.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "VAR is not going to go away and it may have just done Manchester City a favour | Barney Ronay",
-   "link": "https://www.theguardian.com/football/2026/nov/30/var-is-not-going-to-go-away-and-it-may-have-just-done-manchester-city-a-favour",
-   "summary": "Rather than bemoan a system that broadcasters love in age of endless content, City should use their rage over the Gy\u00f6keres incident to fuel their season\u201cThe monkey\u2019s out of the bottle, man.\u201d \u201cThat\u2019s not, like, even an\u2026",
-   "date": "2026-11-30T21:00:40+00:00",
-   "image": "https://i.guim.co.uk/img/media/74d7a21151541abfc22707cfcf86e820131bf6bc/691_373_3613_2892/master/3613.jpg?width=140&quality=85&auto=format&fit=max&s=6d095b85b1446aed74bfccd7ad7c9a00"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
-   "summary": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at\u2026",
-   "date": "2026-11-30T20:06:34+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcf3/live/b7a22490-ecf7-11f1-acab-11ae6ecdc5c2.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "A World Cup walkover? Five big questions before England\u2019s playoff against Ukraine | Suzanne Wrack",
-   "link": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
-   "summary": "The Lionesses are firm favourites but Sarina Wiegman has much to ponder as injuries have opened the door for less experienced playersWithout wanting to be disrespectful to Ukraine, how have we ended up in a position\u2026",
-   "date": "2026-11-30T19:20:01+00:00",
-   "image": "https://i.guim.co.uk/img/media/add2dd05dad7afd34a9faf00290167658f931e5e/534_0_4294_3436/master/4294.jpg?width=140&quality=85&auto=format&fit=max&s=8ac45551dd44eb5f0a91b2deeb454c83"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "BBC Women's Football Weekly",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pqplqd?at_medium=RSS&at_campaign=rss",
-   "summary": "Ben Haines, Fran Kirby, Lisa Evans & Nia Jones preview a big week of World Cup play-offs!",
-   "date": "2026-11-30T19:14:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwzp4.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Millwall release Baker-Boaitey after social media posts",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnp3nxlpeo?at_medium=RSS&at_campaign=rss",
-   "summary": "Millwall terminate the contract of forward Benicio Baker-Boaitey after social media posts critical of senior figures at the club.",
-   "date": "2026-11-30T19:00:59+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efda/live/fe5e1d50-ece6-11f1-bea7-dbdff43ac2cf.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "VAR-style manager challenges set for EFL Trophy trial",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
-   "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
-   "date": "2026-11-30T18:59:27+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebd4/live/25077e60-ed0a-11f1-80a2-134e283dd7fd.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "The making of Yassir Zabiri: how Racing Santander found La Liga\u2019s latest sensation",
-   "link": "https://www.theguardian.com/football/2026/nov/30/yassir-zabiri-racing-santander-la-liga-striker",
-   "summary": "A chance conversation on a flight to Uruguay, a three-minute video and a loan move to northern Spain has transformed the career of the strikerLounging in his chair and chewing gum like this was no big deal, carton of\u2026",
-   "date": "2026-11-30T18:31:18+00:00",
-   "image": "https://i.guim.co.uk/img/media/627b76df4db5bd64f8d4094e60cb0be0d04b6c91/242_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=84720f6c8fb2e2f522a61e7376e0f617"
   }
  ],
  "news_all": [
   {
+   "source": "BBC Sport",
+   "title": "Celtic seek SFA answers over lack of penalty - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjzx9n3v2enwo?at_medium=RSS&at_campaign=rss",
+   "summary": "Celtic seek answers over controversial decision as Rangers players attract interest.",
+   "date": "2026-12-01T07:28:00+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6fc5/live/9aa055e0-ed58-11f1-a094-5fdc692f3e33.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "'I have team-mates whose families are on the front line'",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+   "summary": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
+   "date": "2026-12-01T07:20:44+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c49/live/9b8199f0-ecaf-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Kyra Cooney-Cross braces for \u2018emotional\u2019 Matildas homecoming after mother\u2019s death",
+   "link": "https://www.theguardian.com/football/2026/dec/01/arsenal-kyra-cooney-cross-matildas-emotional-homecoming-vs-colombia-mother-cancer",
+   "summary": "Midfielder to play in home town for first time since her mother diedAustralia host Colombia in second friendly in Geelong on 11 DecemberKyra Cooney-Cross is steeling herself for an emotional homecoming with the Matildas\u2026",
+   "date": "2026-12-01T07:06:22+00:00",
+   "image": "https://i.guim.co.uk/img/media/e301ca670b31f6f8b23b982dbf91899b7f30bb17/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2eba2ee859e29f29f47185aae1f21736"
+  },
+  {
+   "source": "The Guardian",
+   "title": "How Sirius went from ultimate choke to last-gasp Swedish title triumph",
+   "link": "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
+   "summary": "After losing seemingly unassailable lead, Uppsala team\u2019s dramatic last-day redemption seals first championship to leave rivals Hammarby disconsolateAs the news came through that the final whistle had gone in V\u00e4ster\u00e5s,\u2026",
+   "date": "2026-12-01T07:00:18+00:00",
+   "image": "https://i.guim.co.uk/img/media/845d1141e0062ca437a8246ea23821aa4a877e0d/612_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b3ed10dec2790f9ea732ced86a117731"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "After yet more VAR controversy - is a challenge system the answer?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
+   "summary": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?",
+   "date": "2026-12-01T06:47:55+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c804/live/21524490-ecc8-11f1-b324-798a232d0975.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Who am I? Plus today's other quizzes",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cke893pq901no?at_medium=RSS&at_campaign=rss",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "date": "2026-12-01T06:15:39+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Southampton win Spygate showdown and Cambridge savage Posh | Football Weekly \u2013 video",
+   "link": "https://www.theguardian.com/football/video/2026/dec/01/southampton-win-spygate-showdown-and-cambridge-savage-posh-football-weekly-video",
+   "summary": "Max Rushden is joined by George Elek, Ali Maxwell and Will Unwin for an EFL special of Football Weekly Continue reading...",
+   "date": "2026-12-01T05:55:05+00:00",
+   "image": "https://i.guim.co.uk/img/media/2e95b67eaa960e46e895db2034bdf700aa8a4ce5/639_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=ea1bd230e189de335285c582e63dc7dd"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly \u2013 podcast",
+   "link": "https://www.theguardian.com/football/audio/2026/dec/01/southampton-win-spygate-showdown-cambridge-savage-posh-football-weekly-podcast",
+   "summary": "Max Rushden is joined by George Elek, Ali Maxwell and Will Unwin for an EFL special of Football WeeklyRate, review, share on Apple Podcasts and join the conversation on email.On the podcast today: an EFL special.\u2026",
+   "date": "2026-12-01T05:00:14+00:00",
+   "image": "https://i.guim.co.uk/img/media/884f746b430f45d7655c7f22ae108b8f1e39d685/503_0_2856_2285/master/2856.jpg?width=140&quality=85&auto=format&fit=max&s=a4151886998d0a0271bf962626d21247"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Can Wales shock Grainger in World Cup play-off?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
+   "summary": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway.",
+   "date": "2026-12-01T04:29:25+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51a5/live/371c7c20-ecb7-11f1-8c26-c73f200610dd.jpg"
+  },
+  {
    "source": "The Guardian",
    "title": "Ange Postecoglou calls up Cristiano Ronaldo Jr to train with father\u2019s Al-Nassr team",
    "link": "https://www.theguardian.com/football/2026/dec/01/cristiano-ronaldo-jr-trains-with-senior-al-nassr-team",
@@ -124,7 +196,7 @@
   },
   {
    "source": "The Guardian",
-   "title": "A World Cup walkover? Five big questions before England\u2019s playoff against Ukraine | Suzanne Wrack",
+   "title": "A World Cup walkover? Five big questions before England\u2019s playoff against Ukraine",
    "link": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
    "summary": "The Lionesses are firm favourites but Sarina Wiegman has much to ponder as injuries have opened the door for less experienced playersWithout wanting to be disrespectful to Ukraine, how have we ended up in a position\u2026",
    "date": "2026-11-30T19:20:01+00:00",
@@ -243,14 +315,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51d6/live/99091de0-ecc5-11f1-b324-798a232d0975.jpg"
   },
   {
-   "source": "The Guardian",
-   "title": "Arsenal 2-2 Manchester City: a breathless and controversial cracker | Football Weekly \u2013 video",
-   "link": "https://www.theguardian.com/football/video/2026/nov/30/arsenal-2-2-manchester-city-a-breathless-and-controversial-cracker-football-weekly-video",
-   "summary": "Max Rushden is joined by Barry Glendenning, Jonathan Wilson and Dan Bardell as Arsenal and Manchester City play out a 2-2 draw that ended with a controversial late decision Continue reading...",
-   "date": "2026-11-30T13:56:57+00:00",
-   "image": "https://i.guim.co.uk/img/media/ef2ddc95caff61ee46377d1875d1ff4050028974/0_0_4101_3282/master/4101.jpg?width=140&quality=85&auto=format&fit=max&s=7214c25e6dcceef274ec8abfd0516718"
-  },
-  {
    "source": "BBC Sport",
    "title": "Sutton's predictions v Radio 1 DJ Jack Saunders",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6j9mvprw0r7o?at_medium=RSS&at_campaign=rss",
@@ -356,35 +420,11 @@
   },
   {
    "source": "BBC Sport",
-   "title": "Podcast: Why McPake is impossible to ignore & is Scottish football improving?",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pqk0vs?at_medium=RSS&at_campaign=rss",
-   "summary": "A deep dive into Josh McPake's impressive form and the recent Premiership goal glut.",
-   "date": "2026-11-30T08:00:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqk0x8.jpg"
-  },
-  {
-   "source": "BBC Sport",
    "title": "In-form McBurnie leading 'surprise package' Hull's rise",
    "link": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
    "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
    "date": "2026-11-30T07:37:15+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9388/live/4fdea0c0-ec13-11f1-9038-b16c7ad68a5b.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Hassan removes Celtic mentions from social media - gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmvg2jne58qpo?at_medium=RSS&at_campaign=rss",
-   "summary": "Celtic winger removes Celtic mentions from social media as veteran former Dundee United player finds new club.",
-   "date": "2026-11-30T07:33:05+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94ef/live/0ee68470-ec90-11f1-a094-5fdc692f3e33.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmp3vep47pk0o?at_medium=RSS&at_campaign=rss",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "date": "2026-11-30T06:13:33+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
   },
   {
    "source": "BBC Sport",
@@ -428,14 +468,6 @@
   },
   {
    "source": "The Guardian",
-   "title": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
-   "link": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
-   "summary": "Deportivo 1-5 Barcelona, Dortmund 1-2 LeverkusenComo outclass Juventus, Napoli held at SassuoloRaphinha hit a \u2060second-half hat-trick as Barcelona crushed \u2060Deportivo A \u2060Coru\u00f1a \u200b5-1 at Riazor on Sunday \u2060to move five\u2026",
-   "date": "2026-11-29T23:09:40+00:00",
-   "image": "https://i.guim.co.uk/img/media/03841a046e0ada6a0d87af8b845ae3209140f44f/446_116_3492_2793/master/3492.jpg?width=140&quality=85&auto=format&fit=max&s=34480406d4f7bf78a9336b3d069c8a8b"
-  },
-  {
-   "source": "The Guardian",
    "title": "Gy\u00f6keres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
    "link": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league",
    "summary": "Humdinger between Arsenal and Manchester City was the ideal game for now, with everything happening but nothing changingWas this a great game of football? By the end of a gripping, fine-margins, occasionally very funny\u2026",
@@ -465,6 +497,14 @@
    "summary": "Manchester City will make an official complaint about a number of key decisions in their draw at Arsenal. Were they right?",
    "date": "2026-11-29T20:44:18+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Holders Celtic drawn with Motherwell in Scottish Cup",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cme39x1pp297o?at_medium=RSS&at_campaign=rss",
+   "summary": "Holders Celtic are drawn away to Motherwell in one of two all-Premiership ties in the fourth round of the Scottish Cup.",
+   "date": "2026-11-29T20:20:27+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1362/live/141a4830-ec33-11f1-8af5-9744093ca9e9.jpg"
   },
   {
    "source": "BBC Sport",
@@ -521,49 +561,21 @@
    "summary": "Arsenal manager Mikel Arteta is left to rue mistakes his side made in their draw with Man City, both on the ball and in front of goal, saying he doesn't know why they occured.",
    "date": "2026-11-29T19:46:05+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383c/live/f80b67a0-ec28-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss",
-   "summary": "It never rains but it pours for Sunderland \u2013 and that's not just a comment on winter in the north east of England.",
-   "date": "2026-11-29T17:33:55+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81a4/live/36397090-ec32-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Crystal Palace need to strengthen in January - Frank",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo?at_medium=RSS&at_campaign=rss",
-   "summary": "Crystal Palace manager Thomas Frank says his side have improvements to make in the January transfer window as his first home Premier League match in charge of the Eagles ends in defeat to Hull.",
-   "date": "2026-11-29T17:06:28+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e903/live/e25ed490-ec15-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "McPake\u2019s stunner helps Hearts gain revenge on dismal weekend for Celtic",
-   "link": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
-   "summary": "Hearts and their supporters had waited six long months for this. Only a trophy win for the Edinburgh club at the expense of Celtic may exorcise ghosts from May, when the 2025-26 season concluded in agonising \u00adfashion\u2026",
-   "date": "2026-11-29T16:59:37+00:00",
-   "image": "https://i.guim.co.uk/img/media/b6451bf0c983223be021c3ce33a443e44556fec7/683_4_4709_3767/master/4709.jpg?width=140&quality=85&auto=format&fit=max&s=52a8df5b35366d683a03448c2570e250"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "A privilege to have 'special' Maddison - De Zerbi",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cqdj12vmg1vxo?at_medium=RSS&at_campaign=rss",
-   "summary": "Tottenham head coach Roberto De Zerbi praises the performance of James Maddison, who scored twice in their win at Sunderland in the Premier League.",
-   "date": "2026-11-29T16:54:41+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2991/live/0d5f5a90-ec14-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Rose delights in 'remarkable' Bournemouth winning run",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o?at_medium=RSS&at_campaign=rss",
-   "summary": "Bournemouth head coach Marco Rose highlights the \"quality\" and \"togetherness\" of his side in their sixth successive victory in the Premier League, this time defeating Fulham at Craven Cottage.",
-   "date": "2026-11-29T16:48:06+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd2b/live/23881290-ec13-11f1-99b6-a35a62fa4264.jpg"
   }
  ],
  "videos": [
+  {
+   "channel": "Serie A",
+   "id": "O46xb7AlF_o",
+   "title": "\ud83d\udc4c GOAL SERIE A | SOULE Delivers a Work of ART! | Goal Collection | Round 13 | Serie A 2026/27",
+   "date": "2026-12-01T07:00:23+00:00"
+  },
+  {
+   "channel": "FIFA",
+   "id": "iTLw9widZFw",
+   "title": "Tense Group D Decider | Paraguay v Australia | 2026 FIFA World Cup Highlights",
+   "date": "2026-12-01T06:30:15+00:00"
+  },
   {
    "channel": "FIFA",
    "id": "R0_hSXBe4Mo",
@@ -659,18 +671,6 @@
    "id": "JldIa-pCM6k",
    "title": "Brazil v Mozambique | HIGHLIGHTS | FIFA U-17 World Cup 2026",
    "date": "2026-11-30T16:01:10+00:00"
-  },
-  {
-   "channel": "FIFA",
-   "id": "r-zLpkWMpFg",
-   "title": "Croatia v Uruguay | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-   "date": "2026-11-30T15:35:27+00:00"
-  },
-  {
-   "channel": "Ligue 1",
-   "id": "HW9O6Nt-ins",
-   "title": "R\u00e9sum\u00e9 12\u00e8me journ\u00e9e | Ligue 1 McDonald's 26/27",
-   "date": "2026-11-30T00:57:22+00:00"
   },
   {
    "channel": "LaLiga",
