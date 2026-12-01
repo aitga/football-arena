@@ -1,12 +1,68 @@
 {
  "news": [
   {
+   "source": "The Guardian",
+   "title": "Managers to be allowed VAR-style challenges to refereeing decisions in EFL Trophy",
+   "link": "https://www.theguardian.com/football/2026/dec/01/managers-var-style-challenges-referee-decisions-efl-trophy-football-video-support-fvs",
+   "summary": "Each manager allowed at least two challenges per tieFootball Video Support system to be used from JanuaryA VAR-style system which allows managers to challenge referees\u2019 decisions will be piloted in an English Football\u2026",
+   "date": "2026-12-01T10:32:09+00:00",
+   "image": "https://i.guim.co.uk/img/media/fabb87c846e7a1ff47fd56c4b0fe9ffc84769bae/100_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=4391d68b50c505436b1642bc6b6263da"
+  },
+  {
    "source": "BBC Sport",
-   "title": "Celtic seek SFA answers over lack of penalty - gossip",
+   "title": "What next for Arsenal after Slegers' departure?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cxvg27glmqmdo?at_medium=RSS&at_campaign=rss",
+   "summary": "Arsenal have no manager and are 12 points off the top of the Women's Super League. Where do they go from here?",
+   "date": "2026-12-01T10:30:36+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41aa/live/ce470aa0-ed68-11f1-ae3c-8f16736f1535.png"
+  },
+  {
+   "source": "The Guardian",
+   "title": "USWNT World Cup squad projection: who will Emma Hayes take to Brazil?",
+   "link": "https://www.theguardian.com/football/2026/dec/01/uswnt-womens-world-cup-squad-projection-roster",
+   "summary": "Now that the US have officially qualified for the World Cup, we have a first look at who could be on the squadThe United States\u2019 place in next summer\u2019s Women\u2019s World Cup is now official. As a result, head coach Emma\u2026",
+   "date": "2026-12-01T10:00:20+00:00",
+   "image": "https://i.guim.co.uk/img/media/7f17af0ffd21881a4c195667fbd4bcde75bf9e02/930_0_4668_3734/master/4668.jpg?width=140&quality=85&auto=format&fit=max&s=29517ff3545c4085fb1132baa82d2a70"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Rangers set new asking price for Cortes - gossip",
    "link": "https://www.bbc.co.uk/sport/football/articles/cjzx9n3v2enwo?at_medium=RSS&at_campaign=rss",
-   "summary": "Celtic seek answers over controversial decision as Rangers players attract interest.",
-   "date": "2026-12-01T07:28:00+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6fc5/live/9aa055e0-ed58-11f1-a094-5fdc692f3e33.png"
+   "summary": "Rangers players attract interest as Hearts duo play down transfer talk.",
+   "date": "2026-12-01T09:37:16+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ab6/live/16b96b50-ed6b-11f1-a094-5fdc692f3e33.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Man City's guilty verdict and the growing concerns of their players",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm702j22zwp3o?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC Sport speaks to a number of sources connected to the Manchester City squad in an attempt to build a picture of what players are feeling about the club's guilty verdict.",
+   "date": "2026-12-01T09:20:30+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6897/live/53f30420-ed5e-11f1-9bb9-6fa67422c9c5.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "How to follow the Premier League on the BBC this week",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+   "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 13 of the Premier League season on the BBC.",
+   "date": "2026-12-01T09:15:56+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8dbc/live/019938c0-ed63-11f1-ae3c-8f16736f1535.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Play or play-off? Conflicting priorities in Ward household",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqwy01wg5gkjo?at_medium=RSS&at_campaign=rss",
+   "summary": "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against Poland.",
+   "date": "2026-12-01T08:59:01+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff6/live/3a29d8d0-ecdb-11f1-bea7-dbdff43ac2cf.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Podcast: Celtic's civil war and Swede dreams for Scotland",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqrbg2?at_medium=RSS&at_campaign=rss",
+   "summary": "Celtic's AGM showdown, Scotland's Swedish test and the Pars' promotion push.",
+   "date": "2026-12-01T08:00:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqrbh3.jpg"
   },
   {
    "source": "BBC Sport",
@@ -14,7 +70,7 @@
    "link": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
    "summary": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
    "date": "2026-12-01T07:20:44+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c49/live/9b8199f0-ecaf-11f1-99a1-253766e7ad8b.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddd5/live/73f140f0-ed60-11f1-ae3c-8f16736f1535.jpg"
   },
   {
    "source": "The Guardian",
@@ -23,72 +79,72 @@
    "summary": "Midfielder to play in home town for first time since her mother diedAustralia host Colombia in second friendly in Geelong on 11 DecemberKyra Cooney-Cross is steeling herself for an emotional homecoming with the Matildas\u2026",
    "date": "2026-12-01T07:06:22+00:00",
    "image": "https://i.guim.co.uk/img/media/e301ca670b31f6f8b23b982dbf91899b7f30bb17/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2eba2ee859e29f29f47185aae1f21736"
-  },
-  {
-   "source": "The Guardian",
-   "title": "How Sirius went from ultimate choke to last-gasp Swedish title triumph",
-   "link": "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
-   "summary": "After losing seemingly unassailable lead, Uppsala team\u2019s dramatic last-day redemption seals first championship to leave rivals Hammarby disconsolateAs the news came through that the final whistle had gone in V\u00e4ster\u00e5s,\u2026",
-   "date": "2026-12-01T07:00:18+00:00",
-   "image": "https://i.guim.co.uk/img/media/845d1141e0062ca437a8246ea23821aa4a877e0d/612_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b3ed10dec2790f9ea732ced86a117731"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "After yet more VAR controversy - is a challenge system the answer?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
-   "summary": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?",
-   "date": "2026-12-01T06:47:55+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c804/live/21524490-ecc8-11f1-b324-798a232d0975.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cke893pq901no?at_medium=RSS&at_campaign=rss",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "date": "2026-12-01T06:15:39+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Southampton win Spygate showdown and Cambridge savage Posh | Football Weekly \u2013 video",
-   "link": "https://www.theguardian.com/football/video/2026/dec/01/southampton-win-spygate-showdown-and-cambridge-savage-posh-football-weekly-video",
-   "summary": "Max Rushden is joined by George Elek, Ali Maxwell and Will Unwin for an EFL special of Football Weekly Continue reading...",
-   "date": "2026-12-01T05:55:05+00:00",
-   "image": "https://i.guim.co.uk/img/media/2e95b67eaa960e46e895db2034bdf700aa8a4ce5/639_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=ea1bd230e189de335285c582e63dc7dd"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Southampton win Spygate showdown and Cambridge savage Posh: Football Weekly \u2013 podcast",
-   "link": "https://www.theguardian.com/football/audio/2026/dec/01/southampton-win-spygate-showdown-cambridge-savage-posh-football-weekly-podcast",
-   "summary": "Max Rushden is joined by George Elek, Ali Maxwell and Will Unwin for an EFL special of Football WeeklyRate, review, share on Apple Podcasts and join the conversation on email.On the podcast today: an EFL special.\u2026",
-   "date": "2026-12-01T05:00:14+00:00",
-   "image": "https://i.guim.co.uk/img/media/884f746b430f45d7655c7f22ae108b8f1e39d685/503_0_2856_2285/master/2856.jpg?width=140&quality=85&auto=format&fit=max&s=a4151886998d0a0271bf962626d21247"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Can Wales shock Grainger in World Cup play-off?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
-   "summary": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway.",
-   "date": "2026-12-01T04:29:25+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51a5/live/371c7c20-ecb7-11f1-8c26-c73f200610dd.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Ange Postecoglou calls up Cristiano Ronaldo Jr to train with father\u2019s Al-Nassr team",
-   "link": "https://www.theguardian.com/football/2026/dec/01/cristiano-ronaldo-jr-trains-with-senior-al-nassr-team",
-   "summary": "16-year-old trains on pitch as father works out in gymRonaldo Jr aims to play alongside five-time Ballon d\u2019Or winner, 41Cristiano Ronaldo Junior, the son of the veteran Portuguese star, has trained with his father\u2019s\u2026",
-   "date": "2026-11-30T23:49:08+00:00",
-   "image": "https://i.guim.co.uk/img/media/9c1afdd2dfac290d641d7ceb77d7cb2ddd9a6e01/301_0_3748_2999/master/3748.jpg?width=140&quality=85&auto=format&fit=max&s=2edf3162114bbdb27910c519fbc28ab2"
   }
  ],
  "news_all": [
   {
+   "source": "The Guardian",
+   "title": "Managers to be allowed VAR-style challenges to refereeing decisions in EFL Trophy",
+   "link": "https://www.theguardian.com/football/2026/dec/01/managers-var-style-challenges-referee-decisions-efl-trophy-football-video-support-fvs",
+   "summary": "Each manager allowed at least two challenges per tieFootball Video Support system to be used from JanuaryA VAR-style system which allows managers to challenge referees\u2019 decisions will be piloted in an English Football\u2026",
+   "date": "2026-12-01T10:32:09+00:00",
+   "image": "https://i.guim.co.uk/img/media/fabb87c846e7a1ff47fd56c4b0fe9ffc84769bae/100_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=4391d68b50c505436b1642bc6b6263da"
+  },
+  {
    "source": "BBC Sport",
-   "title": "Celtic seek SFA answers over lack of penalty - gossip",
+   "title": "What next for Arsenal after Slegers' departure?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cxvg27glmqmdo?at_medium=RSS&at_campaign=rss",
+   "summary": "Arsenal have no manager and are 12 points off the top of the Women's Super League. Where do they go from here?",
+   "date": "2026-12-01T10:30:36+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41aa/live/ce470aa0-ed68-11f1-ae3c-8f16736f1535.png"
+  },
+  {
+   "source": "The Guardian",
+   "title": "USWNT World Cup squad projection: who will Emma Hayes take to Brazil?",
+   "link": "https://www.theguardian.com/football/2026/dec/01/uswnt-womens-world-cup-squad-projection-roster",
+   "summary": "Now that the US have officially qualified for the World Cup, we have a first look at who could be on the squadThe United States\u2019 place in next summer\u2019s Women\u2019s World Cup is now official. As a result, head coach Emma\u2026",
+   "date": "2026-12-01T10:00:20+00:00",
+   "image": "https://i.guim.co.uk/img/media/7f17af0ffd21881a4c195667fbd4bcde75bf9e02/930_0_4668_3734/master/4668.jpg?width=140&quality=85&auto=format&fit=max&s=29517ff3545c4085fb1132baa82d2a70"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Rangers set new asking price for Cortes - gossip",
    "link": "https://www.bbc.co.uk/sport/football/articles/cjzx9n3v2enwo?at_medium=RSS&at_campaign=rss",
-   "summary": "Celtic seek answers over controversial decision as Rangers players attract interest.",
-   "date": "2026-12-01T07:28:00+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6fc5/live/9aa055e0-ed58-11f1-a094-5fdc692f3e33.png"
+   "summary": "Rangers players attract interest as Hearts duo play down transfer talk.",
+   "date": "2026-12-01T09:37:16+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ab6/live/16b96b50-ed6b-11f1-a094-5fdc692f3e33.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Man City's guilty verdict and the growing concerns of their players",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm702j22zwp3o?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC Sport speaks to a number of sources connected to the Manchester City squad in an attempt to build a picture of what players are feeling about the club's guilty verdict.",
+   "date": "2026-12-01T09:20:30+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6897/live/53f30420-ed5e-11f1-9bb9-6fa67422c9c5.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "How to follow the Premier League on the BBC this week",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+   "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 13 of the Premier League season on the BBC.",
+   "date": "2026-12-01T09:15:56+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8dbc/live/019938c0-ed63-11f1-ae3c-8f16736f1535.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Play or play-off? Conflicting priorities in Ward household",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqwy01wg5gkjo?at_medium=RSS&at_campaign=rss",
+   "summary": "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against Poland.",
+   "date": "2026-12-01T08:59:01+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff6/live/3a29d8d0-ecdb-11f1-bea7-dbdff43ac2cf.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Podcast: Celtic's civil war and Swede dreams for Scotland",
+   "link": "https://www.bbc.co.uk/sounds/play/p0pqrbg2?at_medium=RSS&at_campaign=rss",
+   "summary": "Celtic's AGM showdown, Scotland's Swedish test and the Pars' promotion push.",
+   "date": "2026-12-01T08:00:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqrbh3.jpg"
   },
   {
    "source": "BBC Sport",
@@ -96,7 +152,7 @@
    "link": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
    "summary": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
    "date": "2026-12-01T07:20:44+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c49/live/9b8199f0-ecaf-11f1-99a1-253766e7ad8b.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddd5/live/73f140f0-ed60-11f1-ae3c-8f16736f1535.jpg"
   },
   {
    "source": "The Guardian",
@@ -120,7 +176,7 @@
    "link": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
    "summary": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?",
    "date": "2026-12-01T06:47:55+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c804/live/21524490-ecc8-11f1-b324-798a232d0975.jpg"
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c317/live/35c6ade0-ed6c-11f1-ae3c-8f16736f1535.jpg"
   },
   {
    "source": "BBC Sport",
@@ -201,14 +257,6 @@
    "summary": "The Lionesses are firm favourites but Sarina Wiegman has much to ponder as injuries have opened the door for less experienced playersWithout wanting to be disrespectful to Ukraine, how have we ended up in a position\u2026",
    "date": "2026-11-30T19:20:01+00:00",
    "image": "https://i.guim.co.uk/img/media/add2dd05dad7afd34a9faf00290167658f931e5e/534_0_4294_3436/master/4294.jpg?width=140&quality=85&auto=format&fit=max&s=8ac45551dd44eb5f0a91b2deeb454c83"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "BBC Women's Football Weekly",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pqplqd?at_medium=RSS&at_campaign=rss",
-   "summary": "Ben Haines, Fran Kirby, Lisa Evans & Nia Jones preview a big week of World Cup play-offs!",
-   "date": "2026-11-30T19:14:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwzp4.jpg"
   },
   {
    "source": "BBC Sport",
@@ -372,14 +420,6 @@
   },
   {
    "source": "BBC Sport",
-   "title": "Morocco and Senegal face off again at African football awards",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6808d2krmelo?at_medium=RSS&at_campaign=rss",
-   "summary": "Morocco and Senegal dominate the men's categories at the 2026 Confederation of African Football awards, which will be held in Lagos on Wednesday.",
-   "date": "2026-11-30T12:40:53+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4945/live/1ac94a50-ea62-11f1-99b6-a35a62fa4264.png"
-  },
-  {
-   "source": "BBC Sport",
    "title": "Cuthbert seeks golf with Murray & relishing Scotland's underdog status",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmd6136xyq19o?at_medium=RSS&at_campaign=rss",
    "summary": "Erin Cuthbert has ambitions to reach the Women's World Cup with Scotland - and to play golf with Andy Murray.",
@@ -500,14 +540,6 @@
   },
   {
    "source": "BBC Sport",
-   "title": "Holders Celtic drawn with Motherwell in Scottish Cup",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cme39x1pp297o?at_medium=RSS&at_campaign=rss",
-   "summary": "Holders Celtic are drawn away to Motherwell in one of two all-Premiership ties in the fourth round of the Scottish Cup.",
-   "date": "2026-11-29T20:20:27+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1362/live/141a4830-ec33-11f1-8af5-9744093ca9e9.jpg"
-  },
-  {
-   "source": "BBC Sport",
    "title": "Raphinha scores hat-trick in five-star Barcelona win",
    "link": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo?at_medium=RSS&at_campaign=rss",
    "summary": "Raphinha stars for Barcelona as they thrash Deportivo in their La Liga clash, leaving Hansi Flick's side five points clear at the top of the table following Real Madrid's loss to Alaves.",
@@ -529,41 +561,27 @@
    "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
    "date": "2026-11-29T20:00:10+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b9/live/0fd39010-ec2e-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Maddison stars in Spurs victory over 10-man Sunderland",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss",
-   "summary": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's straight red card.",
-   "date": "2026-11-29T20:00:07+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b18/live/12373020-ec0e-11f1-a094-5fdc692f3e33.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Hull hold off late Palace push for back-to-back wins",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=RSS&at_campaign=rss",
-   "summary": "Hull City survive a late scare from Crystal Palace to earn back-to-back league wins and spoil Thomas Frank's first home league game in charge.",
-   "date": "2026-11-29T20:00:02+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11b9/live/7ec3ecf0-ec0f-11f1-99b6-a35a62fa4264.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Newcastle earn needed win against high-flying Brighton",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&at_campaign=rss",
-   "summary": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting the Seagulls' first home defeat of the season and their second league loss in a row.",
-   "date": "2026-11-29T19:59:57+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa2/live/6ff21770-ec0e-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "'We made life very difficult for ourselves' - Arteta",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmd71yq0e71qo?at_medium=RSS&at_campaign=rss",
-   "summary": "Arsenal manager Mikel Arteta is left to rue mistakes his side made in their draw with Man City, both on the ball and in front of goal, saying he doesn't know why they occured.",
-   "date": "2026-11-29T19:46:05+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383c/live/f80b67a0-ec28-11f1-a094-5fdc692f3e33.jpg"
   }
  ],
  "videos": [
+  {
+   "channel": "FIFA",
+   "id": "aJz-qcKyXMI",
+   "title": "Argentina\u2019s Incredible Fightback Against Egypt | FIFA World Cup 2026 EXTENDED HIGHLIGHTS",
+   "date": "2026-12-01T10:30:00+00:00"
+  },
+  {
+   "channel": "Serie A",
+   "id": "UdELkzWCTxY",
+   "title": "MAXI SINTESI COMO-JUVENTUS 3-0 | EXTENDED HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+   "date": "2026-12-01T10:00:29+00:00"
+  },
+  {
+   "channel": "Serie A",
+   "id": "LX_HpCpca-8",
+   "title": "COMO-JUVENTUS 3-0 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
+   "date": "2026-12-01T10:00:15+00:00"
+  },
   {
    "channel": "Serie A",
    "id": "O46xb7AlF_o",
@@ -649,28 +667,34 @@
    "date": "2026-11-30T17:20:30+00:00"
   },
   {
-   "channel": "Serie A",
-   "id": "7McZ8tIoWHo",
-   "title": "MAXI SINTESI INTER-GENOA 4-0 | EXTENDED HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-   "date": "2026-11-30T17:00:29+00:00"
-  },
-  {
-   "channel": "Serie A",
-   "id": "T2OXsnOYq2I",
-   "title": "INTER-GENOA 4-0 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
-   "date": "2026-11-30T17:00:10+00:00"
-  },
-  {
    "channel": "FIFA",
    "id": "pW6TvgpSM6Y",
    "title": "Belgium v Saudi Arabia | HIGHLIGHTS | FIFA U-17 World Cup 2026",
    "date": "2026-11-30T16:15:23+00:00"
   },
   {
-   "channel": "FIFA",
-   "id": "JldIa-pCM6k",
-   "title": "Brazil v Mozambique | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-   "date": "2026-11-30T16:01:10+00:00"
+   "channel": "Premier League",
+   "id": "giqC_oz96xA",
+   "title": "Did They Shoot From A Corner?!",
+   "date": "2026-12-01T10:10:13+00:00"
+  },
+  {
+   "channel": "Ligue 1",
+   "id": "itulf8KKKe0",
+   "title": "Abdallah Sima dans la L\u00c9GENDE | Top Skills 12e journ\u00e9e - Ligue1 McDonald's 26/27",
+   "date": "2026-12-01T09:00:32+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "8kYcP7G93pw",
+   "title": "Ojo a lo que hace DANI OLMO en el gol de LAMINE YAMAL",
+   "date": "2026-12-01T09:00:20+00:00"
+  },
+  {
+   "channel": "Serie A",
+   "id": "c_H8xZTtI0c",
+   "title": "\"IT'S A PUNCH IN THE FACE!\" \ud83d\ude31",
+   "date": "2026-12-01T09:00:12+00:00"
   },
   {
    "channel": "LaLiga",
@@ -683,30 +707,6 @@
    "id": "4q_f2M-tm20",
    "title": "REFCAM RC Deportivo vs FC Barcelona",
    "date": "2026-12-01T01:00:23+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "mxBjaPGiiqg",
-   "title": "RCD ESPANYOL vs GETAFE CF | RUEDA DE PRENSA",
-   "date": "2026-11-30T22:43:48+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "Qt-fV4SptJI",
-   "title": "\u00a1Qu\u00e9 parad\u00f3n! \ud83e\udd2f",
-   "date": "2026-11-30T22:16:23+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "xTQNjvQGwDI",
-   "title": "\ud83e\udee3\ud83e\udee3\ud83e\udee3",
-   "date": "2026-11-30T21:56:54+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "f9dzZ3uJ044",
-   "title": "\ud835\uddd7\ud835\uddd4\ud835\udde9\ud835\udddc\ud835\uddd7 \ud835\udde6\ud835\udde2\ud835\udde5\ud835\udddc\ud835\uddd4. \ud83e\udde4",
-   "date": "2026-11-30T21:38:10+00:00"
   }
  ],
  "fixtures": [
@@ -2663,16 +2663,16 @@
       "matches": "12"
      },
      {
-      "player": "Sergio Camello",
-      "team": "Rayo Vallecano",
+      "player": "Roberto Fern\u00e1ndez",
+      "team": "Espanyol",
       "value": 7,
       "matches": "14"
      },
      {
-      "player": "Roberto Fern\u00e1ndez",
-      "team": "Espanyol",
+      "player": "Sergio Camello",
+      "team": "Rayo Vallecano",
       "value": 7,
-      "matches": "13"
+      "matches": "14"
      },
      {
       "player": "Adri\u00e1n Ni\u00f1o",
@@ -2698,7 +2698,7 @@
       "player": "Javi Hernandez",
       "team": "Espanyol",
       "value": 6,
-      "matches": "13"
+      "matches": "14"
      },
      {
       "player": "Alberto Moleiro",
@@ -3022,6 +3022,12 @@
       "matches": "12"
      },
      {
+      "player": "Nikola Krstovic",
+      "team": "Atalanta",
+      "value": 8,
+      "matches": "13"
+     },
+     {
       "player": "Marcus Thuram",
       "team": "Internazionale",
       "value": 8,
@@ -3038,12 +3044,6 @@
       "team": "Como",
       "value": 7,
       "matches": "13"
-     },
-     {
-      "player": "Nikola Krstovic",
-      "team": "Atalanta",
-      "value": 7,
-      "matches": "12"
      },
      {
       "player": "Pio Esposito",
@@ -3064,10 +3064,10 @@
       "matches": "12"
      },
      {
-      "player": "Alphadjo Ciss\u00e8",
+      "player": "Adrien Rabiot",
       "team": "AC Milan",
       "value": 6,
-      "matches": "10"
+      "matches": "11"
      }
     ],
     "assists": [
@@ -3078,10 +3078,16 @@
       "matches": "11"
      },
      {
+      "player": "Nicola Zalewski",
+      "team": "Atalanta",
+      "value": 7,
+      "matches": "11"
+     },
+     {
       "player": "Adrien Rabiot",
       "team": "AC Milan",
       "value": 6,
-      "matches": "10"
+      "matches": "11"
      },
      {
       "player": "Wesley",
@@ -3092,12 +3098,6 @@
      {
       "player": "Juan Miranda",
       "team": "Bologna",
-      "value": 5,
-      "matches": "10"
-     },
-     {
-      "player": "Nicola Zalewski",
-      "team": "Atalanta",
       "value": 5,
       "matches": "10"
      }
