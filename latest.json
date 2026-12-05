@@ -1,94 +1,182 @@
 {
  "news": [
   {
-   "source": "The Guardian",
-   "title": "Pochettino says United \u2018not in the best mental state\u2019; Nyoni signs six-year Liverpool deal: football \u2013 live",
-   "link": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
-   "summary": "\u26bd All the latest football news going into the weekend\u26bd Fixtures | Tables | Ten things to look out for | Mail MichaelThe weekend\u2019s FA Cup fixtures here.Friday 4 December7.30pm \u2013 Wimborne Town v Bradford City7.45pm \u2013\u2026",
-   "date": "2026-12-04T19:00:24+00:00",
-   "image": "https://i.guim.co.uk/img/media/3fa0434d2d3b35443b2c0d7808a4eea085cb2579/457_0_3255_2604/master/3255.jpg?width=140&quality=85&auto=format&fit=max&s=45f01e0526f330e7bcaaada26a3caff4"
-  },
-  {
-   "source": "The Guardian",
-   "title": "\u2018We cannot remain silent\u2019: Senegal protest as Morocco dominate African awards",
-   "link": "https://www.theguardian.com/football/2026/dec/04/senegal-protest-morocco-africa-awards-ceremony-caf-afcon",
-   "summary": "Morocco win best team, player and coach at Caf awardsSenegal had Afcon 2025 title reinstated in NovemberOfficials from Senegal\u2019s football federation have filed a formal protest about Morocco sweeping the board at the\u2026",
-   "date": "2026-12-04T18:52:35+00:00",
-   "image": "https://i.guim.co.uk/img/media/dc66cba2c05c36aac89aaf4a3b2894e8b0fb2c31/356_0_3698_2960/master/3698.jpg?width=140&quality=85&auto=format&fit=max&s=6fc2aebacb19cce5e129516719f42732"
+   "source": "BBC Sport",
+   "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
+   "summary": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
+   "date": "2026-12-04T23:36:57+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4078/live/198b1330-f02f-11f1-99a1-253766e7ad8b.jpg"
   },
   {
    "source": "BBC Sport",
-   "title": "Fans will start to trust me when Man Utd win games - Pochettino",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
-   "summary": "Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games.",
-   "date": "2026-12-04T18:49:00+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c2c/live/12662e40-f012-11f1-99b6-a35a62fa4264.jpg"
+   "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&at_campaign=rss",
+   "summary": "Bradford City beat seventh-tier Wimborne Town 2-0 in the second round of the FA Cup to advance to the third round.",
+   "date": "2026-12-04T23:23:04+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2072/live/33cc4ec0-f030-11f1-99a1-253766e7ad8b.jpg"
   },
   {
    "source": "The Guardian",
-   "title": "Premier League team news: predicted lineups for the weekend action",
-   "link": "https://www.theguardian.com/football/2026/dec/04/premier-league-team-news-predicted-lineups-weekend",
-   "summary": "Chelsea take on Liverpool on Saturday lunchtime while Sunday includes the Tyne-Wear and north London derbiesSaturday 12.30pm TNT Sports 1 Venue Stamford Bridge Continue reading...",
-   "date": "2026-12-04T18:12:32+00:00",
-   "image": "https://i.guim.co.uk/img/media/bdde8f7a390e6d11c203a51236ff0fbef70f9232/94_0_5744_4595/master/5744.jpg?width=140&quality=85&auto=format&fit=max&s=00bb85add5c524b4d2274ea7e4ab445d"
+   "title": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
+   "link": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+   "summary": "Olise strike helps Bayern reclaim top spot in BundesligaPobega earns Bologna 1-0 win against Roma in Serie ABayern Munich scraped past promoted Paderborn 1-0 on Friday to \u2060reclaim top spot in the Bundesliga, with\u2026",
+   "date": "2026-12-04T23:05:26+00:00",
+   "image": "https://i.guim.co.uk/img/media/4ea7b1cc433e03ed9d8b33d8b67dcc44bb0f874f/223_0_1778_1422/master/1778.jpg?width=140&quality=85&auto=format&fit=max&s=8f6b41f22d732a0128a09466e957e69a"
   },
   {
    "source": "BBC Sport",
-   "title": "Football Daily",
-   "link": "https://www.bbc.co.uk/sounds/play/m00352d9?at_medium=RSS&at_campaign=rss",
-   "summary": "The TCV team, minus John Murray, look ahead to two big derbies in the Premier League.",
-   "date": "2026-12-04T17:42:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg"
+   "title": "European giants eye Donnarumma - Saturday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+   "summary": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
+   "date": "2026-12-04T22:51:24+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ca0/live/dbff5c60-f033-11f1-99b6-a35a62fa4264.png"
   },
   {
    "source": "The Guardian",
-   "title": "Sunderland in choppy waters as Jaissle eyes \u2018big chance\u2019 to end Newcastle\u2019s wait",
-   "link": "https://www.theguardian.com/football/2026/dec/04/newcastle-sunderland-regis-le-bris-matthias-jaissle-premier-league",
-   "summary": "The Magpies have not won a league Tyne-Wear derby since 2011 but will be favourites when they host Le Bris\u2019s injury-hit sideAfter spending much of his life based within a long goal-kick of Brittany\u2019s coastline Regis Le\u2026",
-   "date": "2026-12-04T17:40:39+00:00",
-   "image": "https://i.guim.co.uk/img/media/b109ccda97fdfb6975679c8bb588a5fcea18c6cb/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=bc2094a4ae9d9092a31d9aa4f481ae44"
+   "title": "Van Dijk feels club museum visit helps players learn \u2018good things and tragedy\u2019 at Liverpool",
+   "link": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
+   "summary": "Captain organised tour for entire first-team squadTrey Nyoni rewarded for form with six-year contractVirgil van Dijk has explained his thinking behind organising a visit to Liverpool\u2019s museum for the first-team squad,\u2026",
+   "date": "2026-12-04T22:34:18+00:00",
+   "image": "https://i.guim.co.uk/img/media/e01fec63e4a782b64db5dce496b0ab43d8713d7a/504_0_5039_4031/master/5039.jpg?width=140&quality=85&auto=format&fit=max&s=df94ef70e9bb5d16e2ab8e87e6d5dbd5"
   },
   {
    "source": "The Guardian",
-   "title": "Wilfried Nancy tapped to lead LAFC in first job since 33-day stint at Celtic",
-   "link": "https://www.theguardian.com/football/2026/dec/04/wilfried-nancy-lafc-mls-job-celtic",
-   "summary": "Head coach thrived in MLS with Columbus from 2023-25Celtic spell ended after just eight matches in chargeWilfried Nancy has been appointed to lead Major League Soccer\u2019s Los Angeles FC, returning to the coaching ranks 11\u2026",
-   "date": "2026-12-04T17:34:48+00:00",
-   "image": "https://i.guim.co.uk/img/media/13e295e0eada533300b48fe6aeba80972e0b45de/382_0_3676_2940/master/3676.jpg?width=140&quality=85&auto=format&fit=max&s=e307dcf9488dc41434185e81dad83ad3"
+   "title": "Premier League news: Maresca tells Pro Ref to release tapes; Moyes restricted in hunt for striker",
+   "link": "https://www.theguardian.com/football/2026/dec/04/premier-league-news-the-talk-manchester-city-arsenal-tottenham",
+   "summary": "Enzo Maresca has called for the VAR audio recordings from last weekend\u2019s Arsenal match to be released, while David Moyes says Everton need reinforcements up front Continue reading...",
+   "date": "2026-12-04T22:31:02+00:00",
+   "image": "https://i.guim.co.uk/img/media/298a889771eb19dcee56932914b177571c33b57c/306_261_1569_1254/master/1569.jpg?width=140&quality=85&auto=format&fit=max&s=a8004bb0af177bd5d37b4a51ec042bb7"
   },
   {
    "source": "BBC Sport",
-   "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC Scotland will broadcast live television coverage of Brechin City v Dundee and Greenock Morton v Aberdeen in the fourth round of the Scottish Cup.",
-   "date": "2026-12-04T17:10:22+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9b6/live/46820ea0-f004-11f1-99b6-a35a62fa4264.png"
+   "title": "Saudi official Alalshikh to revive interest in Derby takeover",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
+   "summary": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
+   "date": "2026-12-04T21:58:19+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3144/live/4f65b840-94d4-11f1-8a9a-13c674e4e5fe.jpg"
   },
   {
    "source": "BBC Sport",
-   "title": "No Italian scorer in Serie A - a quirk or a warning?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
-   "summary": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposito?",
-   "date": "2026-12-04T16:26:00+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1012/live/91d121e0-efe4-11f1-aa70-5520e578d71a.jpg"
+   "title": "Livingston come from behind to beat Raith Rovers",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
+   "summary": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
+   "date": "2026-12-04T21:55:35+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60f0/live/d7dd0710-f02c-11f1-99a1-253766e7ad8b.jpg"
   },
   {
-   "source": "The Guardian",
-   "title": "F1 season finale, big Premier League derbies and NFL action \u2013 follow with us",
-   "link": "https://www.theguardian.com/sport/2026/dec/04/f1-season-finale-big-premier-league-derbies-and-nfl-action-follow-with-us",
-   "summary": "Here\u2019s how to follow along with our coverage \u2013 the finest writing and up-to-the-minute reports Continue reading...",
-   "date": "2026-12-04T16:19:45+00:00",
-   "image": "https://i.guim.co.uk/img/media/806a4f216da280b3aeb244ee60630c22681da917/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=9eb0deedbe7470bbef4b7e083dc039ce"
+   "source": "BBC Sport",
+   "title": "Watch the goals as Livingston come from behind to beat Raith Rovers",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
+   "summary": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
+   "date": "2026-12-04T21:55:35+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60f0/live/d7dd0710-f02c-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Bristol Rovers appoint Evatt as boss",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
+   "summary": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
+   "date": "2026-12-04T20:48:21+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d8b/live/af1ab240-f023-11f1-baaf-215dc37ff506.jpg"
   }
  ],
  "news_all": [
   {
+   "source": "BBC Sport",
+   "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
+   "summary": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
+   "date": "2026-12-04T23:36:57+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4078/live/198b1330-f02f-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&at_campaign=rss",
+   "summary": "Bradford City beat seventh-tier Wimborne Town 2-0 in the second round of the FA Cup to advance to the third round.",
+   "date": "2026-12-04T23:23:04+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2072/live/33cc4ec0-f030-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
    "source": "The Guardian",
-   "title": "Pochettino says United \u2018not in the best mental state\u2019; Nyoni signs six-year Liverpool deal: football \u2013 live",
-   "link": "https://www.theguardian.com/football/live/2026/dec/04/premier-league-fa-cup-news-tottenham-revival-stalls-and-more-football-live",
-   "summary": "\u26bd All the latest football news going into the weekend\u26bd Fixtures | Tables | Ten things to look out for | Mail MichaelThe weekend\u2019s FA Cup fixtures here.Friday 4 December7.30pm \u2013 Wimborne Town v Bradford City7.45pm \u2013\u2026",
-   "date": "2026-12-04T19:00:24+00:00",
-   "image": "https://i.guim.co.uk/img/media/3fa0434d2d3b35443b2c0d7808a4eea085cb2579/457_0_3255_2604/master/3255.jpg?width=140&quality=85&auto=format&fit=max&s=45f01e0526f330e7bcaaada26a3caff4"
+   "title": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
+   "link": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+   "summary": "Olise strike helps Bayern reclaim top spot in BundesligaPobega earns Bologna 1-0 win against Roma in Serie ABayern Munich scraped past promoted Paderborn 1-0 on Friday to \u2060reclaim top spot in the Bundesliga, with\u2026",
+   "date": "2026-12-04T23:05:26+00:00",
+   "image": "https://i.guim.co.uk/img/media/4ea7b1cc433e03ed9d8b33d8b67dcc44bb0f874f/223_0_1778_1422/master/1778.jpg?width=140&quality=85&auto=format&fit=max&s=8f6b41f22d732a0128a09466e957e69a"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "European giants eye Donnarumma - Saturday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+   "summary": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
+   "date": "2026-12-04T22:51:24+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ca0/live/dbff5c60-f033-11f1-99b6-a35a62fa4264.png"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Van Dijk feels club museum visit helps players learn \u2018good things and tragedy\u2019 at Liverpool",
+   "link": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
+   "summary": "Captain organised tour for entire first-team squadTrey Nyoni rewarded for form with six-year contractVirgil van Dijk has explained his thinking behind organising a visit to Liverpool\u2019s museum for the first-team squad,\u2026",
+   "date": "2026-12-04T22:34:18+00:00",
+   "image": "https://i.guim.co.uk/img/media/e01fec63e4a782b64db5dce496b0ab43d8713d7a/504_0_5039_4031/master/5039.jpg?width=140&quality=85&auto=format&fit=max&s=df94ef70e9bb5d16e2ab8e87e6d5dbd5"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Premier League news: Maresca tells Pro Ref to release tapes; Moyes restricted in hunt for striker",
+   "link": "https://www.theguardian.com/football/2026/dec/04/premier-league-news-the-talk-manchester-city-arsenal-tottenham",
+   "summary": "Enzo Maresca has called for the VAR audio recordings from last weekend\u2019s Arsenal match to be released, while David Moyes says Everton need reinforcements up front Continue reading...",
+   "date": "2026-12-04T22:31:02+00:00",
+   "image": "https://i.guim.co.uk/img/media/298a889771eb19dcee56932914b177571c33b57c/306_261_1569_1254/master/1569.jpg?width=140&quality=85&auto=format&fit=max&s=a8004bb0af177bd5d37b4a51ec042bb7"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Saudi official Alalshikh to revive interest in Derby takeover",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
+   "summary": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
+   "date": "2026-12-04T21:58:19+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3144/live/4f65b840-94d4-11f1-8a9a-13c674e4e5fe.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Livingston come from behind to beat Raith Rovers",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
+   "summary": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
+   "date": "2026-12-04T21:55:35+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60f0/live/d7dd0710-f02c-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Watch the goals as Livingston come from behind to beat Raith Rovers",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
+   "summary": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
+   "date": "2026-12-04T21:55:35+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60f0/live/d7dd0710-f02c-11f1-99a1-253766e7ad8b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Bristol Rovers appoint Evatt as boss",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
+   "summary": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
+   "date": "2026-12-04T20:48:21+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d8b/live/af1ab240-f023-11f1-baaf-215dc37ff506.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
+   "link": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
+   "summary": "The club is just an idea that used to feel irresistible. In reality it\u2019s only there as long as anyone cares enough to make it workAre Manchester United in a relegation battle? Are they though? Because we\u2019re talking\u2026",
+   "date": "2026-12-04T20:00:05+00:00",
+   "image": "https://i.guim.co.uk/img/media/63804aaa258310ae009c0568d0de2ce847fee2b6/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=35dd6b8f33fedb1a8468b58192bc62f3"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Xabi Alonso struggles to silence critics before Chelsea\u2019s key Liverpool test",
+   "link": "https://www.theguardian.com/football/2026/dec/04/chelsea-coach-xabi-alonso-critics-liverpool-premier-league",
+   "summary": "Leaky defence and lack of tactical clarity have led to coach\u2019s reputation waning since arrival at Stamford BridgeIt is too simplistic to assume that two minutes changed everything for Xabi Alonso. There was a dramatic\u2026",
+   "date": "2026-12-04T19:00:04+00:00",
+   "image": "https://i.guim.co.uk/img/media/d0d895b94a88bae485b95adeba38710090b96869/784_0_4313_3451/master/4313.jpg?width=140&quality=85&auto=format&fit=max&s=73c641a29014fefc22886a9ba9013e31"
   },
   {
    "source": "The Guardian",
@@ -203,14 +291,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55e/live/7cca6490-eff9-11f1-9413-21c989950c18.jpg"
   },
   {
-   "source": "The Guardian",
-   "title": "Van Dijk feels club museum visit helps players learn \u2018good things and tragedy\u2019 at Liverpool",
-   "link": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
-   "summary": "Captain organised tour for entire first-team squadTrey Nyoni rewarded for form with six-year contractVirgil van Dijk has explained his thinking behind organising a visit to Liverpool\u2019s museum for the first-team squad,\u2026",
-   "date": "2026-12-04T15:32:24+00:00",
-   "image": "https://i.guim.co.uk/img/media/e01fec63e4a782b64db5dce496b0ab43d8713d7a/504_0_5039_4031/master/5039.jpg?width=140&quality=85&auto=format&fit=max&s=df94ef70e9bb5d16e2ab8e87e6d5dbd5"
-  },
-  {
    "source": "BBC Sport",
    "title": "How Brighton-style data helped Swans hire new boss",
    "link": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss",
@@ -249,14 +329,6 @@
    "summary": "Are Bournemouth players the wise investment in your FPL team this weekend? BBC Sport FPL expert Heisenberg considers the dilemmas for gameweek 14.",
    "date": "2026-12-04T14:58:17+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/d3f22f90-eff0-11f1-94e8-f5fc2bd6120d.png"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Premier League news: Maresca tells Pro Ref to release tapes; Dowman not being loaned out",
-   "link": "https://www.theguardian.com/football/2026/dec/04/premier-league-news-the-talk-manchester-city-arsenal-tottenham",
-   "summary": "Enzo Maresca has called for the VAR audio recordings from last weekend\u2019s Arsenal match to be released, while Mikel Arteta says Max Dowman will not be loaned out in January Continue reading...",
-   "date": "2026-12-04T14:41:40+00:00",
-   "image": "https://i.guim.co.uk/img/media/298a889771eb19dcee56932914b177571c33b57c/306_261_1569_1254/master/1569.jpg?width=140&quality=85&auto=format&fit=max&s=a8004bb0af177bd5d37b4a51ec042bb7"
   },
   {
    "source": "BBC Sport",
@@ -300,14 +372,6 @@
   },
   {
    "source": "BBC Sport",
-   "title": "Celtic urged to reject Duran interest - gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmq5vy1x83z8o?at_medium=RSS&at_campaign=rss",
-   "summary": "Defender Liam Scales urges Celtic to reject any approaches for Camilo Duran, plus more.",
-   "date": "2026-12-04T11:42:43+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700a/live/a6172540-efe5-11f1-99a1-253766e7ad8b.png"
-  },
-  {
-   "source": "BBC Sport",
    "title": "Two WSL players apologise for racist language",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
    "summary": "WSL players Caitlin Dijkstra and Marisa Olislagers, alongside Netherlands team-mate Janou Levels, apologise for using racist language in historic social media comments.",
@@ -345,14 +409,6 @@
    "summary": "A total of 23 players are at risk of a one-match ban in the 2026-27 Premier League.",
    "date": "2026-12-04T10:37:05+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5abe/live/57b79600-eefa-11f1-a5b4-fff2d6983830.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "'A big blow' - how do West Ham replace Bowen?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e5pzyxjdo?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC Sport takes a look at the numbers behind Jarrod Bowen's influence on West Ham and assesses the options for head coach Scott Parker during his absence.",
-   "date": "2026-12-04T10:18:11+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c8/live/c3b9e600-ee5f-11f1-b48a-a788ca38e8ae.jpg"
   },
   {
    "source": "BBC Sport",
@@ -396,27 +452,11 @@
   },
   {
    "source": "BBC Sport",
-   "title": "The Chilean 'wonderkid' at the heart of Wimborne's record FA Cup run",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw62pz5pnrdno?at_medium=RSS&at_campaign=rss",
-   "summary": "How has a teenage South American attacking talent, who has trained with Chile's national team, ended up playing in the seventh tier of English football?",
-   "date": "2026-12-04T07:47:08+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/139b/live/45ac5300-e1a9-11f1-8ee3-23d0d09d2796.png"
-  },
-  {
-   "source": "BBC Sport",
    "title": "The quickest FA Cup goal that will never be watched again",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
    "summary": "Gareth Morris holds a special place in FA Cup folklore after scoring what is believed to be the quickest goal ever scored in the competition.",
    "date": "2026-12-04T06:35:58+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbb6/live/7e6245b0-ef14-11f1-99a1-253766e7ad8b.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmz6qy17qd0xo?at_medium=RSS&at_campaign=rss",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "date": "2026-12-04T06:33:23+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
   },
   {
    "source": "BBC Sport",
@@ -467,14 +507,6 @@
    "image": "https://i.guim.co.uk/img/media/bb521be766b0ca6fbfb1b2e8dbbafc4dbc6a03a1/1254_0_4609_3689/master/4609.jpg?width=140&quality=85&auto=format&fit=max&s=1549e6020b98f24d909fe4d50465277e"
   },
   {
-   "source": "BBC Sport",
-   "title": "Endrick asks to leave Real Madrid  - Friday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o?at_medium=RSS&at_campaign=rss",
-   "summary": "Endrick asks to leave Real Madrid amid interest from AC Milan, Manchester United expect at least three departures in January and Chelsea are set to offer Alex Scott a long-term contract.",
-   "date": "2026-12-03T21:46:13+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b629/live/5ea19300-ef52-11f1-a094-5fdc692f3e33.png"
-  },
-  {
    "source": "The Guardian",
    "title": "Senior Fifa executive raised concerns about Gianni Infantino tax arrangement",
    "link": "https://www.theguardian.com/football/2026/dec/03/senior-fifa-executive-concerns-gianni-infantino-tax-arrangement",
@@ -507,14 +539,6 @@
    "image": "https://i.guim.co.uk/img/media/3e939130c62daa9fc133e7a303a2ee86e5304952/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4bc4ff5f1e7699e41223e43676899b13"
   },
   {
-   "source": "The Guardian",
-   "title": "Deadpool v Wolverine: Hugh Jackman nears Norwich stake before Wrexham clash",
-   "link": "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship",
-   "summary": "Ryan Reynolds\u2019 Wrexham visit Carrow Road on SaturdayJackman on the verge of ownership stake with CanariesThe last time Wolverine and Deadpool were seen together they were fighting the Time Ripper on Earth-10005. On\u2026",
-   "date": "2026-12-03T14:43:43+00:00",
-   "image": "https://i.guim.co.uk/img/media/45abf8c1868930661facebb1c30b56220f5183ef/253_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=c8a8929819a212bd7477442babe34e75"
-  },
-  {
    "source": "BBC Sport",
    "title": "\u00a365 for seven matches - Women's World Cup praised for not pricing out fans",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmx29pk5nplvo?at_medium=RSS&at_campaign=rss",
@@ -537,33 +561,51 @@
    "summary": "Peterborough manager was presenting 606 the day after Cambridge\u2019s first win at their arch-rivals in 32 years, which suits me just fineUntil last weekend, Cambridge United hadn\u2019t won at their arch-rivals Peterborough\u2026",
    "date": "2026-12-03T13:32:40+00:00",
    "image": "https://i.guim.co.uk/img/media/6d6f3cd5d323e0110cf7c6b701af3bc2fdd9b2c0/240_281_3128_2502/master/3128.jpg?width=140&quality=85&auto=format&fit=max&s=bc4710ae5ac102d45b348d4e59f76b08"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "How to follow the FA Cup on the BBC this weekend",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c3lyl52j0vg4o?at_medium=RSS&at_campaign=rss",
-   "summary": "Our Ask Me Anything experts explain how to follow the FA Cup second round on TV and radio this weekend.",
-   "date": "2026-12-03T11:19:44+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/eb177540-d6af-11f1-a701-fddedf244c16.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Sexist \u2018banter\u2019 and contempt towards women still rife in Australian football",
-   "link": "https://www.theguardian.com/football/2026/dec/03/sexist-banter-contempt-women-rife-australian-football-football-survey-moving-the-goalposts-newsletter",
-   "summary": "A report titled Your Voice, Your Game highlights the issues that still exist, three years after Matildas\u2019 successful home World CupThe past three years have been transformational for women\u2019s football in Australia. The\u2026",
-   "date": "2026-12-03T11:03:48+00:00",
-   "image": "https://i.guim.co.uk/img/media/0bf80a5efb557289c314fcb108ede01f30a5761d/386_233_2746_2198/master/2746.jpg?width=140&quality=85&auto=format&fit=max&s=1965641406186bf9487681a88be793a7"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Fifpro calls for 14-day post-season \u2018blackout\u2019 rest period for all professional players",
-   "link": "https://www.theguardian.com/football/2026/dec/03/fifpro-annual-report-workload-blackout-professional-players",
-   "summary": "Union\u2019s annual report highlights heavy workloadCall for creation of players\u2019 council for voice in FifaProfessional footballers should be guaranteed a 14-day \u201cblackout\u201d period at the end of every season, when they are\u2026",
-   "date": "2026-12-03T11:00:48+00:00",
-   "image": "https://i.guim.co.uk/img/media/3c88b56d001fcbb01c817a1d86b7fd11dee9205a/605_0_5624_4499/master/5624.jpg?width=140&quality=85&auto=format&fit=max&s=e25127bc03d1f355ee9698317db81919"
   }
  ],
  "videos": [
+  {
+   "channel": "Serie A",
+   "id": "znUn4DYtdWA",
+   "title": "Pobega Gela La Roma | BOLOGNA-ROMA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+   "date": "2026-12-05T01:44:06+00:00"
+  },
+  {
+   "channel": "FIFA",
+   "id": "2CkoPmD4Nfo",
+   "title": "1-Min Highlights | Cabo Verde Stun Uruguay | 2026 FIFA World Cup",
+   "date": "2026-12-05T00:30:08+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "DDOks7bVRQ4",
+   "title": "DEPORTIVO ALAV\u00c9S 2 - 2 RCD ESPANYOL | RESUMEN LALIGA EA SPORTS",
+   "date": "2026-12-04T22:21:32+00:00"
+  },
+  {
+   "channel": "Serie A",
+   "id": "6VWihE-oauc",
+   "title": "Pobega Shocks Roma | BOLOGNA-ROMA | HIGHLIGHTS | Serie A 2026/27",
+   "date": "2026-12-04T22:21:04+00:00"
+  },
+  {
+   "channel": "beIN SPORTS",
+   "id": "mad4IYsKwwM",
+   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u062a\u0648\u0644\u0648\u0632 \u0648\u0628\u0627\u0631\u064a\u0633 \u0633\u0627\u0646 \u062c\u064a\u0631\u0645\u0627\u0646 | \u0627\u0644\u062f\u0648\u0631\u064a \u0627\u0644\u0641\u0631\u0646\u0633\u064a -  \u0627\u0644\u062c\u0648\u0644\u0629 13",
+   "date": "2026-12-04T22:04:51+00:00"
+  },
+  {
+   "channel": "Bundesliga",
+   "id": "rW5-5y7SI6w",
+   "title": "Goalie Saves The Day! | FC BAYERN - SC PADERBORN | Highlights | Matchday 12 \u2013 Bundesliga 2026/27",
+   "date": "2026-12-04T21:42:35+00:00"
+  },
+  {
+   "channel": "beIN SPORTS",
+   "id": "vlLuQbp9g-Y",
+   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0645\u0648\u0644\u0648\u062f\u064a\u0629 \u0627\u0644\u062c\u0632\u0627\u0626\u0631 \u0648\u0627\u0644\u0632\u0645\u0627\u0644\u0643 | \u062f\u0648\u0631\u064a \u0623\u0628\u0637\u0627\u0644 \u0625\u0641\u0631\u064a\u0642\u064a\u0627 - \u0627\u0644\u062c\u0648\u0644\u0629 2",
+   "date": "2026-12-04T21:23:54+00:00"
+  },
   {
    "channel": "FIFA",
    "id": "j1Tk8fZzDbA",
@@ -595,12 +637,6 @@
    "date": "2026-12-04T14:00:25+00:00"
   },
   {
-   "channel": "LaLiga",
-   "id": "bxfKioYS_YY",
-   "title": "ATL\u00c9TICO DE MADRID 5-1 REAL BETIS 2015/16 | Resumen ampliado",
-   "date": "2026-12-04T11:00:07+00:00"
-  },
-  {
    "channel": "Serie A",
    "id": "Tu3rj2xz2NY",
    "title": "BOLOGNA-ROMA 0-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
@@ -613,22 +649,10 @@
    "date": "2026-12-04T08:00:04+00:00"
   },
   {
-   "channel": "FIFA",
-   "id": "UCdmQYCe9f4",
-   "title": "Japan v Sweden In Just 60 Seconds! | 2026 FIFA World Cup HIGHLIGHTS",
-   "date": "2026-12-04T02:30:24+00:00"
-  },
-  {
    "channel": "Serie A",
    "id": "6UlmheXfEAc",
    "title": "Ci Pensa Kolo Muani! | JUVENTUS-SASSUOLO | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
    "date": "2026-12-04T01:44:08+00:00"
-  },
-  {
-   "channel": "Serie A",
-   "id": "t5W6xRNRFHg",
-   "title": "Kolo Muani Sends Juve Through | JUVENTUS-SASSUOLO | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27",
-   "date": "2026-12-03T22:43:25+00:00"
   },
   {
    "channel": "beIN SPORTS",
@@ -643,76 +667,43 @@
    "date": "2026-12-03T17:00:16+00:00"
   },
   {
-   "channel": "beIN SPORTS",
-   "id": "X0Uklv5mSIc",
-   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0628\u0631\u0634\u0644\u0648\u0646\u0629 \u0648\u0623\u062a\u0644\u064a\u062a\u064a\u0643\u0648 \u0645\u062f\u0631\u064a\u062f | \u0627\u0644\u062f\u0648\u0631\u064a \u0627\u0644\u0625\u0633\u0628\u0627\u0646\u064a - \u0627\u0644\u062c\u0648\u0644\u0629 23",
-   "date": "2026-12-02T23:16:33+00:00"
+   "channel": "FIFA",
+   "id": "2yN29ww4RSM",
+   "title": "Angulo Gets Ecuador Off The Mark",
+   "date": "2026-12-05T01:30:18+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "rdMKKhHwuzM",
+   "title": "DEPORTIVO ALAV\u00c9S vs RCD ESPANYOL | RUEDA DE PRENSA",
+   "date": "2026-12-04T23:13:06+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "uWcFnKhFZHU",
+   "title": "ROB9RTO. \ud83d\udc99",
+   "date": "2026-12-04T22:08:31+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "2rSRzq1DOA8",
+   "title": "\ud83e\uddb8\u200d\u2642\ufe0f La definici\u00f3n de darlo todo por tu equipo:",
+   "date": "2026-12-04T21:48:22+00:00"
   },
   {
    "channel": "Bundesliga",
-   "id": "uadD1dTfdCU",
-   "title": "Schick scores his 100th Bundesliga goal! \ud83d\ude4c\ud83e\udd29",
-   "date": "2026-12-02T11:00:01+00:00"
+   "id": "1GU8WzCPRrc",
+   "title": "FC Bayern M\u00fcnchen vs. SC Paderborn 07 | Matchday 12 - Bundesliga 2026/27",
+   "date": "2026-12-04T21:42:49+00:00"
   },
   {
-   "channel": "LaLiga",
-   "id": "d5ve3IZzo6s",
-   "title": "FC Barcelona 4 - 1 Celta 2019/20 PARTIDO COMPLETO",
-   "date": "2026-12-04T18:30:27+00:00"
-  },
-  {
-   "channel": "Ligue 1",
-   "id": "kpC7Sv176OE",
-   "title": "La journ\u00e9e de la protection de l'enfance racont\u00e9e par @remontada_yt \ud83d\udc76 #football #ligue1 #psg #foot",
-   "date": "2026-12-04T18:00:38+00:00"
-  },
-  {
-   "channel": "Ligue 1",
-   "id": "b8LKlvWPEr0",
-   "title": "ON SAIT ENFIN CE QU'IL Y A DANS LE SAC D'UN JOUEUR DE LIGUE 1 !",
-   "date": "2026-12-04T17:00:35+00:00"
-  },
-  {
-   "channel": "UEFA",
-   "id": "gt25zHJC4Ow",
-   "title": "Hazard\u2019s footwork",
-   "date": "2026-12-04T17:00:12+00:00"
-  },
-  {
-   "channel": "Premier League",
-   "id": "4cXqjfHU7Nk",
-   "title": "That Is RIDICULOUS Nicolas Jackson \ud83e\udd29",
-   "date": "2026-12-04T16:30:35+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "cXVIsEBpOgI",
-   "title": "REFCAM Real Sociedad vs Real Madrid",
-   "date": "2026-12-04T16:30:29+00:00"
+   "channel": "Bundesliga",
+   "id": "dZuGYz8z1Rw",
+   "title": "FC Bayern M\u00fcnchen vs. SC Paderborn 07 | Matchday 12 - Bundesliga 2026/27",
+   "date": "2026-12-04T21:41:58+00:00"
   }
  ],
  "fixtures": [
-  {
-   "id": "401878749",
-   "code": "eng.1",
-   "l": "eng",
-   "comp": "English Premier League",
-   "date": "2026-12-03T20:00Z",
-   "home": "Tottenham Hotspur",
-   "away": "Fulham",
-   "hs": "1",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+4'",
-   "venue": "Tottenham Hotspur Stadium",
-   "usa": [
-    "USA Net",
-    "Universo"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
-  },
   {
    "id": "401884718",
    "code": "ger.1",
@@ -721,11 +712,11 @@
    "date": "2026-12-04T19:30Z",
    "home": "Bayern Munich",
    "away": "SC Paderborn 07",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "state": "post",
+   "clock": "90'+5'",
    "venue": "Allianz Arena",
    "usa": [
     "Fandango"
@@ -741,11 +732,11 @@
    "date": "2026-12-04T19:45Z",
    "home": "Bologna",
    "away": "AS Roma",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "state": "post",
+   "clock": "90'+5'",
    "venue": "Renato Dall'Ara",
    "usa": [
     "Paramount+"
@@ -762,10 +753,10 @@
    "home": "Toulouse",
    "away": "Paris Saint-Germain",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "state": "post",
+   "clock": "90'+5'",
    "venue": "Stadium Municipal de Toulouse",
    "usa": [
     "beIn Sports"
@@ -781,11 +772,11 @@
    "date": "2026-12-04T20:00Z",
    "home": "Alav\u00e9s",
    "away": "Espanyol",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "2",
    "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "state": "post",
+   "clock": "90'+12'",
    "venue": "Mendizorrotza",
    "usa": [
     "ESPN Deportes",
@@ -2419,6 +2410,83 @@
    ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png"
+  },
+  {
+   "id": "401884704",
+   "code": "ger.1",
+   "l": "ger",
+   "comp": "German Bundesliga",
+   "date": "2026-12-11T19:30Z",
+   "home": "Hamburg SV",
+   "away": "Schalke 04",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Volksparkstadion",
+   "usa": [],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
+  },
+  {
+   "id": "401874775",
+   "code": "ita.1",
+   "l": "ita",
+   "comp": "Italian Serie A",
+   "date": "2026-12-11T19:45Z",
+   "home": "Udinese",
+   "away": "Frosinone",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Stadio Friuli",
+   "usa": [
+    "Paramount+"
+   ],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
+  },
+  {
+   "id": "401876375",
+   "code": "fra.1",
+   "l": "fra",
+   "comp": "French Ligue 1",
+   "date": "2026-12-11T19:45Z",
+   "home": "AJ Auxerre",
+   "away": "Toulouse",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Stade de l'Abb\u00e9-Deschamps",
+   "usa": [],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
+  },
+  {
+   "id": "401882773",
+   "code": "esp.1",
+   "l": "esp",
+   "comp": "Spanish LALIGA",
+   "date": "2026-12-11T20:00Z",
+   "home": "Elche",
+   "away": "Sevilla",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Estadio Mart\u00ednez Valero",
+   "usa": [
+    "ESPN Deportes",
+    "ESPN+"
+   ],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
   }
  ],
  "national": [
@@ -2919,6 +2987,20 @@
      {
       "group": "",
       "rank": "7",
+      "team": "Alav\u00e9s",
+      "short": "Alav\u00e9s",
+      "p": "15",
+      "w": "5",
+      "d": "5",
+      "l": "5",
+      "gd": "+1",
+      "pts": "20",
+      "zone": "#B2BFD0",
+      "zone_name": "Conference League qualifying"
+     },
+     {
+      "group": "",
+      "rank": "8",
       "team": "Racing Santander",
       "short": "Racing",
       "p": "14",
@@ -2927,12 +3009,12 @@
       "l": "6",
       "gd": "-10",
       "pts": "20",
-      "zone": "#B2BFD0",
-      "zone_name": "Conference League qualifying"
+      "zone": "",
+      "zone_name": ""
      },
      {
       "group": "",
-      "rank": "8",
+      "rank": "9",
       "team": "Athletic Club",
       "short": "Athletic",
       "p": "13",
@@ -2940,20 +3022,6 @@
       "d": "4",
       "l": "4",
       "gd": "+4",
-      "pts": "19",
-      "zone": "",
-      "zone_name": ""
-     },
-     {
-      "group": "",
-      "rank": "9",
-      "team": "Alav\u00e9s",
-      "short": "Alav\u00e9s",
-      "p": "14",
-      "w": "5",
-      "d": "4",
-      "l": "5",
-      "gd": "+1",
       "pts": "19",
       "zone": "",
       "zone_name": ""
@@ -2977,12 +3045,12 @@
       "rank": "11",
       "team": "Espanyol",
       "short": "Espanyol",
-      "p": "14",
+      "p": "15",
       "w": "4",
-      "d": "4",
+      "d": "5",
       "l": "6",
       "gd": "0",
-      "pts": "16",
+      "pts": "17",
       "zone": "",
       "zone_name": ""
      },
@@ -3234,11 +3302,11 @@
       "rank": "2",
       "team": "AS Roma",
       "short": "AS Roma",
-      "p": "13",
+      "p": "14",
       "w": "10",
       "d": "3",
-      "l": "0",
-      "gd": "+29",
+      "l": "1",
+      "gd": "+28",
       "pts": "33",
       "zone": "#81D6AC",
       "zone_name": "Champions League"
@@ -3302,6 +3370,20 @@
      {
       "group": "",
       "rank": "7",
+      "team": "Bologna",
+      "short": "Bologna",
+      "p": "14",
+      "w": "6",
+      "d": "4",
+      "l": "4",
+      "gd": "+3",
+      "pts": "22",
+      "zone": "#B2BFD0",
+      "zone_name": "Conference League qualifying"
+     },
+     {
+      "group": "",
+      "rank": "8",
       "team": "Juventus",
       "short": "Juventus",
       "p": "13",
@@ -3310,12 +3392,12 @@
       "l": "4",
       "gd": "+4",
       "pts": "21",
-      "zone": "#B2BFD0",
-      "zone_name": "Conference League qualifying"
+      "zone": "",
+      "zone_name": ""
      },
      {
       "group": "",
-      "rank": "8",
+      "rank": "9",
       "team": "Napoli",
       "short": "Napoli",
       "p": "13",
@@ -3323,20 +3405,6 @@
       "d": "4",
       "l": "4",
       "gd": "+5",
-      "pts": "19",
-      "zone": "",
-      "zone_name": ""
-     },
-     {
-      "group": "",
-      "rank": "9",
-      "team": "Bologna",
-      "short": "Bologna",
-      "p": "13",
-      "w": "5",
-      "d": "4",
-      "l": "4",
-      "gd": "+2",
       "pts": "19",
       "zone": "",
       "zone_name": ""
@@ -3601,6 +3669,20 @@
      {
       "group": "",
       "rank": "1",
+      "team": "Bayern Munich",
+      "short": "Bayern",
+      "p": "12",
+      "w": "7",
+      "d": "5",
+      "l": "0",
+      "gd": "+21",
+      "pts": "26",
+      "zone": "#81D6AC",
+      "zone_name": "Champions League"
+     },
+     {
+      "group": "",
+      "rank": "2",
       "team": "Borussia Dortmund",
       "short": "Dortmund",
       "p": "11",
@@ -3609,20 +3691,6 @@
       "l": "1",
       "gd": "+9",
       "pts": "24",
-      "zone": "#81D6AC",
-      "zone_name": "Champions League"
-     },
-     {
-      "group": "",
-      "rank": "2",
-      "team": "Bayern Munich",
-      "short": "Bayern",
-      "p": "11",
-      "w": "6",
-      "d": "5",
-      "l": "0",
-      "gd": "+20",
-      "pts": "23",
       "zone": "#81D6AC",
       "zone_name": "Champions League"
      },
@@ -3743,11 +3811,11 @@
       "rank": "11",
       "team": "SC Paderborn 07",
       "short": "Paderborn",
-      "p": "11",
+      "p": "12",
       "w": "3",
       "d": "4",
-      "l": "4",
-      "gd": "0",
+      "l": "5",
+      "gd": "-1",
       "pts": "13",
       "zone": "",
       "zone_name": ""
@@ -3958,12 +4026,12 @@
       "rank": "1",
       "team": "Paris Saint-Germain",
       "short": "PSG",
-      "p": "12",
-      "w": "9",
+      "p": "13",
+      "w": "10",
       "d": "2",
       "l": "1",
-      "gd": "+15",
-      "pts": "29",
+      "gd": "+17",
+      "pts": "32",
       "zone": "#81D6AC",
       "zone_name": "Champions League"
      },
@@ -4084,11 +4152,11 @@
       "rank": "10",
       "team": "Toulouse",
       "short": "Toulouse",
-      "p": "12",
+      "p": "13",
       "w": "4",
       "d": "5",
-      "l": "3",
-      "gd": "+2",
+      "l": "4",
+      "gd": "0",
       "pts": "17",
       "zone": "",
       "zone_name": ""
@@ -4932,27 +5000,27 @@
      {
       "group": "",
       "rank": "2",
-      "team": "Al Qadsiah",
-      "short": "Al Qadsiah",
-      "p": "13",
-      "w": "10",
+      "team": "Al Nassr",
+      "short": "Al Nassr",
+      "p": "14",
+      "w": "11",
       "d": "1",
       "l": "2",
-      "gd": "+22",
-      "pts": "31",
+      "gd": "+17",
+      "pts": "34",
       "zone": "",
       "zone_name": ""
      },
      {
       "group": "",
       "rank": "3",
-      "team": "Al Nassr",
-      "short": "Al Nassr",
-      "p": "13",
+      "team": "Al Qadsiah",
+      "short": "Al Qadsiah",
+      "p": "14",
       "w": "10",
       "d": "1",
-      "l": "2",
-      "gd": "+16",
+      "l": "3",
+      "gd": "+21",
       "pts": "31",
       "zone": "",
       "zone_name": ""
@@ -5497,6 +5565,14 @@
    },
    {
     "l": "esp",
+    "name": "Alav\u00e9s",
+    "short": "Alav\u00e9s",
+    "keys": [
+     "alaves"
+    ]
+   },
+   {
+    "l": "esp",
     "name": "Racing Santander",
     "short": "Racing",
     "keys": [
@@ -5511,14 +5587,6 @@
     "keys": [
      "athletic",
      "athletic club"
-    ]
-   },
-   {
-    "l": "esp",
-    "name": "Alav\u00e9s",
-    "short": "Alav\u00e9s",
-    "keys": [
-     "alaves"
     ]
    },
    {
@@ -5664,6 +5732,14 @@
    },
    {
     "l": "ita",
+    "name": "Bologna",
+    "short": "Bologna",
+    "keys": [
+     "bologna"
+    ]
+   },
+   {
+    "l": "ita",
     "name": "Juventus",
     "short": "Juventus",
     "keys": [
@@ -5677,14 +5753,6 @@
     "short": "Napoli",
     "keys": [
      "napoli"
-    ]
-   },
-   {
-    "l": "ita",
-    "name": "Bologna",
-    "short": "Bologna",
-    "keys": [
-     "bologna"
     ]
    },
    {
@@ -5777,22 +5845,22 @@
    },
    {
     "l": "ger",
-    "name": "Borussia Dortmund",
-    "short": "Dortmund",
-    "keys": [
-     "borussia dortmund",
-     "bvb",
-     "dortmund"
-    ]
-   },
-   {
-    "l": "ger",
     "name": "Bayern Munich",
     "short": "Bayern",
     "keys": [
      "bayern",
      "bayern munich",
      "fc bayern"
+    ]
+   },
+   {
+    "l": "ger",
+    "name": "Borussia Dortmund",
+    "short": "Dortmund",
+    "keys": [
+     "borussia dortmund",
+     "bvb",
+     "dortmund"
     ]
    },
    {
@@ -6233,20 +6301,20 @@
    },
    {
     "l": "ksa",
-    "name": "Al Qadsiah",
-    "short": "Al Qadsiah",
-    "keys": [
-     "al qadsiah"
-    ]
-   },
-   {
-    "l": "ksa",
     "name": "Al Nassr",
     "short": "Al Nassr",
     "keys": [
      "al nassr",
      "al-nassr",
      "nassr"
+    ]
+   },
+   {
+    "l": "ksa",
+    "name": "Al Qadsiah",
+    "short": "Al Qadsiah",
+    "keys": [
+     "al qadsiah"
     ]
    },
    {
@@ -6375,133 +6443,6 @@
   ]
  },
  "match_archive": {
-  "401915304": {
-   "id": "401915304",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-04T20:00Z",
-   "home": "Borussia Dortmund",
-   "away": "Real Betis",
-   "hs": "2",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+4'",
-   "venue": "Signal Iduna Park",
-   "usa": [
-    "Paramount+"
-   ]
-  },
-  "401915301": {
-   "id": "401915301",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-04T20:00Z",
-   "home": "FC Porto",
-   "away": "Napoli",
-   "hs": "4",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+3'",
-   "venue": "Est\u00e1dio do Drag\u00e3o",
-   "usa": [
-    "CBSSN",
-    "Paramount+"
-   ]
-  },
-  "401915305": {
-   "id": "401915305",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-04T20:00Z",
-   "home": "Lens",
-   "away": "Como",
-   "hs": "1",
-   "as": "9",
-   "live": false,
-   "state": "post",
-   "clock": "90'+3'",
-   "venue": "Stade Bollaert-Delelis",
-   "usa": [
-    "Paramount+"
-   ]
-  },
-  "401915303": {
-   "id": "401915303",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-04T20:00Z",
-   "home": "PSV Eindhoven",
-   "away": "Club Brugge",
-   "hs": "1",
-   "as": "2",
-   "live": false,
-   "state": "post",
-   "clock": "90'+3'",
-   "venue": "Philips Stadion",
-   "usa": [
-    "Paramount+"
-   ]
-  },
-  "401915306": {
-   "id": "401915306",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-04T20:00Z",
-   "home": "RB Leipzig",
-   "away": "Manchester City",
-   "hs": "2",
-   "as": "3",
-   "live": false,
-   "state": "post",
-   "clock": "90'+5'",
-   "venue": "Red Bull Arena",
-   "usa": [
-    "Paramount+"
-   ]
-  },
-  "401915381": {
-   "id": "401915381",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-04T20:00Z",
-   "home": "Slavia Prague",
-   "away": "Arsenal",
-   "hs": "1",
-   "as": "2",
-   "live": false,
-   "state": "post",
-   "clock": "90'+6'",
-   "venue": "Fortuna Arena",
-   "usa": [
-    "Paramount+"
-   ]
-  },
-  "401915302": {
-   "id": "401915302",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-04T20:00Z",
-   "home": "Viking FK",
-   "away": "Sabah FK",
-   "hs": "4",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+5'",
-   "venue": "Viking Stadion",
-   "usa": [
-    "Paramount+"
-   ]
-  },
   "401915534": {
    "id": "401915534",
    "code": "uefa.europa",
@@ -13788,11 +13729,11 @@
    "date": "2026-12-04T19:30Z",
    "home": "Bayern Munich",
    "away": "SC Paderborn 07",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "state": "post",
+   "clock": "90'+5'",
    "venue": "Allianz Arena",
    "usa": [
     "Fandango"
@@ -13808,11 +13749,11 @@
    "date": "2026-12-04T19:45Z",
    "home": "Bologna",
    "away": "AS Roma",
-   "hs": "0",
+   "hs": "1",
    "as": "0",
    "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "state": "post",
+   "clock": "90'+5'",
    "venue": "Renato Dall'Ara",
    "usa": [
     "Paramount+"
@@ -13829,10 +13770,10 @@
    "home": "Toulouse",
    "away": "Paris Saint-Germain",
    "hs": "0",
-   "as": "0",
+   "as": "2",
    "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "state": "post",
+   "clock": "90'+5'",
    "venue": "Stadium Municipal de Toulouse",
    "usa": [
     "beIn Sports"
@@ -13848,11 +13789,11 @@
    "date": "2026-12-04T20:00Z",
    "home": "Alav\u00e9s",
    "away": "Espanyol",
-   "hs": "0",
-   "as": "0",
+   "hs": "2",
+   "as": "2",
    "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "state": "post",
+   "clock": "90'+12'",
    "venue": "Mendizorrotza",
    "usa": [
     "ESPN Deportes",
@@ -15522,6 +15463,83 @@
    ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png"
+  },
+  "401884704": {
+   "id": "401884704",
+   "code": "ger.1",
+   "l": "ger",
+   "comp": "German Bundesliga",
+   "date": "2026-12-11T19:30Z",
+   "home": "Hamburg SV",
+   "away": "Schalke 04",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Volksparkstadion",
+   "usa": [],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
+  },
+  "401874775": {
+   "id": "401874775",
+   "code": "ita.1",
+   "l": "ita",
+   "comp": "Italian Serie A",
+   "date": "2026-12-11T19:45Z",
+   "home": "Udinese",
+   "away": "Frosinone",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Stadio Friuli",
+   "usa": [
+    "Paramount+"
+   ],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
+  },
+  "401876375": {
+   "id": "401876375",
+   "code": "fra.1",
+   "l": "fra",
+   "comp": "French Ligue 1",
+   "date": "2026-12-11T19:45Z",
+   "home": "AJ Auxerre",
+   "away": "Toulouse",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Stade de l'Abb\u00e9-Deschamps",
+   "usa": [],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
+  },
+  "401882773": {
+   "id": "401882773",
+   "code": "esp.1",
+   "l": "esp",
+   "comp": "Spanish LALIGA",
+   "date": "2026-12-11T20:00Z",
+   "home": "Elche",
+   "away": "Sevilla",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Estadio Mart\u00ednez Valero",
+   "usa": [
+    "ESPN Deportes",
+    "ESPN+"
+   ],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
   }
  }
 }
