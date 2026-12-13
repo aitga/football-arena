@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Football Arena</string>
+    <string name="title_activity_main">Football Arena</string>
+    <string name="package_name">net.footballarena.app</string>
+    <string name="custom_url_scheme">net.footballarena.app</string>
+</resources>
