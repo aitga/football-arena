@@ -7,6 +7,9 @@ on:
       - "_mobile-app/**"
       - ".github/workflows/android-app.yml"
 
+permissions:
+  contents: write
+
 jobs:
   android:
     runs-on: ubuntu-latest
@@ -29,3 +32,10 @@ jobs:
         with:
           name: FootballArena-debug-apk
           path: _mobile-app/android/app/build/outputs/apk/debug/app-debug.apk
+      - name: Publish test APK (direct phone download link)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk FootballArena-test.apk
+          gh release delete android-test --yes --cleanup-tag || true
+          gh release create android-test FootballArena-test.apk --prerelease --target "${{ github.sha }}" --title "Football Arena - Android test build" --notes "Test build for installing on an Android phone. Not for the Play Store."
