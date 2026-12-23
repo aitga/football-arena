@@ -1,198 +1,134 @@
 {
  "news": [
   {
+   "source": "BBC Sport",
+   "title": "Man Utd push for January Nunez deal - Thursday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
+   "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
+   "date": "2026-12-23T21:39:20+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "West Brom 'great escape' hero Hoult dies aged 54",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
+   "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+   "date": "2026-12-23T21:14:42+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg"
+  },
+  {
    "source": "The Guardian",
-   "title": "Premier League news: Arteta wary of rushing back Saka; Iraola admits \u2018not easy\u2019 without Van Dijk",
+   "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits \u2018not easy\u2019 without Van Dijk",
    "link": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
    "summary": "The Arsenal manager wants to \u2018minimise every risk\u2019 with Bukayo Saka\u2019s return, which he feels can be \u2018decisive\u2019 Continue reading...",
-   "date": "2026-12-23T17:08:58+00:00",
+   "date": "2026-12-23T19:54:29+00:00",
    "image": "https://i.guim.co.uk/img/media/05cd2466bea4b88f39f4530f5d21cb190750eeaa/0_0_6254_5002/master/6254.jpg?width=140&quality=85&auto=format&fit=max&s=ed515288971ec731108c47c7c4bf4601"
   },
   {
-   "source": "ESPN",
-   "title": "January transfer needs for all 20 Premier League teams",
-   "link": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-   "summary": "The Premier League season is nearing its midway point, but what should your team be focusing on ahead of the January transfer window?",
-   "date": "2026-12-23T16:27:27+00:00",
-   "image": null
+   "source": "BBC Sport",
+   "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+   "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3\u20131 in the final of the Saudi Super Cup.",
+   "date": "2026-12-23T19:20:34+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg"
   },
   {
-   "source": "ESPN",
-   "title": "January transfer needs for all 14 women's Super League teams",
-   "link": "https://www.espn.com/soccer/story/_/id/50847695/january-transfer-needs-women-super-league-teams",
-   "summary": "The WSL season is at its winter break. What should each team focus on ahead of the January transfer window?",
-   "date": "2026-12-23T16:27:27+00:00",
-   "image": null
+   "source": "The Guardian",
+   "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+   "link": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+   "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can doBy Opta AnalystHow good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he\u2026",
+   "date": "2026-12-23T19:00:40+00:00",
+   "image": "https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=140&quality=85&auto=format&fit=max&s=8baabfd096748969234f3798ecf3f44b"
   },
   {
-   "source": "ESPN",
-   "title": "Scholes: Man United should sign Lewandowski to avoid relegation",
-   "link": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes",
-   "summary": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
-   "date": "2026-12-23T16:15:27+00:00",
-   "image": null
+   "source": "BBC Sport",
+   "title": "Who is in Ballon d'Or contention at halfway point?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+   "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+   "date": "2026-12-23T17:45:27+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg"
   },
   {
-   "source": "ESPN",
-   "title": "Sources: Palmer's home burgled during Chelsea defeat to Aston Villa",
-   "link": "https://www.espn.com/soccer/story/_/id/50866307/cole-palmer-burglary-chelsea-aston-villa",
-   "summary": "Cole Palmer's home was burgled while the midfielder was playing for Chelsea against Aston Villa on Monday night, sources have told ESPN.",
-   "date": "2026-12-23T16:15:27+00:00",
-   "image": null
+   "source": "BBC Sport",
+   "title": "Oxford given January transfer fee restriction",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
+   "summary": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
+   "date": "2026-12-23T16:07:33+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ae0/live/77478de0-fee5-11f1-9f6b-0f12987c0a22.jpg"
   },
   {
-   "source": "ESPN",
-   "title": "Arteta: Saka's recovery progressing but Arsenal cautious",
-   "link": "https://www.espn.com/soccer/story/_/id/50866988/mikel-arteta-bukayo-saka-injury",
-   "summary": "Mikel Arteta has said Arsenal will not \"rush back\" Bukayo Saka from his latest injury setback and insisted the club have no long-term concerns over his fitness.",
-   "date": "2026-12-23T16:15:27+00:00",
-   "image": null
+   "source": "BBC Sport",
+   "title": "O'Neill expects McGregor to be fit for Old Firm & wants Trusty to stay",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwp9959z0k28o?at_medium=RSS&at_campaign=rss",
+   "summary": "Martin O'Neill says \"there's no reason to suggest\" Callum McGregor will not be fit to face Rangers as the manager states his desire for Auston Trusty to stay.",
+   "date": "2026-12-23T16:00:36+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9868/live/f5794f50-fee5-11f1-9f6b-0f12987c0a22.jpg"
   },
   {
-   "source": "ESPN",
-   "title": "Hincapi\u00e9 joins Rice, Timber by signing long-term Arsenal deal",
-   "link": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
-   "summary": "Piero Hincapi\u00e9 has signed a new long-term contract with Arsenal, the club confirmed on Wednesday.",
-   "date": "2026-12-23T16:15:27+00:00",
-   "image": null
+   "source": "BBC Sport",
+   "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+   "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
+   "date": "2026-12-23T15:59:43+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg"
   },
   {
-   "source": "ESPN",
-   "title": "Marc Bernal extends contract with Barcelona through 2031",
-   "link": "https://www.espn.com/soccer/story/_/id/50866112/marc-bernal-extends-contract-barcelona-2031",
-   "summary": "Midfielder Marc Bernal has agreed a new contact with Barcelona until 2031, the Spanish champions announced on Wednesday.",
-   "date": "2026-12-23T16:15:27+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83d\udcc8The 50 best women's soccer players in the world for 2026, ranked!",
-   "link": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-   "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-   "date": "2026-12-23T16:15:27+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Maradona doctors, caregivers get 3-10 year prison sentences",
-   "link": "https://www.espn.com/soccer/story/_/id/50858656/diego-maradona-doctors-caregivers-prison-sentences",
-   "summary": "Six healthcare professionals were sentenced to prison terms from three to 10 years by an Argentine court for their roles in the 2020 death of Diego Maradona.",
-   "date": "2026-12-23T16:15:26+00:00",
-   "image": null
+   "source": "BBC Sport",
+   "title": "Palmer's mansion burgled as Chelsea played Villa",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
+   "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+   "date": "2026-12-23T15:58:56+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a11d/live/d62229c0-fea8-11f1-9254-ef00a0bb8b1e.jpg"
   }
  ],
  "news_all": [
   {
+   "source": "BBC Sport",
+   "title": "Man Utd push for January Nunez deal - Thursday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
+   "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
+   "date": "2026-12-23T21:39:20+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "West Brom 'great escape' hero Hoult dies aged 54",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
+   "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+   "date": "2026-12-23T21:14:42+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg"
+  },
+  {
    "source": "The Guardian",
-   "title": "Premier League news: Arteta wary of rushing back Saka; Iraola admits \u2018not easy\u2019 without Van Dijk",
+   "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits \u2018not easy\u2019 without Van Dijk",
    "link": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
    "summary": "The Arsenal manager wants to \u2018minimise every risk\u2019 with Bukayo Saka\u2019s return, which he feels can be \u2018decisive\u2019 Continue reading...",
-   "date": "2026-12-23T17:08:58+00:00",
+   "date": "2026-12-23T19:54:29+00:00",
    "image": "https://i.guim.co.uk/img/media/05cd2466bea4b88f39f4530f5d21cb190750eeaa/0_0_6254_5002/master/6254.jpg?width=140&quality=85&auto=format&fit=max&s=ed515288971ec731108c47c7c4bf4601"
   },
   {
-   "source": "ESPN",
-   "title": "January transfer needs for all 20 Premier League teams",
-   "link": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-   "summary": "The Premier League season is nearing its midway point, but what should your team be focusing on ahead of the January transfer window?",
-   "date": "2026-12-23T16:27:27+00:00",
-   "image": null
+   "source": "BBC Sport",
+   "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+   "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3\u20131 in the final of the Saudi Super Cup.",
+   "date": "2026-12-23T19:20:34+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg"
   },
   {
-   "source": "ESPN",
-   "title": "January transfer needs for all 14 women's Super League teams",
-   "link": "https://www.espn.com/soccer/story/_/id/50847695/january-transfer-needs-women-super-league-teams",
-   "summary": "The WSL season is at its winter break. What should each team focus on ahead of the January transfer window?",
-   "date": "2026-12-23T16:27:27+00:00",
-   "image": null
+   "source": "The Guardian",
+   "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+   "link": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+   "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can doBy Opta AnalystHow good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he\u2026",
+   "date": "2026-12-23T19:00:40+00:00",
+   "image": "https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=140&quality=85&auto=format&fit=max&s=8baabfd096748969234f3798ecf3f44b"
   },
   {
-   "source": "ESPN",
-   "title": "Scholes: Man United should sign Lewandowski to avoid relegation",
-   "link": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes",
-   "summary": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
-   "date": "2026-12-23T16:15:27+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Sources: Palmer's home burgled during Chelsea defeat to Aston Villa",
-   "link": "https://www.espn.com/soccer/story/_/id/50866307/cole-palmer-burglary-chelsea-aston-villa",
-   "summary": "Cole Palmer's home was burgled while the midfielder was playing for Chelsea against Aston Villa on Monday night, sources have told ESPN.",
-   "date": "2026-12-23T16:15:27+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Arteta: Saka's recovery progressing but Arsenal cautious",
-   "link": "https://www.espn.com/soccer/story/_/id/50866988/mikel-arteta-bukayo-saka-injury",
-   "summary": "Mikel Arteta has said Arsenal will not \"rush back\" Bukayo Saka from his latest injury setback and insisted the club have no long-term concerns over his fitness.",
-   "date": "2026-12-23T16:15:27+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Hincapi\u00e9 joins Rice, Timber by signing long-term Arsenal deal",
-   "link": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
-   "summary": "Piero Hincapi\u00e9 has signed a new long-term contract with Arsenal, the club confirmed on Wednesday.",
-   "date": "2026-12-23T16:15:27+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Marc Bernal extends contract with Barcelona through 2031",
-   "link": "https://www.espn.com/soccer/story/_/id/50866112/marc-bernal-extends-contract-barcelona-2031",
-   "summary": "Midfielder Marc Bernal has agreed a new contact with Barcelona until 2031, the Spanish champions announced on Wednesday.",
-   "date": "2026-12-23T16:15:27+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "\ud83d\udcc8The 50 best women's soccer players in the world for 2026, ranked!",
-   "link": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-   "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-   "date": "2026-12-23T16:15:27+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Maradona doctors, caregivers get 3-10 year prison sentences",
-   "link": "https://www.espn.com/soccer/story/_/id/50858656/diego-maradona-doctors-caregivers-prison-sentences",
-   "summary": "Six healthcare professionals were sentenced to prison terms from three to 10 years by an Argentine court for their roles in the 2020 death of Diego Maradona.",
-   "date": "2026-12-23T16:15:26+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Man United fans plan another protest before Forest match",
-   "link": "https://www.espn.com/soccer/story/_/id/50859804/manchester-united-fans-plan-protest-nottingham-forest",
-   "summary": "A new protest from Manchester United fans is being planned around Sunday's clash against Nottingham Forest.",
-   "date": "2026-12-23T16:15:26+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Whitecaps win in MLS Cup nears 1.3M viewers, biggest audience in 4 years",
-   "link": "https://www.espn.com/soccer/story/_/id/50862984/whitecaps-mls-cup-biggest-audience",
-   "summary": "The Vancouver Whitecaps win over the New England Revolution in last Friday's MLS Cup turned in the league's highest television audience in four years.",
-   "date": "2026-12-23T16:15:26+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Fewer stars, lots of mediocrity: Is the English Premier League still the best around?",
-   "link": "https://www.espn.com/soccer/story/_/id/50800399/premier-league-quality-arsenal-man-city-liverpool",
-   "summary": "On paper, the Premier League is healthier and more competitive than ever, with an unmatched depth up and down the table. Yet is it fun to watch? And are we enjoying it? Gab Marcotti and Mark Ogden debate.",
-   "date": "2026-12-23T16:15:21+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Are refs trying to help certain Premier League teams win? What the data says",
-   "link": "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city",
-   "summary": "The referees in the Premier League are biased against certain teams and try to help other teams. Uh, right?",
-   "date": "2026-12-23T16:15:21+00:00",
-   "image": null
+   "source": "BBC Sport",
+   "title": "Who is in Ballon d'Or contention at halfway point?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+   "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+   "date": "2026-12-23T17:45:27+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg"
   },
   {
    "source": "BBC Sport",
@@ -283,12 +219,12 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41db/live/716fdce0-fedd-11f1-9964-5fae67907ab3.jpg"
   },
   {
-   "source": "ESPN",
-   "title": "Women's Champions League Power Rankings: Lyonnes take top spot, Arsenal fall",
-   "link": "https://www.espn.com/soccer/story/_/id/50865778/women-champions-league-arsenal-lyonnes-chelsea-barcelona",
-   "summary": "This season's Women's Champions League is headed to the knockout stages. So which teams stand a chance of lifting the trophy?",
-   "date": "2026-12-23T13:44:14+00:00",
-   "image": null
+   "source": "The Guardian",
+   "title": "Cole Palmer\u2019s home burgled during Chelsea\u2019s defeat by Aston Villa",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
+   "summary": "Surrey police say jewellery and a watch were reported stolen in break-in at property in Cobham on Monday eveningThe Surrey home of England footballer Cole Palmer was broken into during a Chelsea match, with jewellery\u2026",
+   "date": "2026-12-23T13:45:47+00:00",
+   "image": "https://i.guim.co.uk/img/media/769e017f2503d53e6167b38d73c6c739d8fabacb/347_0_2944_2357/master/2944.jpg?width=140&quality=85&auto=format&fit=max&s=e2e5e570f63c88bb698b4908606f7fa0"
   },
   {
    "source": "BBC Sport",
@@ -297,14 +233,6 @@
    "summary": "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players.",
    "date": "2026-12-23T13:37:35+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29fa/live/266c59e0-fd42-11f1-846a-eb263a05727a.jpg"
-  },
-  {
-   "source": "ESPN",
-   "title": "Six months into Jos\u00e9 Mourinho's new reign: Are Real Madrid any better?",
-   "link": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
-   "summary": "Real Madrid's decision to bring back Mourinho was a controversial one. So, how has it worked out so far?",
-   "date": "2026-12-23T13:37:03+00:00",
-   "image": null
   },
   {
    "source": "The Guardian",
@@ -379,44 +307,12 @@
    "image": "https://i.guim.co.uk/img/media/26d61d463409fd207e080e2fe079da13423922b3/81_0_1310_1048/master/1310.jpg?width=140&quality=85&auto=format&fit=max&s=2ef1de4afff7b79e41a4d6ea375b6755"
   },
   {
-   "source": "ESPN",
-   "title": "Transfer rumors, news: Monaco open to January exit for Man United target Balogun",
-   "link": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-   "summary": "Monaco have cleared the way for Manchester United to sign U.S. striker Folarin Balogun. Transfer Talk has the latest.",
-   "date": "2026-12-23T09:49:50+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "The MLS season is over. Now what? Inside the first days of the offseason",
-   "link": "https://www.espn.com/soccer/story/_/id/50840544/mls-cup-championship-offseason",
-   "summary": "The 2026 MLS season just ended, but there's plenty of roster building to do before teams' front offices can leave for offseason vacations.",
-   "date": "2026-12-23T09:30:29+00:00",
-   "image": null
-  },
-  {
-   "source": "ESPN",
-   "title": "Vancouver's glory, Messi MVP and Cavan Sullivan: 2026 MLS season in review",
-   "link": "https://www.espn.com/soccer/story/_/id/50860188/mls-2026-messi-mvp-vancouver-whitecaps",
-   "summary": "The 2026 MLS season ended with the Vancouver Whitecaps taking home the cup, though it has been a campaign to remember for a number of reasons.",
-   "date": "2026-12-23T09:30:28+00:00",
-   "image": null
-  },
-  {
    "source": "BBC Sport",
    "title": "Celtic's Trusty attracting MLS interest - gossip",
    "link": "https://www.bbc.co.uk/sport/football/articles/c9lyylxr23d4o?at_medium=RSS&at_campaign=rss",
    "summary": "Celtic defender attracting American interest as wait for new Dundee manager goes on.",
    "date": "2026-12-23T09:08:01+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a1b/live/2ccbf7e0-feb0-11f1-857b-116d6e26972c.png"
-  },
-  {
-   "source": "ESPN",
-   "title": "Ranking USWNT players: The top 50 Americans in the player pool for the 2027 World Cup",
-   "link": "https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup",
-   "summary": "As Women's World Cup gets close, we look deep into the USWNT's player pool and rank the top 50 Americans.",
-   "date": "2026-12-23T09:06:39+00:00",
-   "image": null
   },
   {
    "source": "BBC Sport",
@@ -459,14 +355,6 @@
    "image": "https://i.guim.co.uk/img/media/75c8eaf64ae22c5bb16dc5c861004b8a662b0132/645_0_4093_3275/master/4093.jpg?width=140&quality=85&auto=format&fit=max&s=b7445c002027ba7629292b43e6a03d24"
   },
   {
-   "source": "ESPN",
-   "title": "Ratcliffe's Man United dream has become a nightmare, and it could get worse",
-   "link": "https://www.espn.com/soccer/story/_/id/50847012/manchester-united-ratcliffe-relegation-premier-league",
-   "summary": "Sir Jim Ratcliffe only has three years of decline, misery and acrimony to show for his time at Old Trafford.",
-   "date": "2026-12-23T05:12:10+00:00",
-   "image": null
-  },
-  {
    "source": "BBC Sport",
    "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
    "link": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
@@ -497,14 +385,6 @@
    "summary": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition.",
    "date": "2026-12-22T21:29:19+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6109/live/73aca990-fe45-11f1-a1c3-f32b9e31c188.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Sunderland want Amad return - Wednesday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
-   "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
-   "date": "2026-12-22T21:18:22+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ff/live/6893cb20-fe49-11f1-b462-6bbda1ac84cb.png"
   },
   {
    "source": "The Guardian",
@@ -561,9 +441,141 @@
    "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
    "date": "2026-12-22T17:29:46+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Court upholds Rubiales conviction over World Cup kiss",
+   "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+   "summary": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
+   "date": "2026-12-22T16:41:08+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+   "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+   "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+   "date": "2026-12-22T16:41:08+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Jude Bellingham \u2018humbled\u2019 to receive freedom of Dudley at emotional ceremony",
+   "link": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+   "summary": "Bellingham given award at Black Country Living MuseumEngland star is joined by his family and former teachersThe England footballer Jude Bellingham was left \u201chumbled\u201d after being granted the freedom of the borough of\u2026",
+   "date": "2026-12-22T15:49:52+00:00",
+   "image": "https://i.guim.co.uk/img/media/ca221238ffa016233a7c11a5779054736ac5d325/537_171_4786_3829/master/4786.jpg?width=140&quality=85&auto=format&fit=max&s=97b22120c2cb3b9d790a514b9ec9c280"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+   "link": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+   "summary": "Spanish supreme court upholds February 2025 ruling\u2018Her freedom to decide on contact was compromised\u2019Spain\u2019s supreme court has upheld Luis Rubiales\u2019s conviction for sexual assault for kissing the Spain forward Jennifer\u2026",
+   "date": "2026-12-22T15:47:35+00:00",
+   "image": "https://i.guim.co.uk/img/media/412f016a4cc1a7b137505ed94b0e7444f903e371/696_297_4625_3702/master/4625.jpg?width=140&quality=85&auto=format&fit=max&s=15aec28984b81a4ba116b16334c9d93e"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Rangers hit with ticket sanctions over fans' pyro use",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
+   "summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
+   "date": "2026-12-22T15:42:35+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff8d/live/50467ee0-fe1d-11f1-8a12-ff4890b186c7.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
+   "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+   "date": "2026-12-22T15:33:06+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Scotland forward Davidson to join Tottenham",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
+   "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
+   "date": "2026-12-22T14:43:21+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d1e/live/8de36600-fe13-11f1-946f-6352b676968a.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "What happens to a club\u2019s academy after an unexpected promotion to the Premier League?",
+   "link": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton",
+   "summary": "The top flight is the promised land for fans, but it can be the end of the road for young players trying to break throughBy Playing in the ShadowsIpswich knew what to expect when they were promoted to the Premier League\u2026",
+   "date": "2026-12-22T14:00:04+00:00",
+   "image": "https://i.guim.co.uk/img/media/bcf1abe920967a5c12aa3ea8b9352e09ae080e10/269_0_3120_2496/master/3120.jpg?width=140&quality=85&auto=format&fit=max&s=38eb8f86d3bb320693e23f4b71b74ac9"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Man City appeal hearing concludes - this is what happens now",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+   "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?",
+   "date": "2026-12-22T10:39:11+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "\u2018I don\u2019t see it rewinding\u2019: ex-Fifa exec James Johnson on mega World Cups and soccer\u2019s North American future",
+   "link": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
+   "summary": "The Canadian Premier League commissioner and former Football Australia CEO sees the success of the 2026 World Cup as proof the sport has a new epicenterNorth America is now the epicenter of global soccer and the era of\u2026",
+   "date": "2026-12-22T10:00:50+00:00",
+   "image": "https://i.guim.co.uk/img/media/11e34262d54119eb445042eab44b9004ba68af94/378_0_4373_3498/master/4373.jpg?width=140&quality=85&auto=format&fit=max&s=b7b466179fc59c70a7518e8936900623"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Which Premier League players are close to yellow-card suspensions?",
+   "link": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo?at_medium=RSS&at_campaign=rss",
+   "summary": "A total of 26 players are at risk of a one-match ban in the 2026-27 Premier League.",
+   "date": "2026-12-22T09:54:29+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a77b/live/2efff980-fded-11f1-83aa-1be806eb3ef7.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "What's on Scottish Premiership managers' Christmas lists?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwy884l0m8n8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Managers across the Scottish Premiership will be hoping Santa is kind this year as a bizarre season reaches the halfway stage - but what\u2019s on their Christmas lists?",
+   "date": "2026-12-22T09:15:18+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7aed/live/f80fa100-fd79-11f1-bba7-8df62552dfa9.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "The 100 best male footballers in the world 2026 \u2013 Nos 100-11",
+   "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+   "summary": "Arsenal\u2019s title-winning defender Gabriel makes our list together with Raphinha and Jo\u00e3o Neves as we reveal places 40-112025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 |\u2026",
+   "date": "2026-12-22T08:00:06+00:00",
+   "image": "https://i.guim.co.uk/img/media/5b7af3f928f9bc66f414c0a42733282eb3961283/0_0_1250_1000/master/1250.jpg?width=140&quality=85&auto=format&fit=max&s=147015db33eee3705416ac947cd9cbe9"
+  },
+  {
+   "source": "The Guardian",
+   "title": "The intense FA camps turning young \u2018hobby referees\u2019 into future professionals",
+   "link": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
+   "summary": "As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite gameAfter an agonising 60-second maximum-effort run to finish, the group attempts to catch its\u2026",
+   "date": "2026-12-22T08:00:02+00:00",
+   "image": "https://i.guim.co.uk/img/media/d8a82fe243db013cdcb0ef6ef67fbbc8494f01f0/817_0_5234_4187/master/5234.jpg?width=140&quality=85&auto=format&fit=max&s=d9a614e6b8c941a4d278b5cc2fb5d091"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "The teenager capped by three countries and tipped to replace Kane",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
+   "date": "2026-12-22T07:31:03+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg"
   }
  ],
  "videos": [
+  {
+   "channel": "FIFA",
+   "id": "6zGgxj2NVmg",
+   "title": "Martinelli In The Last Minute! | Brazil v Japan | 2026 World Cup Highlights",
+   "date": "2026-12-23T21:30:19+00:00"
+  },
+  {
+   "channel": "FIFA",
+   "id": "_8kJ73qUk-E",
+   "title": "All The Goals From The Croatia v England Semi Final",
+   "date": "2026-12-23T17:30:38+00:00"
+  },
   {
    "channel": "Serie A",
    "id": "HPaZuGmNyzw",
@@ -589,12 +601,6 @@
    "date": "2026-12-23T10:30:10+00:00"
   },
   {
-   "channel": "LaLiga",
-   "id": "4pS_giMvHoU",
-   "title": "The Highlight Hattrick of MD17 by Goalitos LALIGA!",
-   "date": "2026-12-23T03:00:23+00:00"
-  },
-  {
    "channel": "FIFA",
    "id": "dMj-FaS8qWY",
    "title": "Morocco Hold Their Nerve v Netherlands | 2026 World Cup Highlights",
@@ -611,12 +617,6 @@
    "id": "erftUsAGgDM",
    "title": "The Best Goals From Group K | Colombia, Portugal, Congo DR, Uzbekistan | 2026 World Cup",
    "date": "2026-12-22T12:30:18+00:00"
-  },
-  {
-   "channel": "FIFA",
-   "id": "dxslTeVpms8",
-   "title": "Haaland and Norway Kick Off Their Campaign In Style | Iraq v Norway | 2026 World Cup Highlights",
-   "date": "2026-12-22T10:30:34+00:00"
   },
   {
    "channel": "beIN SPORTS",
@@ -643,10 +643,28 @@
    "date": "2026-12-20T23:00:40+00:00"
   },
   {
+   "channel": "LaLiga",
+   "id": "khCHTz6keFE",
+   "title": "Dos ca\u00f1os de CAMELLO en la misma jugada",
+   "date": "2026-12-23T21:00:26+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "fhjzyShndGo",
+   "title": "REFCAM RC Deportivo vs Real Madrid",
+   "date": "2026-12-23T21:00:23+00:00"
+  },
+  {
    "channel": "Bundesliga",
-   "id": "a3NmDsi1Lv0",
-   "title": "Back To Their Old Selves! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 \u2013 Bundesliga",
-   "date": "2026-12-20T23:00:37+00:00"
+   "id": "OpE4S3xKxSY",
+   "title": "This Nusa masterclass against Borussia Dortmund \ud83d\ude2e\u200d\ud83d\udca8\ud83d\udc4f",
+   "date": "2026-12-23T18:00:33+00:00"
+  },
+  {
+   "channel": "Premier League",
+   "id": "HtzlH8UZLH8",
+   "title": "Dan Burn Asked The Referee If He Could... \ud83d\ude05",
+   "date": "2026-12-23T18:00:16+00:00"
   },
   {
    "channel": "Premier League",
@@ -659,30 +677,6 @@
    "id": "JdSVIBa2Mjs",
    "title": "Los 3 jugadores con m\u00e1s remates bien orientados por partido de LALIGA EA SPORTS son...",
    "date": "2026-12-23T17:00:35+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "twgLhqmzb0w",
-   "title": "MIKAUTADZE se cuela entre MBAPP\u00c9 y RAPHINHA",
-   "date": "2026-12-23T17:00:26+00:00"
-  },
-  {
-   "channel": "UEFA",
-   "id": "pW6XxRXD3t4",
-   "title": "\ud83e\udd14\ud83e\udd14\ud83e\udd14",
-   "date": "2026-12-23T17:00:08+00:00"
-  },
-  {
-   "channel": "Ligue 1",
-   "id": "7DMvl_a57aE",
-   "title": "DANS L'INTIMIT\u00c9 DE WILL STILL : UNE JOURN\u00c9E AVEC EMMA \u00c0 AUXERRE",
-   "date": "2026-12-23T16:00:07+00:00"
-  },
-  {
-   "channel": "Serie A",
-   "id": "pnpPcvnhRYk",
-   "title": "CAPOLAVORO di ISAKSEN \ud83e\udd2f",
-   "date": "2026-12-23T15:00:22+00:00"
   }
  ],
  "fixtures": [
@@ -4911,67 +4905,6 @@
   ]
  },
  "match_archive": {
-  "401875009": {
-   "id": "401875009",
-   "code": "ita.1",
-   "l": "ita",
-   "comp": "Italian Serie A",
-   "date": "2026-11-23T19:45Z",
-   "home": "Monza",
-   "away": "Fiorentina",
-   "hs": "3",
-   "as": "0",
-   "live": false,
-   "state": "post",
-   "clock": "90'+3'",
-   "venue": "U-Power Stadium",
-   "usa": [
-    "Paramount+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
-  },
-  "401879237": {
-   "id": "401879237",
-   "code": "eng.1",
-   "l": "eng",
-   "comp": "English Premier League",
-   "date": "2026-11-23T20:00Z",
-   "home": "Brentford",
-   "away": "Everton",
-   "hs": "4",
-   "as": "0",
-   "live": false,
-   "state": "post",
-   "clock": "90'+5'",
-   "venue": "Gtech Community Stadium",
-   "usa": [
-    "USA Net"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
-  },
-  "401882802": {
-   "id": "401882802",
-   "code": "esp.1",
-   "l": "esp",
-   "comp": "Spanish LALIGA",
-   "date": "2026-11-23T20:00Z",
-   "home": "Levante",
-   "away": "Elche",
-   "hs": "1",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+5'",
-   "venue": "Estadi Ciutat de Val\u00e8ncia",
-   "usa": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
-  },
   "401915380": {
    "id": "401915380",
    "code": "uefa.champions",
