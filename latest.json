@@ -2,6 +2,30 @@
  "news": [
   {
    "source": "BBC Sport",
+   "title": "Ruiz leaves Brighton after only four months",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
+   "date": "2026-12-23T00:14:21+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "\u2018I prefer to lose than be dishonest\u2019: De Zerbi claims Spurs will not play-act for penalties",
+   "link": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+   "summary": "Italian feels side deserved spot-kick against LiverpoolTottenham without a penalty in league for 19 monthsRoberto De Zerbi says he would rather lose matches than tell his Tottenham players to go down in exaggerated\u2026",
+   "date": "2026-12-22T22:30:15+00:00",
+   "image": "https://i.guim.co.uk/img/media/10b110367433e8304760ed712257378fce558143/1151_235_2765_2212/master/2765.jpg?width=140&quality=85&auto=format&fit=max&s=fc39dc59f488fd9a82dae54d7cce9495"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
+   "link": "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen",
+   "summary": "Inter 1-2 Lazio (Spence 76; Isaksen 29, 56)Djed Spence scores late on to set up tense finishThe Serie A leaders, Lazio, survived a late Inter onslaught to clinch a \u2060thrilling victory in the Italian Supercoppa thanks to\u2026",
+   "date": "2026-12-22T22:27:36+00:00",
+   "image": "https://i.guim.co.uk/img/media/88ec75611f16b142d6d0eac6137639b718279cdb/251_0_2088_1670/master/2088.jpg?width=140&quality=85&auto=format&fit=max&s=a302f1c06449802649b81090682c537d"
+  },
+  {
+   "source": "BBC Sport",
    "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
    "link": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
    "summary": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition.",
@@ -55,35 +79,35 @@
    "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponentsThere has long thought to be little, if any, relationship between how far a team\u2026",
    "date": "2026-12-22T19:00:11+00:00",
    "image": "https://i.guim.co.uk/img/media/6e5b0f723860d989f9ffe6caa39b7ded11f271e3/260_122_2096_1677/master/2096.jpg?width=140&quality=85&auto=format&fit=max&s=dfbc5f67dbc941a7960d480423e7f32a"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Ruiz leaves Brighton after only four months",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-   "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
-   "date": "2026-12-22T18:54:36+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Six members of Maradona's medical team guilty of contributing to his death",
-   "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-   "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-   "date": "2026-12-22T17:58:06+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Bellingham takes nan as he is honoured by hometown",
-   "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
-   "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-   "date": "2026-12-22T17:29:46+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png"
   }
  ],
  "news_all": [
   {
    "source": "BBC Sport",
+   "title": "Ruiz leaves Brighton after only four months",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
+   "date": "2026-12-23T00:14:21+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "\u2018I prefer to lose than be dishonest\u2019: De Zerbi claims Spurs will not play-act for penalties",
+   "link": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+   "summary": "Italian feels side deserved spot-kick against LiverpoolTottenham without a penalty in league for 19 monthsRoberto De Zerbi says he would rather lose matches than tell his Tottenham players to go down in exaggerated\u2026",
+   "date": "2026-12-22T22:30:15+00:00",
+   "image": "https://i.guim.co.uk/img/media/10b110367433e8304760ed712257378fce558143/1151_235_2765_2212/master/2765.jpg?width=140&quality=85&auto=format&fit=max&s=fc39dc59f488fd9a82dae54d7cce9495"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
+   "link": "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen",
+   "summary": "Inter 1-2 Lazio (Spence 76; Isaksen 29, 56)Djed Spence scores late on to set up tense finishThe Serie A leaders, Lazio, survived a late Inter onslaught to clinch a \u2060thrilling victory in the Italian Supercoppa thanks to\u2026",
+   "date": "2026-12-22T22:27:36+00:00",
+   "image": "https://i.guim.co.uk/img/media/88ec75611f16b142d6d0eac6137639b718279cdb/251_0_2088_1670/master/2088.jpg?width=140&quality=85&auto=format&fit=max&s=a302f1c06449802649b81090682c537d"
+  },
+  {
+   "source": "BBC Sport",
    "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
    "link": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
    "summary": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition.",
@@ -137,14 +161,6 @@
    "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponentsThere has long thought to be little, if any, relationship between how far a team\u2026",
    "date": "2026-12-22T19:00:11+00:00",
    "image": "https://i.guim.co.uk/img/media/6e5b0f723860d989f9ffe6caa39b7ded11f271e3/260_122_2096_1677/master/2096.jpg?width=140&quality=85&auto=format&fit=max&s=dfbc5f67dbc941a7960d480423e7f32a"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Ruiz leaves Brighton after only four months",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-   "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
-   "date": "2026-12-22T18:54:36+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg"
   },
   {
    "source": "BBC Sport",
@@ -411,14 +427,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
   },
   {
-   "source": "The Guardian",
-   "title": "\u2018The heart of our communities\u2019: how football clubs like Everton are tackling the Neets crisis",
-   "link": "https://www.theguardian.com/society/2026/dec/22/youth-hubs-football-clubs-neets-training-employment",
-   "summary": "Club charities offer targeted support for 16- to 24-year-olds \u2013 and they are keen to do more if they receive fundingAfter only three days\u2019 training as a football steward, James Leece may have expected an easier first\u2026",
-   "date": "2026-12-22T07:00:58+00:00",
-   "image": "https://i.guim.co.uk/img/media/dab3fb4a2ec8b938da835c743ad42c0d307c2314/394_0_5411_4331/master/5411.jpg?width=140&quality=85&auto=format&fit=max&s=299f9899c8ccdbcaf4bb716ce9465053"
-  },
-  {
    "source": "BBC Sport",
    "title": "Alysson outshines Estevao as Villa's \u00a310m Brazilian find impresses again",
    "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
@@ -548,14 +556,6 @@
   },
   {
    "source": "The Guardian",
-   "title": "M\u00e1laga forget their tortoise teachings to be left Europe\u2019s slowest starters",
-   "link": "https://www.theguardian.com/football/2026/dec/21/malaga-forget-their-tortoise-teachings-to-be-left-europes-slowest-starters",
-   "summary": "The only team in top five leagues yet to win have their faces rubbed in it as the scoreboard shows otherwise at VallecasM\u00e1laga abandoned the learnings of a thousand-year-old cartoon tortoise and turned to a new teacher\u2026",
-   "date": "2026-12-21T16:08:19+00:00",
-   "image": "https://i.guim.co.uk/img/media/9fc153af23d0b766f0ec840a25e24561a5150a49/279_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=08712f08fff06003905ef669b6561e12"
-  },
-  {
-   "source": "The Guardian",
    "title": "Arsenal\u2019s resolution for 2027: ditch dependency on making things difficult",
    "link": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league",
    "summary": "Champions have developed a habit of doing things the hard way \u2013 they must now rediscover their suffocating controlWhen Kai Havertz flashed an instinctive volley high into Manchester United\u2019s net on Sunday, it was the\u2026",
@@ -564,6 +564,18 @@
   }
  ],
  "videos": [
+  {
+   "channel": "Serie A",
+   "id": "k1UWnh_oU_E",
+   "title": "La Lazio \u00c9 Supercampione! | INTER-LAZIO | HIGHLIGHTS | EA SPORTS FC SUPERCUP 2026/27",
+   "date": "2026-12-22T23:58:46+00:00"
+  },
+  {
+   "channel": "Serie A",
+   "id": "y-M5ZV1b3ec",
+   "title": "Lazio End Trophy Drought! | INTER-LAZIO | HIGHLIGHTS | EA SPORTS FC SUPERCUP 2026/27",
+   "date": "2026-12-22T23:07:33+00:00"
+  },
   {
    "channel": "FIFA",
    "id": "dMj-FaS8qWY",
@@ -595,34 +607,10 @@
    "date": "2026-12-22T12:00:35+00:00"
   },
   {
-   "channel": "Serie A",
-   "id": "0EkIDMZ1rLI",
-   "title": "EVERY GOAL Scored By INTER So Far This Season | Serie A 2026/27",
-   "date": "2026-12-22T12:00:23+00:00"
-  },
-  {
    "channel": "FIFA",
    "id": "dxslTeVpms8",
    "title": "Haaland and Norway Kick Off Their Campaign In Style | Iraq v Norway | 2026 World Cup Highlights",
    "date": "2026-12-22T10:30:34+00:00"
-  },
-  {
-   "channel": "Serie A",
-   "id": "a4Hu0_PoUBk",
-   "title": "ATALANTA-NAPOLI 2-2 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
-   "date": "2026-12-22T10:00:25+00:00"
-  },
-  {
-   "channel": "Serie A",
-   "id": "USmezRs9_0c",
-   "title": "MAXI SINTESI ATALANTA-NAPOLI 2-2 | EXTENDED HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-   "date": "2026-12-22T10:00:06+00:00"
-  },
-  {
-   "channel": "Serie A",
-   "id": "bzmSPrxqZDk",
-   "title": "Lazio is a GOAL MACHINE \ud83e\udd2f | 3 Goals in 10 Minutes UNCUT | Serie A ENILIVE 2026/27",
-   "date": "2026-12-22T09:00:26+00:00"
   },
   {
    "channel": "beIN SPORTS",
@@ -667,6 +655,24 @@
    "date": "2026-12-20T21:30:18+00:00"
   },
   {
+   "channel": "Serie A",
+   "id": "vy2YnJccpgk",
+   "title": "Pure joy for the new EA SPORTS FC Supercup Champions \ud83e\udd79\ud83e\ude75",
+   "date": "2026-12-23T00:28:03+00:00"
+  },
+  {
+   "channel": "Serie A",
+   "id": "O5G9wBUtLb4",
+   "title": "Lazio lift the EA SPORTSFC Supercup \ud83c\udfc6\ud83e\ude75",
+   "date": "2026-12-23T00:21:38+00:00"
+  },
+  {
+   "channel": "Serie A",
+   "id": "iwIaWIBWB0c",
+   "title": "Lazio Lift Their Sixth Supercup | Award Ceremony | EA SPORTS FC Supercup 2025/26",
+   "date": "2026-12-22T23:58:19+00:00"
+  },
+  {
    "channel": "LaLiga",
    "id": "n5EOJ0mx0PI",
    "title": "En la grada del Coliseum tambi\u00e9n hay porteros",
@@ -683,68 +689,9 @@
    "id": "dS-FLHsQazQ",
    "title": "GOLES en MENOS DE 60 SEGUNDOS | LALIGA 2016 - 2026",
    "date": "2026-12-22T19:00:14+00:00"
-  },
-  {
-   "channel": "Premier League",
-   "id": "RZ8qMxygoJQ",
-   "title": "Maguire Is SPEED \u26a1\ufe0f",
-   "date": "2026-12-22T18:30:09+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "3ECTj_NZKa0",
-   "title": "Marcos Llorente no pierde su olfato goleador",
-   "date": "2026-12-22T17:00:35+00:00"
-  },
-  {
-   "channel": "UEFA",
-   "id": "BZ93MXMxa48",
-   "title": "Took so long for this to go in \ud83e\udd23",
-   "date": "2026-12-22T17:00:12+00:00"
   }
  ],
  "fixtures": [
-  {
-   "id": "401879202",
-   "code": "eng.1",
-   "l": "eng",
-   "comp": "English Premier League",
-   "date": "2026-12-21T20:00Z",
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "hs": "0",
-   "as": "2",
-   "live": false,
-   "state": "post",
-   "clock": "90'+10'",
-   "venue": "Stamford Bridge",
-   "usa": [
-    "USA Net",
-    "Universo"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-  },
-  {
-   "id": "401882765",
-   "code": "esp.1",
-   "l": "esp",
-   "comp": "Spanish LALIGA",
-   "date": "2026-12-21T20:00Z",
-   "home": "Athletic Club",
-   "away": "Real Betis",
-   "hs": "2",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+9'",
-   "venue": "San Mam\u00e9s",
-   "usa": [
-    "ESPN+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
-  },
   {
    "id": "401878737",
    "code": "eng.1",
@@ -759,7 +706,10 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Villa Park",
-   "usa": [],
+   "usa": [
+    "USA Net",
+    "Universo"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
   },
@@ -777,7 +727,10 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Hill Dickinson Stadium",
-   "usa": [],
+   "usa": [
+    "USA Net",
+    "Universo"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
   },
@@ -795,7 +748,9 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Craven Cottage",
-   "usa": [],
+   "usa": [
+    "Peacock"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
   },
@@ -813,7 +768,9 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Portman Road",
-   "usa": [],
+   "usa": [
+    "Peacock"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
   },
@@ -831,7 +788,9 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Tottenham Hotspur Stadium",
-   "usa": [],
+   "usa": [
+    "Peacock"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
   },
@@ -849,7 +808,11 @@
    "state": "pre",
    "clock": "0'",
    "venue": "The MKM Stadium",
-   "usa": [],
+   "usa": [
+    "NBC",
+    "Tele",
+    "Universo"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
   },
@@ -867,7 +830,11 @@
    "state": "pre",
    "clock": "0'",
    "venue": "St. James' Park",
-   "usa": [],
+   "usa": [
+    "NBC",
+    "Tele",
+    "Universo"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
   },
@@ -885,7 +852,10 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Coventry Building Society Arena",
-   "usa": [],
+   "usa": [
+    "Tele",
+    "USA Net"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
   },
@@ -903,7 +873,10 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Old Trafford",
-   "usa": [],
+   "usa": [
+    "Tele",
+    "USA Net"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
   },
@@ -921,9 +894,73 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Selhurst Park",
-   "usa": [],
+   "usa": [
+    "NBC",
+    "Tele"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+  },
+  {
+   "id": "401879190",
+   "code": "eng.1",
+   "l": "eng",
+   "comp": "English Premier League",
+   "date": "2026-12-29T19:30Z",
+   "home": "Hull City",
+   "away": "Leeds United",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "The MKM Stadium",
+   "usa": [
+    "Peacock"
+   ],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
+  },
+  {
+   "id": "401879186",
+   "code": "eng.1",
+   "l": "eng",
+   "comp": "English Premier League",
+   "date": "2026-12-29T19:30Z",
+   "home": "Tottenham Hotspur",
+   "away": "Brighton & Hove Albion",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Tottenham Hotspur Stadium",
+   "usa": [
+    "Peacock"
+   ],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+  },
+  {
+   "id": "401879192",
+   "code": "eng.1",
+   "l": "eng",
+   "comp": "English Premier League",
+   "date": "2026-12-29T20:15Z",
+   "home": "Everton",
+   "away": "Manchester City",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Hill Dickinson Stadium",
+   "usa": [
+    "USA Net",
+    "Universo"
+   ],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
   }
  ],
  "national": [
@@ -10421,7 +10458,10 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Villa Park",
-   "usa": [],
+   "usa": [
+    "USA Net",
+    "Universo"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
   },
@@ -10439,7 +10479,10 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Hill Dickinson Stadium",
-   "usa": [],
+   "usa": [
+    "USA Net",
+    "Universo"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
   },
@@ -10457,7 +10500,9 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Craven Cottage",
-   "usa": [],
+   "usa": [
+    "Peacock"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
   },
@@ -10475,7 +10520,9 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Portman Road",
-   "usa": [],
+   "usa": [
+    "Peacock"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
   },
@@ -10493,7 +10540,9 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Tottenham Hotspur Stadium",
-   "usa": [],
+   "usa": [
+    "Peacock"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
   },
@@ -10511,7 +10560,11 @@
    "state": "pre",
    "clock": "0'",
    "venue": "The MKM Stadium",
-   "usa": [],
+   "usa": [
+    "NBC",
+    "Tele",
+    "Universo"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
   },
@@ -10529,7 +10582,11 @@
    "state": "pre",
    "clock": "0'",
    "venue": "St. James' Park",
-   "usa": [],
+   "usa": [
+    "NBC",
+    "Tele",
+    "Universo"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
   },
@@ -10547,7 +10604,10 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Coventry Building Society Arena",
-   "usa": [],
+   "usa": [
+    "Tele",
+    "USA Net"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
   },
@@ -10565,7 +10625,10 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Old Trafford",
-   "usa": [],
+   "usa": [
+    "Tele",
+    "USA Net"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
   },
@@ -10583,7 +10646,10 @@
    "state": "pre",
    "clock": "0'",
    "venue": "Selhurst Park",
-   "usa": [],
+   "usa": [
+    "NBC",
+    "Tele"
+   ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
   },
@@ -10604,6 +10670,67 @@
    "usa": [],
    "hl": "https://a.espncdn.com/i/teamlogos/countries/500/ksa.png",
    "al": "https://a.espncdn.com/i/teamlogos/countries/500/qat.png"
+  },
+  "401879190": {
+   "id": "401879190",
+   "code": "eng.1",
+   "l": "eng",
+   "comp": "English Premier League",
+   "date": "2026-12-29T19:30Z",
+   "home": "Hull City",
+   "away": "Leeds United",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "The MKM Stadium",
+   "usa": [
+    "Peacock"
+   ],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
+  },
+  "401879186": {
+   "id": "401879186",
+   "code": "eng.1",
+   "l": "eng",
+   "comp": "English Premier League",
+   "date": "2026-12-29T19:30Z",
+   "home": "Tottenham Hotspur",
+   "away": "Brighton & Hove Albion",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Tottenham Hotspur Stadium",
+   "usa": [
+    "Peacock"
+   ],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+  },
+  "401879192": {
+   "id": "401879192",
+   "code": "eng.1",
+   "l": "eng",
+   "comp": "English Premier League",
+   "date": "2026-12-29T20:15Z",
+   "home": "Everton",
+   "away": "Manchester City",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Hill Dickinson Stadium",
+   "usa": [
+    "USA Net",
+    "Universo"
+   ],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
   }
  }
 }
