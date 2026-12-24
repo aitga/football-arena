@@ -1,6 +1,30 @@
 {
  "news": [
   {
+   "source": "BBC Sport",
+   "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+   "date": "2026-12-24T23:02:45+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Premier League: 10 things to look out for this weekend",
+   "link": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+   "summary": "History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape planAston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the\u2026",
+   "date": "2026-12-24T20:00:32+00:00",
+   "image": "https://i.guim.co.uk/img/media/8064d72b8906ec78c5c306a8ea0e8443f01788c4/0_0_4868_3895/master/4868.jpg?width=140&quality=85&auto=format&fit=max&s=2f4d954cc23a4a2b771c30630e8807fc"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+   "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+   "date": "2026-12-24T18:59:18+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png"
+  },
+  {
    "source": "The Guardian",
    "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
    "link": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
@@ -55,33 +79,33 @@
    "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
    "date": "2026-12-24T13:56:24+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Southampton have done enough talking - Scienza",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o?at_medium=RSS&at_campaign=rss",
-   "summary": "Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form.",
-   "date": "2026-12-24T13:49:45+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3b0/live/b80abf60-ff98-11f1-9dfe-497ae87e6995.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Barry to remain with England as Ipswich move off",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
-   "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
-   "date": "2026-12-24T12:59:24+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Moving the Goalposts | Brighton plot landmark women\u2019s stadium with hope that \u2018others follow suit\u2019",
-   "link": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
-   "summary": "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use \u2018as a selling point\u2019The curve of the roof of Brighton\u2019s Amex Stadium flows with the rolling South Downs behind it. It is a\u2026",
-   "date": "2026-12-24T12:17:26+00:00",
-   "image": "https://i.guim.co.uk/img/media/b472e0a9dcfdeca96c1257d5569466af850f8a8a/2025_907_3270_2616/master/3270.jpg?width=140&quality=85&auto=format&fit=max&s=e8c440f3353873d305de0b12c3f69e8e"
   }
  ],
  "news_all": [
+  {
+   "source": "BBC Sport",
+   "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+   "date": "2026-12-24T23:02:45+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Premier League: 10 things to look out for this weekend",
+   "link": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+   "summary": "History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape planAston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the\u2026",
+   "date": "2026-12-24T20:00:32+00:00",
+   "image": "https://i.guim.co.uk/img/media/8064d72b8906ec78c5c306a8ea0e8443f01788c4/0_0_4868_3895/master/4868.jpg?width=140&quality=85&auto=format&fit=max&s=2f4d954cc23a4a2b771c30630e8807fc"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+   "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+   "date": "2026-12-24T18:59:18+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png"
+  },
   {
    "source": "The Guardian",
    "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
@@ -244,19 +268,19 @@
   },
   {
    "source": "The Guardian",
-   "title": "The 100 best male footballers 2026: what we learned from the data",
-   "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
-   "summary": "PSG and Spain pull ahead, a World Cup cult hero makes the cut \u2013 and is the Premier League starting to lose its dominance?Harry Kane is the Guardian\u2019s best male footballer in the world. Forget the Ballon d\u2019Or or Spoty,\u2026",
-   "date": "2026-12-24T08:05:56+00:00",
-   "image": "https://i.guim.co.uk/img/media/a5c61ed6d05c3aa62c774a6397294b5624f28310/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f73242dc5eaee707138004795d4145d3"
-  },
-  {
-   "source": "The Guardian",
    "title": "Harry Kane and the gamble that paid off to make him the best in the world",
    "link": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
    "summary": "Bayern Munich forward tops the Guardian\u2019s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up playKane beats Lamine and Mbapp\u00e9 to first placeIt might be an\u2026",
    "date": "2026-12-24T08:05:55+00:00",
    "image": "https://i.guim.co.uk/img/media/c6d30aa32d42f4086bdbdebeede3eecac9c1bfd1/334_2275_4447_3558/master/4447.jpg?width=140&quality=85&auto=format&fit=max&s=8ac070a292c2e0b74dac07fbecdf2318"
+  },
+  {
+   "source": "The Guardian",
+   "title": "The 100 best male footballers in the world 2026",
+   "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+   "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbapp\u00e9 to finish top2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 |\u2026",
+   "date": "2026-12-24T08:00:07+00:00",
+   "image": "https://i.guim.co.uk/img/media/34a183eb8272dad9a716005ccdbf893f763de3cd/0_0_1250_1000/master/1250.jpg?width=140&quality=85&auto=format&fit=max&s=0d601283e89f5602cfbc6fb939649e0a"
   },
   {
    "source": "BBC Sport",
@@ -299,20 +323,20 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png"
   },
   {
+   "source": "The Guardian",
+   "title": "Russell Hoult, goalkeeper and hero of West Brom\u2019s \u2018great escape\u2019, dies aged 54",
+   "link": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+   "summary": "Hoult had been diagnosed with stage four cancerBaggies, Derby and Leicester pay tribute to starRussell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54.Hoult was diagnosed with primary\u2026",
+   "date": "2026-12-23T23:26:01+00:00",
+   "image": "https://i.guim.co.uk/img/media/ac264c354e74f087d86c6b2f785c41237146353a/0_0_1511_1208/master/1511.jpg?width=140&quality=85&auto=format&fit=max&s=52ddbc2e1b33fd74314b1649b63f7f07"
+  },
+  {
    "source": "BBC Sport",
    "title": "Rogers joins Bellingham in receiving council's highest honour",
    "link": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
    "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
    "date": "2026-12-23T21:40:37+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Man Utd push for January Nunez deal - Thursday's gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
-   "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
-   "date": "2026-12-23T21:39:20+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png"
   },
   {
    "source": "BBC Sport",
@@ -435,14 +459,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29fa/live/266c59e0-fd42-11f1-846a-eb263a05727a.jpg"
   },
   {
-   "source": "BBC Sport",
-   "title": "Maresca happy with Donnarumma despite mistakes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
-   "summary": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
-   "date": "2026-12-23T13:06:21+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ef3/live/259fc8b0-fecf-11f1-839e-310ed0f73c2d.jpg"
-  },
-  {
    "source": "The Guardian",
    "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
    "link": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
@@ -545,22 +561,6 @@
    "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponentsThere has long thought to be little, if any, relationship between how far a team\u2026",
    "date": "2026-12-22T19:00:11+00:00",
    "image": "https://i.guim.co.uk/img/media/6e5b0f723860d989f9ffe6caa39b7ded11f271e3/260_122_2096_1677/master/2096.jpg?width=140&quality=85&auto=format&fit=max&s=dfbc5f67dbc941a7960d480423e7f32a"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-   "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-   "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-   "date": "2026-12-22T16:41:08+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Jude Bellingham \u2018humbled\u2019 to receive freedom of Dudley at emotional ceremony",
-   "link": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
-   "summary": "Bellingham given award at Black Country Living MuseumEngland star is joined by his family and former teachersThe England footballer Jude Bellingham was left \u201chumbled\u201d after being granted the freedom of the borough of\u2026",
-   "date": "2026-12-22T15:49:52+00:00",
-   "image": "https://i.guim.co.uk/img/media/ca221238ffa016233a7c11a5779054736ac5d325/537_171_4786_3829/master/4786.jpg?width=140&quality=85&auto=format&fit=max&s=97b22120c2cb3b9d790a514b9ec9c280"
   }
  ],
  "videos": [
@@ -631,12 +631,6 @@
    "date": "2026-12-23T10:30:10+00:00"
   },
   {
-   "channel": "FIFA",
-   "id": "dMj-FaS8qWY",
-   "title": "Morocco Hold Their Nerve v Netherlands | 2026 World Cup Highlights",
-   "date": "2026-12-22T21:30:22+00:00"
-  },
-  {
    "channel": "UEFA",
    "id": "Vh0gj7PZ5iY",
    "title": "1 Hour of Champions League Goals",
@@ -655,40 +649,40 @@
    "date": "2026-12-21T22:15:30+00:00"
   },
   {
-   "channel": "UEFA",
-   "id": "yLLulIz6vfo",
-   "title": "\u2744\ufe0f\u2744\ufe0f\u2744\ufe0f",
-   "date": "2026-12-24T17:00:33+00:00"
-  },
-  {
-   "channel": "Serie A",
-   "id": "kiqeGMYkM6w",
-   "title": "\ud83d\udc40 How GATTUSO Set a TRAP for INTER | EA SPORTS FC Supercup \ud83c\udfc6",
-   "date": "2026-12-24T17:00:27+00:00"
+   "channel": "LaLiga",
+   "id": "ZtPP0IzXJnU",
+   "title": "Some haircuts come with a little futbol history. #LALIGAAmerica",
+   "date": "2026-12-24T23:00:17+00:00"
   },
   {
    "channel": "LaLiga",
-   "id": "1UZc6asxU90",
-   "title": "\u00a1LOS 20 MEJORES GOLES de 2026 en LALIGA!",
-   "date": "2026-12-24T17:00:19+00:00"
+   "id": "0Miyy1OpIg4",
+   "title": "Especial de Navidad 2026 | CON LOS TACOS X DELANTE",
+   "date": "2026-12-24T22:39:28+00:00"
   },
   {
    "channel": "LaLiga",
-   "id": "dJv4ISuYErQ",
-   "title": "Mikautadze a la altura de Raphinha... y solo Mbapp\u00e9 le supera. \ud83c\udfaf",
-   "date": "2026-12-24T17:00:04+00:00"
+   "id": "XdcbvgLx6sE",
+   "title": "LALIGA despide el 2026 con golazos y emociones | JORNADA DE TRES",
+   "date": "2026-12-24T22:24:16+00:00"
+  },
+  {
+   "channel": "FIFA",
+   "id": "DODJTkU5xjk",
+   "title": "Belgium Cruise Into the Quarter-Finals! | USA v Belgium | 2026 World Cup",
+   "date": "2026-12-24T21:30:00+00:00"
   },
   {
    "channel": "LaLiga",
-   "id": "xiFbgO0QG0E",
-   "title": "Superchat para Kiki, qu\u00e9 le hubieras enviado t\u00fa?#LALIGAAmerica",
-   "date": "2026-12-24T15:00:27+00:00"
+   "id": "X7yiDBX_ZGY",
+   "title": "Dimitriesvki haciendo lo imposible",
+   "date": "2026-12-24T21:00:32+00:00"
   },
   {
-   "channel": "Premier League",
-   "id": "zsn3HJQyUWQ",
-   "title": "Standing Offside... BY CHOICE?! \ud83d\ude32",
-   "date": "2026-12-24T14:00:07+00:00"
+   "channel": "FIFA",
+   "id": "h5V7jkv43DQ",
+   "title": "Ashour Fires Egypt Into Early Lead",
+   "date": "2026-12-24T20:30:35+00:00"
   }
  ],
  "fixtures": [
@@ -5047,146 +5041,6 @@
   ]
  },
  "match_archive": {
-  "401915295": {
-   "id": "401915295",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-24T20:00Z",
-   "home": "Arsenal",
-   "away": "Borussia Dortmund",
-   "hs": "1",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+4'",
-   "venue": "Emirates Stadium",
-   "usa": [
-    "Paramount+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
-  },
-  "401915296": {
-   "id": "401915296",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-24T20:00Z",
-   "home": "Como",
-   "away": "AEK Athens",
-   "hs": "1",
-   "as": "0",
-   "live": false,
-   "state": "post",
-   "clock": "90'+3'",
-   "venue": "Giuseppe Sinigaglia",
-   "usa": [
-    "Paramount+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png"
-  },
-  "401915294": {
-   "id": "401915294",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-24T20:00Z",
-   "home": "Feyenoord Rotterdam",
-   "away": "FC Porto",
-   "hs": "0",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+6'",
-   "venue": "De Kuip",
-   "usa": [
-    "Paramount+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
-  },
-  "401915379": {
-   "id": "401915379",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-24T20:00Z",
-   "home": "Manchester City",
-   "away": "Napoli",
-   "hs": "2",
-   "as": "2",
-   "live": false,
-   "state": "post",
-   "clock": "90'+2'",
-   "venue": "Etihad Stadium",
-   "usa": [
-    "Paramount+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
-  },
-  "401915299": {
-   "id": "401915299",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-24T20:00Z",
-   "home": "RB Leipzig",
-   "away": "Lens",
-   "hs": "3",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+4'",
-   "venue": "Red Bull Arena",
-   "usa": [
-    "Paramount+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
-  },
-  "401915298": {
-   "id": "401915298",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-24T20:00Z",
-   "home": "Real Madrid",
-   "away": "PSV Eindhoven",
-   "hs": "5",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+3'",
-   "venue": "Santiago Bernab\u00e9u",
-   "usa": [
-    "Paramount+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png"
-  },
-  "401915297": {
-   "id": "401915297",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-24T20:00Z",
-   "home": "Slovan Bratislava",
-   "away": "Real Betis",
-   "hs": "0",
-   "as": "2",
-   "live": false,
-   "state": "post",
-   "clock": "90'+3'",
-   "venue": "N\u00e1rodny Futbalovy Stadi\u00f3n",
-   "usa": [
-    "Paramount+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
-  },
   "401915378": {
    "id": "401915378",
    "code": "uefa.champions",
