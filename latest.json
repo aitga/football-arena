@@ -1,6 +1,14 @@
 {
  "news": [
   {
+   "source": "The Guardian",
+   "title": "Manchester United are in a tough spot in battle against drop \u2013 but history shows it is not over yet",
+   "link": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
+   "summary": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hopeTwenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to\u2026",
+   "date": "2026-12-25T17:00:00+00:00",
+   "image": "https://i.guim.co.uk/img/media/bc8425d11804868d0ae955e6c232dd4f324890d5/929_0_5025_4022/master/5025.jpg?width=140&quality=85&auto=format&fit=max&s=1e871ad8102961c62741975f9d9a7298"
+  },
+  {
    "source": "BBC Sport",
    "title": "66 goals in 10 games - the most remarkable day in English football history?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
@@ -63,14 +71,6 @@
    "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
    "date": "2026-12-24T18:59:18+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-   "link": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
-   "summary": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old TraffordWhen it became clear that Elliot Anderson was available to sign from Newcastle for \u00a315m, Nottingham\u2026",
-   "date": "2026-12-24T18:00:30+00:00",
-   "image": "https://i.guim.co.uk/img/media/49e43348c23180683e47ac000b0324aac0bd5454/137_0_3091_2473/master/3091.jpg?width=140&quality=85&auto=format&fit=max&s=2c67fb2246951f6261c2850d41301b9d"
   },
   {
    "source": "BBC Sport",
@@ -83,6 +83,14 @@
  ],
  "news_all": [
   {
+   "source": "The Guardian",
+   "title": "Manchester United are in a tough spot in battle against drop \u2013 but history shows it is not over yet",
+   "link": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
+   "summary": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hopeTwenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to\u2026",
+   "date": "2026-12-25T17:00:00+00:00",
+   "image": "https://i.guim.co.uk/img/media/bc8425d11804868d0ae955e6c232dd4f324890d5/929_0_5025_4022/master/5025.jpg?width=140&quality=85&auto=format&fit=max&s=1e871ad8102961c62741975f9d9a7298"
+  },
+  {
    "source": "BBC Sport",
    "title": "66 goals in 10 games - the most remarkable day in English football history?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
@@ -145,14 +153,6 @@
    "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
    "date": "2026-12-24T18:59:18+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-   "link": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
-   "summary": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old TraffordWhen it became clear that Elliot Anderson was available to sign from Newcastle for \u00a315m, Nottingham\u2026",
-   "date": "2026-12-24T18:00:30+00:00",
-   "image": "https://i.guim.co.uk/img/media/49e43348c23180683e47ac000b0324aac0bd5454/137_0_3091_2473/master/3091.jpg?width=140&quality=85&auto=format&fit=max&s=2c67fb2246951f6261c2850d41301b9d"
   },
   {
    "source": "BBC Sport",
@@ -565,6 +565,12 @@
  ],
  "videos": [
   {
+   "channel": "Serie A",
+   "id": "VMvLkZup99s",
+   "title": "EVERY GOAL Scored By ROMA So Far This Season | Serie A 2026/27",
+   "date": "2026-12-25T15:00:31+00:00"
+  },
+  {
    "channel": "FIFA",
    "id": "_OYqfGeBo-s",
    "title": "France's Fantastic Goals From Range",
@@ -601,12 +607,6 @@
    "date": "2026-12-24T07:32:53+00:00"
   },
   {
-   "channel": "FIFA",
-   "id": "bKJaZOoaTlY",
-   "title": "All The Goals From Jordan v Algeria | 2026 World Cup",
-   "date": "2026-12-24T00:30:21+00:00"
-  },
-  {
    "channel": "Serie A",
    "id": "HPaZuGmNyzw",
    "title": "MAXI SINTESI INTER-LAZIO 1-2 | EXTENDED HIGHLIGHTS | EA SPORTS FC SUPERCUP 2026/27",
@@ -631,40 +631,40 @@
    "date": "2026-12-22T15:00:18+00:00"
   },
   {
-   "channel": "Bundesliga",
-   "id": "ryQObkfpcfE",
-   "title": "Bundesliga Stars Have SPECIAL Christmas Wishes! \ud83c\udf81 | Bundesliga 442oons Song \ud83c\udf85",
-   "date": "2026-12-25T13:00:02+00:00"
+   "channel": "LaLiga",
+   "id": "E3ZXHJrqfHY",
+   "title": "\u00a1Mira nada m\u00e1s c\u00f3mo se mueve Deossa! \ud83d\udd7a\ud83d\udd25#LALIGAAmerica",
+   "date": "2026-12-25T19:00:32+00:00"
   },
   {
-   "channel": "UEFA",
-   "id": "8mmCZeKcz3U",
-   "title": "Incredible from Lewandowski \u2603\ufe0f",
-   "date": "2026-12-25T12:00:28+00:00"
+   "channel": "FIFA",
+   "id": "pdWPro6ofFo",
+   "title": "Cabo Verde's Reaction To Knockout Qualification",
+   "date": "2026-12-25T18:30:03+00:00"
   },
   {
    "channel": "Premier League",
-   "id": "hyT4UvNN-d4",
-   "title": "Kevin De Bruyne's INCREDIBLE Return! \ud83e\udd29",
-   "date": "2026-12-25T12:00:02+00:00"
+   "id": "3oWhxOSzdmU",
+   "title": "Wirtz & Barcola FILTHY FOOTWORK! \ud83e\udee8",
+   "date": "2026-12-25T18:00:37+00:00"
+  },
+  {
+   "channel": "UEFA",
+   "id": "Y6JwIr_yUWY",
+   "title": "Sneijder scoring in the snow with Galatasaray",
+   "date": "2026-12-25T17:00:14+00:00"
   },
   {
    "channel": "LaLiga",
-   "id": "85IgQ-YgCmI",
-   "title": "Lo MEJOR de ABDE en 2026 en LALIGA",
-   "date": "2026-12-25T11:00:32+00:00"
-  },
-  {
-   "channel": "Bundesliga",
-   "id": "_yaWoGnHSCI",
-   "title": "The Bundesliga wishes you a Merry Christmas! \ud83c\udf85\ud83c\udf84",
-   "date": "2026-12-25T11:00:29+00:00"
+   "id": "5y_ST6zhGnI",
+   "title": "La gran acci\u00f3n defensiva de DIOMANDE",
+   "date": "2026-12-25T16:00:01+00:00"
   },
   {
    "channel": "LaLiga",
-   "id": "61Mvs0CrgYU",
-   "title": "El gol que fabricaron XAVI SIMONS, ALEJANDRO BALDE y V\u00cdCTOR MU\u00d1OZ en #LALIGAFCFUTURES",
-   "date": "2026-12-25T09:00:12+00:00"
+   "id": "C61moFMG-nU",
+   "title": "Queda mucho por jugarse en la segunda vuelta de LaLiga. #LALIGAAmerica",
+   "date": "2026-12-25T15:15:15+00:00"
   }
  ],
  "fixtures": [
@@ -5023,46 +5023,6 @@
   ]
  },
  "match_archive": {
-  "401915378": {
-   "id": "401915378",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-25T17:45Z",
-   "home": "Sabah FK",
-   "away": "Barcelona",
-   "hs": "1",
-   "as": "4",
-   "live": false,
-   "state": "post",
-   "clock": "90'+2'",
-   "venue": "Baku Olympic Stadium",
-   "usa": [
-    "Paramount+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
-  },
-  "401915293": {
-   "id": "401915293",
-   "code": "uefa.champions",
-   "l": "eur",
-   "comp": "UEFA Champions League",
-   "date": "2026-11-25T17:45Z",
-   "home": "Slavia Prague",
-   "away": "Villarreal",
-   "hs": "0",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+5'",
-   "venue": "Fortuna Arena",
-   "usa": [
-    "Paramount+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
-  },
   "401915291": {
    "id": "401915291",
    "code": "uefa.champions",
