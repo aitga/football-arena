@@ -1,102 +1,246 @@
 {
  "news": [
   {
-   "source": "BBC Sport",
-   "title": "Chiakha ready for move amid links to Celtic - gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&at_campaign=rss",
-   "summary": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
-   "date": "2026-12-27T08:40:07+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png"
+   "source": "ESPN",
+   "title": "Arteta hints at January transfers: 'Risky' to rely on players staying fit",
+   "link": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers",
+   "summary": "Mikel Arteta has hinted that Arsenal will actively look to strengthen in the January transfer market after suggesting it would be \"risky\" to rely on players staying fit in the second half of the season.",
+   "date": "2026-12-27T16:08:50+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Pochettino: Any January Man United arrivals must be ready to make immediate impact",
+   "link": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings",
+   "summary": "Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact.",
+   "date": "2026-12-27T16:08:50+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser",
+   "link": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+   "summary": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
+   "date": "2026-12-27T16:08:50+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Brentford GK gets Premier League debut 19 years after joining",
+   "link": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
+   "summary": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut 19 years after joining the club and kept an impressive clean sheet in a goalless draw with Ipswich on Saturday.",
+   "date": "2026-12-27T16:08:50+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "River Plate top attendance rankings, beat Man United, Bayern, Inter",
+   "link": "https://www.espn.com/soccer/story/_/id/50886178/river-plate-football-attendance-record",
+   "summary": "Argentine football team River Plate has topped the global football attendance rankings for a fourth consecutive year with an average of 85,018 spectators per home match.",
+   "date": "2026-12-27T16:08:50+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "\ud83c\udf96\ufe0fRanking USWNT players: Top 50 Americans in the player pool for 2027 World Cup",
+   "link": "https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup",
+   "summary": "As Women's World Cup gets close, we look deep into the USWNT's player pool and rank the top 50 Americans.",
+   "date": "2026-12-27T16:08:50+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Jo\u00e3o Pedro nets sublime hat-trick on return to sink Coventry",
+   "link": "https://www.espn.com/soccer/report/_/gameId/401878736",
+   "summary": "Jo\u00e3o Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
+   "date": "2026-12-27T16:08:49+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Man City overcome Newcastle despite latest Donnarumma error",
+   "link": "https://www.espn.com/soccer/report/_/gameId/401878732",
+   "summary": "J\u00e9r\u00e9my Doku scored the winning goal as Manchester City claimed a 2-1 Premier League victory at Newcastle despite an error from goalkeeper Gianluigi Donnarumma.",
+   "date": "2026-12-27T16:08:49+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "De Zerbi on dropping Marmoush: What he is doing is 'not enough'",
+   "link": "https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league",
+   "summary": "Roberto De Zerbi fired a warning to his faltering Tottenham attackers after he dropped Omar Marmoush for Saturday's 1-0 home win over Bournemouth.",
+   "date": "2026-12-27T16:08:49+00:00",
+   "image": null
   },
   {
    "source": "The Guardian",
-   "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal \u2013 matchday live",
-   "link": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
-   "summary": "\u26bd Latest news and interviews ahead of the action\u26bd Get in touch | Premier League table | Top scorersTo the Premier League fixtures, where Andoni Iraola was not happy after Liverpool\u2019s draw at Hull.\u201cUntil the goal, we\u2026",
-   "date": "2026-12-27T08:39:39+00:00",
-   "image": "https://i.guim.co.uk/img/media/5c7617eb2fd1d2e66d8b52cc07acdbd10e3ae4bd/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=42c376b0285630f34f94246f75fe1a98"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Five WSL players we should all know about for 2027",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
-   "date": "2026-12-27T08:35:14+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a7/live/c0c094d0-fd55-11f1-b462-6bbda1ac84cb.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&at_campaign=rss",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "date": "2026-12-27T06:21:42+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Is the injury time out law flawed?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
-   "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after\u2026",
-   "date": "2026-12-27T00:10:58+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9b1/live/60b0d100-0187-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Donnarumma needs to be taken out of Man City team - Rooney",
-   "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
-   "summary": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier\u2026",
-   "date": "2026-12-27T00:10:52+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-   "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-   "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
-   "date": "2026-12-26T23:41:23+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "'You have to think to change something' - Maresca on Donnarumma error",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
-   "summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in\u2026",
-   "date": "2026-12-26T23:02:03+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-   "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-   "date": "2026-12-26T22:37:47+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Contentious Hull equaliser earns draw with Liverpool",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-   "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
-   "date": "2026-12-26T22:37:30+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg"
+   "title": "Coventry 1-3 Chelsea: Jo\u00e3o Pedro hits hat-trick on return but goes down with injury again \u2013 live",
+   "link": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+   "summary": "\u26bd\ufe0f Premier League updates from 2pm GMT kick-off\u26bd\ufe0f Premier League table | Top scorers | Email MichaelFrank Lampard, Coventry manager, has also spoken pre-match. Rudoni is struggling with a knock to his shoulder, but fit\u2026",
+   "date": "2026-12-27T15:55:32+00:00",
+   "image": "https://i.guim.co.uk/img/media/0d23401e0f468e0b9ab04e798393ebd382712b30/282_83_2730_2185/master/2730.jpg?width=140&quality=85&auto=format&fit=max&s=3bc7a1be343f94f5bffbd3a453ab1190"
   }
  ],
  "news_all": [
   {
+   "source": "ESPN",
+   "title": "Arteta hints at January transfers: 'Risky' to rely on players staying fit",
+   "link": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers",
+   "summary": "Mikel Arteta has hinted that Arsenal will actively look to strengthen in the January transfer market after suggesting it would be \"risky\" to rely on players staying fit in the second half of the season.",
+   "date": "2026-12-27T16:08:50+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Pochettino: Any January Man United arrivals must be ready to make immediate impact",
+   "link": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings",
+   "summary": "Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact.",
+   "date": "2026-12-27T16:08:50+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Liverpool boss Iraola blasts referee 'mistake' leading to Hull equaliser",
+   "link": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+   "summary": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
+   "date": "2026-12-27T16:08:50+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Brentford GK gets Premier League debut 19 years after joining",
+   "link": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
+   "summary": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut 19 years after joining the club and kept an impressive clean sheet in a goalless draw with Ipswich on Saturday.",
+   "date": "2026-12-27T16:08:50+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "River Plate top attendance rankings, beat Man United, Bayern, Inter",
+   "link": "https://www.espn.com/soccer/story/_/id/50886178/river-plate-football-attendance-record",
+   "summary": "Argentine football team River Plate has topped the global football attendance rankings for a fourth consecutive year with an average of 85,018 spectators per home match.",
+   "date": "2026-12-27T16:08:50+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "\ud83c\udf96\ufe0fRanking USWNT players: Top 50 Americans in the player pool for 2027 World Cup",
+   "link": "https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup",
+   "summary": "As Women's World Cup gets close, we look deep into the USWNT's player pool and rank the top 50 Americans.",
+   "date": "2026-12-27T16:08:50+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Jo\u00e3o Pedro nets sublime hat-trick on return to sink Coventry",
+   "link": "https://www.espn.com/soccer/report/_/gameId/401878736",
+   "summary": "Jo\u00e3o Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
+   "date": "2026-12-27T16:08:49+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Man City overcome Newcastle despite latest Donnarumma error",
+   "link": "https://www.espn.com/soccer/report/_/gameId/401878732",
+   "summary": "J\u00e9r\u00e9my Doku scored the winning goal as Manchester City claimed a 2-1 Premier League victory at Newcastle despite an error from goalkeeper Gianluigi Donnarumma.",
+   "date": "2026-12-27T16:08:49+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "De Zerbi on dropping Marmoush: What he is doing is 'not enough'",
+   "link": "https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league",
+   "summary": "Roberto De Zerbi fired a warning to his faltering Tottenham attackers after he dropped Omar Marmoush for Saturday's 1-0 home win over Bournemouth.",
+   "date": "2026-12-27T16:08:49+00:00",
+   "image": null
+  },
+  {
+   "source": "The Guardian",
+   "title": "Coventry 1-3 Chelsea: Jo\u00e3o Pedro hits hat-trick on return but goes down with injury again \u2013 live",
+   "link": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+   "summary": "\u26bd\ufe0f Premier League updates from 2pm GMT kick-off\u26bd\ufe0f Premier League table | Top scorers | Email MichaelFrank Lampard, Coventry manager, has also spoken pre-match. Rudoni is struggling with a knock to his shoulder, but fit\u2026",
+   "date": "2026-12-27T15:55:32+00:00",
+   "image": "https://i.guim.co.uk/img/media/0d23401e0f468e0b9ab04e798393ebd382712b30/282_83_2730_2185/master/2730.jpg?width=140&quality=85&auto=format&fit=max&s=3bc7a1be343f94f5bffbd3a453ab1190"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Manchester United v Nottingham Forest: Premier League \u2013 live",
+   "link": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
+   "summary": "\u26bd\ufe0f Premier League updates from 4.30pm GMT kick-off\u26bd\ufe0f Premier League table | Top scorers | Email TimThe first email comes from Paul Moody. \u201cShaw & Maguire,\u201d he begins. \u201cI like that M&S are back, see what happens, those\u2026",
+   "date": "2026-12-27T15:49:23+00:00",
+   "image": "https://i.guim.co.uk/img/media/694a235b8a5fc74f0b1d9d3d52de36baa8e6d849/657_332_2530_2024/master/2530.jpg?width=140&quality=85&auto=format&fit=max&s=eb0720374e04f486db7ef738a9001ae7"
+  },
+  {
+   "source": "ESPN",
+   "title": "Premier League live updates: Pedro hits hat trick for Chelsea, leaves injured",
+   "link": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+   "summary": "Manchester United will try to get off the foot of the table vs. Nottingham Forest. Earlier, Chelsea's Jo\u00e3o Pedro scored a hat trick in a 3-1 win against Coventry, but went off injured. Join ESPN for live updates.",
+   "date": "2026-12-27T15:31:05+00:00",
+   "image": null
+  },
+  {
+   "source": "The Guardian",
+   "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+   "link": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+   "summary": "Win keeps Hearts in third as Hibs stay joint-bottomSaturday: Rangers win takes advantage of Celtic slipJordi Altena scored a magnificent free-kick as Hearts closed the gap on second-placed Celtic to six points with a\u2026",
+   "date": "2026-12-27T14:47:35+00:00",
+   "image": "https://i.guim.co.uk/img/media/b0577129c6c6d40a296c29d612a3c73c8d669eec/366_0_2839_2273/master/2839.jpg?width=140&quality=85&auto=format&fit=max&s=5a1e5a8ff4b4dd01f01579489a3ad2a4"
+  },
+  {
+   "source": "ESPN",
+   "title": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vin\u00edcius J\u00fanior leaves",
+   "link": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
+   "summary": "Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest.",
+   "date": "2026-12-27T14:01:44+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+   "link": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+   "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+   "date": "2026-12-27T10:09:30+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Salah long term? Is Pulisic the answer?",
+   "link": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
+   "summary": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
+   "date": "2026-12-27T10:08:51+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "The Premier League has a transfer market bubble ... and it's going to pop",
+   "link": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window",
+   "summary": "Soccer's transfer window has been fueled by player trading and fee inflation for years as teams use it to offset their spending. But now that bubble looks set to pop, and it won't be pretty when it does.",
+   "date": "2026-12-27T10:08:51+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub",
+   "link": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+   "summary": "Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.",
+   "date": "2026-12-27T09:43:35+00:00",
+   "image": null
+  },
+  {
+   "source": "ESPN",
+   "title": "Hiring Mart\u00ednez as USMNT coach is a big risk for these three reasons",
+   "link": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal",
+   "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.",
+   "date": "2026-12-27T09:43:35+00:00",
+   "image": null
+  },
+  {
    "source": "BBC Sport",
    "title": "Chiakha ready for move amid links to Celtic - gossip",
    "link": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&at_campaign=rss",
    "summary": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
    "date": "2026-12-27T08:40:07+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal \u2013 matchday live",
-   "link": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
-   "summary": "\u26bd Latest news and interviews ahead of the action\u26bd Get in touch | Premier League table | Top scorersTo the Premier League fixtures, where Andoni Iraola was not happy after Liverpool\u2019s draw at Hull.\u201cUntil the goal, we\u2026",
-   "date": "2026-12-27T08:39:39+00:00",
-   "image": "https://i.guim.co.uk/img/media/5c7617eb2fd1d2e66d8b52cc07acdbd10e3ae4bd/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=42c376b0285630f34f94246f75fe1a98"
   },
   {
    "source": "BBC Sport",
@@ -228,6 +372,14 @@
   },
   {
    "source": "BBC Sport",
+   "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss",
+   "summary": "Rangers open up a four-point lead at the top of the Scottish Premiership with a 10th successive victory as Celtic slip up.",
+   "date": "2026-12-26T21:33:58+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0a7/live/a3ce7c10-0170-11f2-b118-b398feeac5c9.jpg"
+  },
+  {
+   "source": "BBC Sport",
    "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
    "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
    "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
@@ -278,7 +430,7 @@
    "source": "The Guardian",
    "title": "Premier League is tighter than ever but Guardiola\u2019s perpetual revolution is missed | Jonathan Wilson",
    "link": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
-   "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football\u2019s next great ideaThere has been an increasingly persistent gripe that no team in the Premier League is playing\u2026",
+   "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football\u2019s next great ideaThere has been an increasingly persistent gripe that no side in the Premier League is playing\u2026",
    "date": "2026-12-26T20:00:30+00:00",
    "image": "https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=140&quality=85&auto=format&fit=max&s=177ff0fb831e5b13c5b25bd2200be4e1"
   },
@@ -356,14 +508,6 @@
   },
   {
    "source": "The Guardian",
-   "title": "Scottish roundup: Rangers crush Kilmarnock to go four points clear at top",
-   "link": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
-   "summary": "Leaders secure 10th successive win in all competitionsCeltic\u2019s late equaliser denies Motherwell historic victoryRangers stretched their lead at the top of the Scottish Premiership to four points with a crushing 4-1 win\u2026",
-   "date": "2026-12-26T17:19:19+00:00",
-   "image": "https://i.guim.co.uk/img/media/2e93f4ef948b27c970ac0709522a4f1a3da2d7d3/661_142_2107_1686/master/2107.jpg?width=140&quality=85&auto=format&fit=max&s=55b418e170facb190da975540fc9ac22"
-  },
-  {
-   "source": "The Guardian",
    "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
    "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
    "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with \u201cthis year, to save me from tears, I\u2019ll give it to\u2026",
@@ -404,14 +548,6 @@
   },
   {
    "source": "The Guardian",
-   "title": "Manchester United\u2019s tussle with Forest a \u2018must-win\u2019, says Pochettino",
-   "link": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
-   "summary": "Bottom club must build momentum, says head coach\u2018We are suffering, it\u2019s difficult to keep believing\u2019Mauricio Pochettino has called Manchester United\u2019s clash with Nottingham Forest a \u201cmust-win\u201d as he attempts to lift the\u2026",
-   "date": "2026-12-26T15:14:46+00:00",
-   "image": "https://i.guim.co.uk/img/media/957466a6577ffacff816e05f7afdedb8587231b0/2388_549_5744_4595/master/5744.jpg?width=140&quality=85&auto=format&fit=max&s=9e9b70721f0635e91a74cbd9ac8bf075"
-  },
-  {
-   "source": "The Guardian",
    "title": "Gruev\u2019s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
    "link": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
    "summary": "Managers and sporting directors spend countless hours fine-tuning the kind of admirable rebuild Aston Villa have undergone this season. Such overhauls are hazardous and it is part of the reason why the future king is\u2026",
@@ -425,145 +561,15 @@
    "summary": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubsUnregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown\u2026",
    "date": "2026-12-26T09:00:17+00:00",
    "image": "https://i.guim.co.uk/img/media/7fc95924cb3f2346b172436743cc7ee5c97fc952/217_0_3949_3160/master/3949.jpg?width=140&quality=85&auto=format&fit=max&s=090971c2f0a79223a28579d82c15ca47"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "The reasons behind Liverpool's curious running stats",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
-   "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-   "date": "2026-12-26T06:25:23+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-   "link": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-   "summary": "Manchester United are not the only team in the stable looking up at the rest of their division \u2013 and Swiss club\u2019s fans are unhappyThere is a song often sung by away supporters at the Stade de la Tuili\u00e8re, home of\u2026",
-   "date": "2026-12-25T22:30:04+00:00",
-   "image": "https://i.guim.co.uk/img/media/c36d5372c7b827366bf43340cfdf8131805db990/664_0_4618_3695/master/4618.jpg?width=140&quality=85&auto=format&fit=max&s=273d95d900fee62869118a5f2f148da1"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "66 goals in 10 games - the most remarkable day in English football history?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
-   "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-   "date": "2026-12-25T12:02:24+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-   "link": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
-   "summary": "Charlton\u2019s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called offOn Christmas Eve 1937 the Guardian reassured readers concerned about\u2026",
-   "date": "2026-12-25T11:00:51+00:00",
-   "image": "https://i.guim.co.uk/img/media/5436b42e5804b1181d893601c6bac4754950ed3c/585_0_4560_3649/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=e1b97cdab0bbf9797fe22985cb8ad4b4"
-  },
-  {
-   "source": "The Guardian",
-   "title": "\u2018That\u2019s why we\u2019re everyone\u2019s second team\u2019: Premier League fans assess the season so far",
-   "link": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
-   "summary": "The Guardian\u2019s fans\u2019 network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish listsStory so far Absolutely delighted to have a six-point cushion at the top \u2013 even if it\u2019s\u2026",
-   "date": "2026-12-25T08:00:48+00:00",
-   "image": "https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=140&quality=85&auto=format&fit=max&s=8903ae5d55caa2aabb715eaa70a012a2"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-   "date": "2026-12-24T23:02:45+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwq66lr4y4l5o?at_medium=RSS&at_campaign=rss",
-   "summary": "Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh derbies have kept us guessing.",
-   "date": "2026-12-24T16:49:14+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec37/live/29782f90-ff8d-11f1-9dfe-497ae87e6995.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Moving the Goalposts | Brighton plot landmark women\u2019s stadium with hope that \u2018others follow suit\u2019",
-   "link": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
-   "summary": "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use \u2018as a selling point\u2019The curve of the roof of Brighton\u2019s Amex Stadium flows with the rolling South Downs behind it. It is a\u2026",
-   "date": "2026-12-24T12:17:26+00:00",
-   "image": "https://i.guim.co.uk/img/media/b472e0a9dcfdeca96c1257d5569466af850f8a8a/2025_907_3270_2616/master/3270.jpg?width=140&quality=85&auto=format&fit=max&s=e8c440f3353873d305de0b12c3f69e8e"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
-   "link": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
-   "summary": "Club were not convinced Tuchel\u2019s No 2 wanted the jobV\u00edtor Pereira and Carlos Corber\u00e1n back in the running Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel\u2019s assistant with the England men\u2019s team,\u2026",
-   "date": "2026-12-24T11:51:43+00:00",
-   "image": "https://i.guim.co.uk/img/media/68d949f1414ee31d6d08350481dfc4b0ebb80629/253_79_2949_2360/master/2949.jpg?width=140&quality=85&auto=format&fit=max&s=184698d67621d4886716eed38b3b1d26"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
-   "link": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
-   "summary": "Not everyone can be Alexia Putellas or Harry Kane: here\u2019s a sideways glance at some quirky statistical top-flight trendsWe\u2019ve reached the time of year when individual awards are handed out. But not everyone can be\u2026",
-   "date": "2026-12-24T10:00:07+00:00",
-   "image": "https://i.guim.co.uk/img/media/4e0a28624683ea35ca58c9f7fe2c337746f41f02/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=253d847221ce8179a2040407006ce8fa"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-   "link": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
-   "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though \u2013 two wins from six league outings \u2013 has left much to be desiredFor the fourth time in five years, Arsenal are top of the Premier\u2026",
-   "date": "2026-12-24T10:00:03+00:00",
-   "image": "https://i.guim.co.uk/img/media/b66e2dd2242fa409a62dc20182415caf66f851c9/0_0_4171_3336/master/4171.jpg?width=140&quality=85&auto=format&fit=max&s=5a285369d0abe9da0ace2b7a68314e88"
-  },
-  {
-   "source": "The Guardian",
-   "title": "The 100 best male footballers 2026: what we learned from the data",
-   "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
-   "summary": "PSG and Spain pull ahead, a World Cup cult hero makes the cut \u2013 and is the Premier League starting to lose its dominance?Harry Kane is the Guardian\u2019s best male footballer in the world. Forget the Ballon d\u2019Or or Spoty,\u2026",
-   "date": "2026-12-24T08:05:56+00:00",
-   "image": "https://i.guim.co.uk/img/media/a5c61ed6d05c3aa62c774a6397294b5624f28310/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f73242dc5eaee707138004795d4145d3"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Harry Kane and the gamble that paid off to make him the best in the world",
-   "link": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
-   "summary": "Bayern Munich forward tops the Guardian\u2019s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up playKane beats Lamine and Mbapp\u00e9 to first placeIt might be an\u2026",
-   "date": "2026-12-24T08:05:55+00:00",
-   "image": "https://i.guim.co.uk/img/media/c6d30aa32d42f4086bdbdebeede3eecac9c1bfd1/334_2275_4447_3558/master/4447.jpg?width=140&quality=85&auto=format&fit=max&s=8ac070a292c2e0b74dac07fbecdf2318"
-  },
-  {
-   "source": "The Guardian",
-   "title": "The 100 best male footballers in the world 2026",
-   "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-   "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbapp\u00e9 to finish top2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 |\u2026",
-   "date": "2026-12-24T08:00:07+00:00",
-   "image": "https://i.guim.co.uk/img/media/34a183eb8272dad9a716005ccdbf893f763de3cd/0_0_1250_1000/master/1250.jpg?width=140&quality=85&auto=format&fit=max&s=0d601283e89f5602cfbc6fb939649e0a"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
-   "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
-   "date": "2026-12-24T07:57:18+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Who is in Ballon d'Or contention at halfway point?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
-   "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
-   "date": "2026-12-23T17:45:27+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "\u2018Shut up and start pedalling\u2019: Gattuso\u2019s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
-   "link": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
-   "summary": "Win against Inter shows how far the Serie A leaders have come since a humiliating start to head coach\u2019s reign in AugustFour months have passed since Lazio were knocked out of the Coppa Italia by Mantova. It was the\u2026",
-   "date": "2026-12-23T13:00:33+00:00",
-   "image": "https://i.guim.co.uk/img/media/887fbee22fc3a173e8b8838cc7bf3c1dad05dd67/502_0_6602_5283/master/6602.jpg?width=140&quality=85&auto=format&fit=max&s=1427c313afc185663d77ec712b42d1c7"
   }
  ],
  "videos": [
+  {
+   "channel": "Serie A",
+   "id": "vDR4GxfGd4A",
+   "title": "EVERY GOAL Scored By LAZIO So Far This Season | Serie A 2026/27",
+   "date": "2026-12-27T14:00:10+00:00"
+  },
   {
    "channel": "LaLiga",
    "id": "ekt7I28J2iw",
@@ -655,58 +661,40 @@
    "date": "2026-12-24T07:35:03+00:00"
   },
   {
-   "channel": "Serie A",
-   "id": "rZpKslcuZUI",
-   "title": "5-STAR PERFORMANCE \u2b50 | INTER-LAZIO CINEMATIC HIGHLIGHTS | EA SPORTS FC Supercup 2026/27",
-   "date": "2026-12-24T07:32:53+00:00"
+   "channel": "Premier League",
+   "id": "rvMgv2oBfvA",
+   "title": "Accidental Skill or Pure Genius? \ud83d\ude05",
+   "date": "2026-12-27T14:30:01+00:00"
   },
   {
-   "channel": "Serie A",
-   "id": "HPaZuGmNyzw",
-   "title": "MAXI SINTESI INTER-LAZIO 1-2 | EXTENDED HIGHLIGHTS | EA SPORTS FC SUPERCUP 2026/27",
-   "date": "2026-12-23T16:00:27+00:00"
+   "channel": "LaLiga",
+   "id": "DH27EpTYiRc",
+   "title": "LALIGA FC FUTURES en DIRECTO: DOMINGO (Fase de grupos) | XXX TORNEO INTERNACIONAL GRAN CANARIA",
+   "date": "2026-12-27T14:04:35+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "l4lsjXvre-0",
+   "title": "Sube el volumen y escucha la reacci\u00f3n de su compa\u00f1ero.",
+   "date": "2026-12-27T12:17:58+00:00"
   },
   {
    "channel": "UEFA",
-   "id": "5s7KpPrBinY",
-   "title": "Satisfying chipped goal in the snow!",
-   "date": "2026-12-23T12:00:25+00:00"
+   "id": "PHP_z3xCjUs",
+   "title": "Rescued it! \ud83d\ude2e\u200d\ud83d\udca8",
+   "date": "2026-12-27T12:00:28+00:00"
   },
   {
-   "channel": "FIFA",
-   "id": "5LVtzdXcPyE",
-   "title": "Four-midable Belgium Run Riot v USA",
-   "date": "2026-12-27T04:30:30+00:00"
+   "channel": "Bundesliga",
+   "id": "cGMiscnXYTA",
+   "title": "Who\u2018s more famous than Kane? \ud83d\udc40",
+   "date": "2026-12-27T11:00:12+00:00"
   },
   {
-   "channel": "Premier League",
-   "id": "cQEwc-XOQY8",
-   "title": "Haaland\u2019s Movement Is SCARY! \ud83e\udd2f",
-   "date": "2026-12-26T23:59:30+00:00"
-  },
-  {
-   "channel": "FIFA",
-   "id": "R3t6P1Zap94",
-   "title": "Three Fantastic Finishes From Morocco!",
-   "date": "2026-12-26T22:30:21+00:00"
-  },
-  {
-   "channel": "Premier League",
-   "id": "z1Q5GgpKUaw",
-   "title": "Unai Emery Punches The Air In Celebration \ud83e\udd29",
-   "date": "2026-12-26T22:00:27+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "x1rjbtdaI4A",
-   "title": "El ca\u00f1o que se sac\u00f3 LAMINE YAMAL de ni\u00f1o en #LALIGAFCFUTURES",
-   "date": "2026-12-26T20:00:34+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "7AA8MATzJ9w",
-   "title": "\u00a1LAS 20 MEJORES ASISTENCIAS de 2026 en LALIGA!",
-   "date": "2026-12-26T17:00:29+00:00"
+   "channel": "Ligue 1",
+   "id": "5GVTbjgEr8M",
+   "title": "LE MANS FC : L'HISTOIRE D'UN CLUB AU RYTHME DES 24 HEURES",
+   "date": "2026-12-27T11:00:10+00:00"
   }
  ],
  "fixtures": [
@@ -864,11 +852,11 @@
    "date": "2026-12-27T14:00Z",
    "home": "Coventry City",
    "away": "Chelsea",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "3",
    "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "state": "post",
+   "clock": "90'+8'",
    "venue": "Coventry Building Society Arena",
    "usa": [
     "Tele",
@@ -1675,6 +1663,20 @@
      {
       "group": "",
       "rank": "8",
+      "team": "Chelsea",
+      "short": "Chelsea",
+      "p": "17",
+      "w": "8",
+      "d": "2",
+      "l": "7",
+      "gd": "+3",
+      "pts": "26",
+      "zone": "",
+      "zone_name": ""
+     },
+     {
+      "group": "",
+      "rank": "9",
       "team": "Hull City",
       "short": "Hull",
       "p": "17",
@@ -1688,7 +1690,7 @@
      },
      {
       "group": "",
-      "rank": "9",
+      "rank": "10",
       "team": "Newcastle United",
       "short": "Newcastle",
       "p": "17",
@@ -1697,20 +1699,6 @@
       "l": "6",
       "gd": "+3",
       "pts": "25",
-      "zone": "",
-      "zone_name": ""
-     },
-     {
-      "group": "",
-      "rank": "10",
-      "team": "Chelsea",
-      "short": "Chelsea",
-      "p": "16",
-      "w": "7",
-      "d": "2",
-      "l": "7",
-      "gd": "+1",
-      "pts": "23",
       "zone": "",
       "zone_name": ""
      },
@@ -1789,11 +1777,11 @@
       "rank": "16",
       "team": "Coventry City",
       "short": "Coventry",
-      "p": "16",
+      "p": "17",
       "w": "5",
       "d": "1",
-      "l": "10",
-      "gd": "-17",
+      "l": "11",
+      "gd": "-19",
       "pts": "16",
       "zone": "",
       "zone_name": ""
@@ -4452,6 +4440,14 @@
    },
    {
     "l": "eng",
+    "name": "Chelsea",
+    "short": "Chelsea",
+    "keys": [
+     "chelsea"
+    ]
+   },
+   {
+    "l": "eng",
     "name": "Hull City",
     "short": "Hull",
     "keys": [
@@ -4466,14 +4462,6 @@
     "keys": [
      "newcastle",
      "newcastle united"
-    ]
-   },
-   {
-    "l": "eng",
-    "name": "Chelsea",
-    "short": "Chelsea",
-    "keys": [
-     "chelsea"
     ]
    },
    {
@@ -10400,11 +10388,11 @@
    "date": "2026-12-27T14:00Z",
    "home": "Coventry City",
    "away": "Chelsea",
-   "hs": "0",
-   "as": "0",
+   "hs": "1",
+   "as": "3",
    "live": false,
-   "state": "pre",
-   "clock": "0'",
+   "state": "post",
+   "clock": "90'+8'",
    "venue": "Coventry Building Society Arena",
    "usa": [
     "Tele",
