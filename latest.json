@@ -2,88 +2,304 @@
  "news": [
   {
    "source": "BBC Sport",
-   "title": "Who am I? Plus today's other quizzes",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
-   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-   "date": "2026-12-28T06:38:24+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "'Totally obsessed' Fabregas tipped for top as coach",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss",
-   "summary": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.",
-   "date": "2026-12-28T06:16:24+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Football Daily",
-   "link": "https://www.bbc.co.uk/sounds/play/p0pwc3dz?at_medium=RSS&at_campaign=rss",
-   "summary": "It\u2019s been a bleak midwinter. Matt Jones & Adam Clery join Rick & Lloyd for a closer look.",
-   "date": "2026-12-28T00:34:00+00:00",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwc3fc.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Who has made Troy's Premier League team of the week?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
-   "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-   "date": "2026-12-27T23:56:04+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png"
+   "title": "Monday Night Club",
+   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
+   "summary": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
+   "date": "2026-12-28T21:00:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg"
   },
   {
    "source": "The Guardian",
-   "title": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
-   "link": "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
-   "summary": "Coach was contracted until after now-postponed Asian CupSocceroos next play in March; World Cup qualifying starts in SeptemberSocceroos coach Tony Popovic has quit to take up a job in club football, leaving Football\u2026",
-   "date": "2026-12-27T23:24:49+00:00",
-   "image": "https://i.guim.co.uk/img/media/e8f984ebf609cc28b41a29206945b43f9133a575/0_0_4064_3253/master/4064.jpg?width=140&quality=85&auto=format&fit=max&s=c3a6abf5326cb847f2cbf8951c137234"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-   "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-   "date": "2026-12-27T23:21:56+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "How Rashford gave Man Utd something different in number nine role",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
-   "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
-   "date": "2026-12-27T23:21:05+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-   "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-   "date": "2026-12-27T23:01:46+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Should Arsenal's goal have been ruled out for handball?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
-   "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
-   "date": "2026-12-27T23:01:18+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg"
+   "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
+   "link": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+   "summary": "I treasure the memories and mementos (even the dead grass), and I have to believe a cadre of new soccer fans was created, but their impact on the game in this country is hard to see just yetI know, logically, that the\u2026",
+   "date": "2026-12-28T18:00:26+00:00",
+   "image": "https://i.guim.co.uk/img/media/13f345546cb61325fe0ad9f4fb905950a45540c8/1443_1361_4238_3392/master/4238.jpg?width=140&quality=85&auto=format&fit=max&s=2578edf2dea6cd5eda70563a42376b60"
   },
   {
    "source": "The Guardian",
-   "title": "Dowman may prove answer to Arteta\u2019s problems but Carragher\u2019s canteen warning rings true | Ed Aarons",
-   "link": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
-   "summary": "Teenager could not take his chance against Crystal Palace with the champions needing to find inspirationNever one to leave a stone unturned after celebrating his seventh anniversary in charge, Mikel Arteta has spent the\u2026",
-   "date": "2026-12-27T22:44:30+00:00",
-   "image": "https://i.guim.co.uk/img/media/5ca397bd1d6d656c23bfa820c7d66f6caf8858c4/248_0_4515_3613/master/4515.jpg?width=140&quality=85&auto=format&fit=max&s=181baf5501131bc31eae7166c7ec8926"
+   "title": "Ipswich in advanced talks with Carlos Corber\u00e1n over becoming head coach",
+   "link": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+   "summary": "Former West Brom manager wanted as O\u2019Neil\u2019s successorHe hopes to bring Martin Drury from Huddersfield as No 2Ipswich are in advanced talks with Carlos Corber\u00e1n as they look for a head coach to spearhead their push for\u2026",
+   "date": "2026-12-28T17:54:04+00:00",
+   "image": "https://i.guim.co.uk/img/media/749be34512640a5766748fa289228d3d59861042/136_159_2361_1889/master/2361.jpg?width=140&quality=85&auto=format&fit=max&s=c0bd9aa48c988ecafa768a09f85636e8"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
+   "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+   "date": "2026-12-28T17:40:29+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b48/live/2ff4ded0-02e5-11f2-93fb-ad5532332e86.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Man Utd transfer stance could open door to Amad exit",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+   "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+   "date": "2026-12-28T17:25:57+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+   "date": "2026-12-28T16:21:26+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Tomasson will not 'throw away' Clement's Norwich work",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o?at_medium=RSS&at_campaign=rss",
+   "summary": "Norwich City head coach Jon Dahl Tomasson pledges not to \"throw anything away\" from the \"great fundamental\" he has inherited from Philippe Clement.",
+   "date": "2026-12-28T16:11:30+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86a0/live/d9f02b50-02d2-11f2-abcf-c1c05d62fe1b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Sunderland great Kerr dies aged 79",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
+   "summary": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+   "date": "2026-12-28T15:41:22+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
+   "link": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
+   "summary": "Compelling storylines seem in short supply at the moment as the top flight lives in the shadow of the Manchester City caseSign up for our free newsletter hereFor years, the regret of nostalgists has been that the\u2026",
+   "date": "2026-12-28T15:32:15+00:00",
+   "image": "https://i.guim.co.uk/img/media/a5bf1bbccf2651bec9339a956314d6fca31d0fdf/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b0a455fa25f87512050f80646a85c8cb"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Hibs hit with double stand closure over pyrotechnics displays",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
+   "date": "2026-12-28T15:30:19+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg"
   }
  ],
  "news_all": [
   {
    "source": "BBC Sport",
+   "title": "Monday Night Club",
+   "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
+   "summary": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
+   "date": "2026-12-28T21:00:00+00:00",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
+   "link": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
+   "summary": "I treasure the memories and mementos (even the dead grass), and I have to believe a cadre of new soccer fans was created, but their impact on the game in this country is hard to see just yetI know, logically, that the\u2026",
+   "date": "2026-12-28T18:00:26+00:00",
+   "image": "https://i.guim.co.uk/img/media/13f345546cb61325fe0ad9f4fb905950a45540c8/1443_1361_4238_3392/master/4238.jpg?width=140&quality=85&auto=format&fit=max&s=2578edf2dea6cd5eda70563a42376b60"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Ipswich in advanced talks with Carlos Corber\u00e1n over becoming head coach",
+   "link": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+   "summary": "Former West Brom manager wanted as O\u2019Neil\u2019s successorHe hopes to bring Martin Drury from Huddersfield as No 2Ipswich are in advanced talks with Carlos Corber\u00e1n as they look for a head coach to spearhead their push for\u2026",
+   "date": "2026-12-28T17:54:04+00:00",
+   "image": "https://i.guim.co.uk/img/media/749be34512640a5766748fa289228d3d59861042/136_159_2361_1889/master/2361.jpg?width=140&quality=85&auto=format&fit=max&s=c0bd9aa48c988ecafa768a09f85636e8"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
+   "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+   "date": "2026-12-28T17:40:29+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b48/live/2ff4ded0-02e5-11f2-93fb-ad5532332e86.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Man Utd transfer stance could open door to Amad exit",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+   "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+   "date": "2026-12-28T17:25:57+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+   "date": "2026-12-28T16:21:26+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Tomasson will not 'throw away' Clement's Norwich work",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o?at_medium=RSS&at_campaign=rss",
+   "summary": "Norwich City head coach Jon Dahl Tomasson pledges not to \"throw anything away\" from the \"great fundamental\" he has inherited from Philippe Clement.",
+   "date": "2026-12-28T16:11:30+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86a0/live/d9f02b50-02d2-11f2-abcf-c1c05d62fe1b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Sunderland great Kerr dies aged 79",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
+   "summary": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+   "date": "2026-12-28T15:41:22+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
+   "link": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
+   "summary": "Compelling storylines seem in short supply at the moment as the top flight lives in the shadow of the Manchester City caseSign up for our free newsletter hereFor years, the regret of nostalgists has been that the\u2026",
+   "date": "2026-12-28T15:32:15+00:00",
+   "image": "https://i.guim.co.uk/img/media/a5bf1bbccf2651bec9339a956314d6fca31d0fdf/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b0a455fa25f87512050f80646a85c8cb"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Hibs hit with double stand closure over pyrotechnics displays",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
+   "date": "2026-12-28T15:30:19+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Hibs hit with double stand closure over pyro displays",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
+   "date": "2026-12-28T15:30:19+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+   "link": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+   "summary": "Fifa president says he will reveal expenses in MarchInfantino also plans to detail costs of related court casesGianni Infantino has pledged to provide a detailed rundown of the costs incurred by his Fifa Forward\u2026",
+   "date": "2026-12-28T15:00:22+00:00",
+   "image": "https://i.guim.co.uk/img/media/22a93bb7b723f97fc502211356fc13f59508018c/196_0_3148_2519/master/3148.jpg?width=140&quality=85&auto=format&fit=max&s=e8b2d312b6d50a21d4402c2d9d8104b0"
+  },
+  {
+   "source": "The Guardian",
+   "title": "The 13 rules of being a good football captain: stay calm, keep learning and never skip karaoke",
+   "link": "https://www.theguardian.com/sport/2026/dec/28/13-rules-of-being-good-captain-barry-smith-dundee",
+   "summary": "Barry Smith captained Dundee with distinction for over a decade and channelled those skills into management at the club. This is his guide to leadershipBy Nutmeg magazineBarry Smith (c). Those brackets appeared beside\u2026",
+   "date": "2026-12-28T14:00:24+00:00",
+   "image": "https://i.guim.co.uk/img/media/6492b26a10ed3130129b1b1f74d751d911a73ec2/0_51_2021_1617/master/2021.jpg?width=140&quality=85&auto=format&fit=max&s=366f490ee733561bd706dbd47f18089c"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Socceroos lose their man as timing of Tony Popovic\u2019s exit heralds uncertain times for FA | Joey Lynch",
+   "link": "https://www.theguardian.com/football/blog/2026/dec/29/socceroos-tony-popovic-exit-football-australia-uncertainty",
+   "summary": "The coach\u2019s expected return to clubland has left FA needing to be decisive in its pursuit of a home-grown replacementThroughout his coaching career, Tony Popovic has always kept his cards close to his chest. What goes\u2026",
+   "date": "2026-12-28T14:00:21+00:00",
+   "image": "https://i.guim.co.uk/img/media/31a6dd24486aae74ae82069d45d73e1708cfd567/548_0_2872_2300/master/2872.jpg?width=140&quality=85&auto=format&fit=max&s=9c7033934ff2579ad9927fed6c8f4556"
+  },
+  {
+   "source": "The Guardian",
+   "title": "A point for Palace as Arsenal plod on, Rashford\u2019s rocket lifts United | Football Weekly \u2013 video",
+   "link": "https://www.theguardian.com/football/video/2026/dec/28/a-point-for-palace-as-arsenal-plod-on-rashfords-rocket-lifts-united-football-weekly-video",
+   "summary": "Max Rushden is joined by Barney Ronay, Jacob Steinberg, and Lars Sivertsen for a Premier League roundup Continue reading...",
+   "date": "2026-12-28T13:25:00+00:00",
+   "image": "https://i.guim.co.uk/img/media/a7f85013db8d7080026bdec1bbf5af63aa502d45/603_0_4424_3540/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=122e1d7c4ab74ad5ddc8ceed34f5bfb7"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Bristol City given permission to hold talks with Ramsey",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Bristol City are given permission to hold official talks with Oxford United boss Aaron Ramsey about becoming their new manager.",
+   "date": "2026-12-28T13:18:45+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "David Raya feels Premier League is harder after latest hit to Arsenal\u2019s title defence",
+   "link": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+   "summary": "\u2018What was good enough is not good enough this year\u2019Gunners dropped points at struggling Palace on SundayDavid Raya says Arsenal\u2019s Premier League title triumph from last season counts for nothing on the mission to win it\u2026",
+   "date": "2026-12-28T13:00:20+00:00",
+   "image": "https://i.guim.co.uk/img/media/be83831ace78a9054b00a559d7c9eb46ac5015dc/157_0_2750_2201/master/2750.jpg?width=140&quality=85&auto=format&fit=max&s=c3580b1a4b75bede0cb5c1265aa77259"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+   "date": "2026-12-28T12:02:20+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Rashford raising United from the depths would be a fine redemption arc",
+   "link": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+   "summary": "Forward is back in favour under Mauricio Pochettino and he could be key to escaping a relegation battleThe run was that of a striker and the finish matched as Marcus Rashford latched on to a Amad Diallo pass before\u2026",
+   "date": "2026-12-28T12:00:20+00:00",
+   "image": "https://i.guim.co.uk/img/media/767b35d756021dfaa7b8cd9b4799e6a23d3e393e/306_0_3055_2445/master/3055.jpg?width=140&quality=85&auto=format&fit=max&s=696c08ebf24aa581bc6536f92f3c6acb"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "Former Portadown player Ferris dies aged 25",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm5yyez7eq1qo?at_medium=RSS&at_campaign=rss",
+   "summary": "Former Portadown and Ballyclare Comrades player Callum Ferris dies at the age of 25.",
+   "date": "2026-12-28T11:11:38+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c10/live/96f25100-02ac-11f2-842d-97e6dbca8917.jpg"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
+   "date": "2026-12-28T10:48:42+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07f7/live/2c0f1940-feec-11f1-857b-116d6e26972c.png"
+  },
+  {
+   "source": "The Guardian",
+   "title": "The Hotspot | Community cathedrals: The transformative potential hiding in our towns and cities",
+   "link": "https://www.theguardian.com/sport/2026/dec/28/stadiums-clean-renewable-energy-community-green-building-the-hotspot-newsletter",
+   "summary": "In today\u2019s newsletter: how our sporting stadiums have the capacity to generate clean energy, provide jobs and boost public health\u201cWe are a nation of venues,\u201d according to Paul van Zyl, the social impact entrepreneur who\u2026",
+   "date": "2026-12-28T10:29:28+00:00",
+   "image": "https://i.guim.co.uk/img/media/a040913488603097ea2f2e2c79daa79ee78dcf6f/1049_256_3319_2656/master/3319.jpg?width=140&quality=85&auto=format&fit=max&s=44d3ca34131850c4a824f137a432ed14"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Men\u2019s transfer window January 2027: all deals from Europe\u2019s top five leagues",
+   "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
+   "summary": "All the latest Premier League, La Liga, Bundesliga, Ligue 1 and Serie A deals and a club-by-club guide Continue reading...",
+   "date": "2026-12-28T10:00:19+00:00",
+   "image": "https://i.guim.co.uk/img/media/e68959b0f02559d4cd8ed8dcc019cef86482f673/0_0_4915_3932/master/4915.jpg?width=140&quality=85&auto=format&fit=max&s=479959370d7427e355a605eb16637524"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Women\u2019s transfer window January 2027: all deals from world\u2019s top six leagues",
+   "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
+   "summary": "Every deal in the NWSL, WSL, Liga F, Frauen-Bundesliga, Premi\u00e8re Ligue and Serie A Femminile as well as a club-by-club guide Continue reading...",
+   "date": "2026-12-28T10:00:16+00:00",
+   "image": "https://i.guim.co.uk/img/media/c7eb9b4e8179363b07f75f5c94299378ad16566c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4771a875f64abba85d98007dc552a1c6"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "'Kuhn among Celtic wing targets' - gossip",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko?at_medium=RSS&at_campaign=rss",
+   "summary": "Celtic are reportedly considering a move to bring back Nicolas Kuhn from Como, while former Rangers midfielder Ianis Hagi could sign for Europa League opponents Marseille.",
+   "date": "2026-12-28T09:40:40+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/903b/live/ec41d660-029f-11f2-857b-116d6e26972c.png"
+  },
+  {
+   "source": "BBC Sport",
+   "title": "'Player farming' and loyalty bonuses - inside football's loan market",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+   "summary": "Loans have become big business for clubs in the Premier League.",
+   "date": "2026-12-28T08:46:22+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfd7/live/6011ae90-ff89-11f1-9fa0-6d7365de9e4a.jpg"
+  },
+  {
+   "source": "The Guardian",
+   "title": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
+   "link": "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
+   "summary": "Volleys that would make Paul Scholes weep, acrobatic bicycle kicks and the worst (or greatest?) own goals \u2013 here are the best from 2026From World Cup wondergoals and Old Firm overhead kicks to Sunday league screamers,\u2026",
+   "date": "2026-12-28T08:00:14+00:00",
+   "image": "https://i.guim.co.uk/img/media/31bbc48672b296e119dfd4728374e1b6b0331123/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ee081ecc922b6c002901ea28fa76f48d"
+  },
+  {
+   "source": "BBC Sport",
    "title": "Who am I? Plus today's other quizzes",
    "link": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
@@ -150,25 +366,9 @@
    "source": "BBC Sport",
    "title": "Should Arsenal's goal have been ruled out for handball?",
    "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
-   "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+   "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kai Havertz's goal for Arsenal at Crystal Palace.",
    "date": "2026-12-27T23:01:18+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Dowman may prove answer to Arteta\u2019s problems but Carragher\u2019s canteen warning rings true | Ed Aarons",
-   "link": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
-   "summary": "Teenager could not take his chance against Crystal Palace with the champions needing to find inspirationNever one to leave a stone unturned after celebrating his seventh anniversary in charge, Mikel Arteta has spent the\u2026",
-   "date": "2026-12-27T22:44:30+00:00",
-   "image": "https://i.guim.co.uk/img/media/5ca397bd1d6d656c23bfa820c7d66f6caf8858c4/248_0_4515_3613/master/4515.jpg?width=140&quality=85&auto=format&fit=max&s=181baf5501131bc31eae7166c7ec8926"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Mikel Arteta says Arsenal \u2018need to look in the mirror\u2019 after Crystal Palace draw",
-   "link": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
-   "summary": "\u2018We didn\u2019t defend well enough and they scored\u2019Frank hits out over Havertz\u2019s controversial openerMikel Arteta said that Arsenal only had themselves to blame after failing to see out victory against relegation-threatened\u2026",
-   "date": "2026-12-27T22:43:46+00:00",
-   "image": "https://i.guim.co.uk/img/media/ea3e1c2068156da16c8c03d683722922bfdc4fd9/325_349_5094_4078/master/5094.jpg?width=140&quality=85&auto=format&fit=max&s=f1a380af91dad66ab643164b57fdf738"
   },
   {
    "source": "BBC Sport",
@@ -260,14 +460,6 @@
   },
   {
    "source": "The Guardian",
-   "title": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
-   "link": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
-   "summary": "\u2018He is a special player and I am happy to have him here\u2019Rashford scored in United\u2019s win over Nottingham ForestMauricio Pochettino has labelled Marcus Rashford a \u201cspecial player\u201d and expressed his hope that he will\u2026",
-   "date": "2026-12-27T20:35:27+00:00",
-   "image": "https://i.guim.co.uk/img/media/1d386e8b3c7c10c31c1926e260be8d664dcf247c/505_87_4782_3824/master/4782.jpg?width=140&quality=85&auto=format&fit=max&s=5f17a6cc661357c86feed4ae0ae2eb65"
-  },
-  {
-   "source": "The Guardian",
    "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
    "link": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
    "summary": "Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham ForestWhen the pitchside announcer declares Old\u00a0Trafford as \u201cthe Theatre of Dreams\u201d there are many raised eyebrows\u2026",
@@ -315,22 +507,6 @@
    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0gf9mfx.jpg"
   },
   {
-   "source": "The Guardian",
-   "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
-   "link": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
-   "summary": "Win keeps Hearts in third as Hibs stay joint-bottomSaturday: Rangers win takes advantage of Celtic slipJordi Altena scored a magnificent free-kick as Hearts closed the gap on second-placed Celtic to six points with a\u2026",
-   "date": "2026-12-27T14:47:35+00:00",
-   "image": "https://i.guim.co.uk/img/media/b0577129c6c6d40a296c29d612a3c73c8d669eec/366_0_2839_2273/master/2839.jpg?width=140&quality=85&auto=format&fit=max&s=5a1e5a8ff4b4dd01f01579489a3ad2a4"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Chiakha ready for move amid links to Celtic - gossip",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&at_campaign=rss",
-   "summary": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
-   "date": "2026-12-27T08:40:07+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png"
-  },
-  {
    "source": "BBC Sport",
    "title": "Five WSL players we should all know about for 2027",
    "link": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
@@ -371,22 +547,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg"
   },
   {
-   "source": "The Guardian",
-   "title": "Mikel Arteta aims to entertain but Arsenal need \u2018total control\u2019 in defence",
-   "link": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
-   "summary": "Arsenal not kept clean sheet since NovemberLeague leaders visit Crystal Palace on SundayMikel Arteta has insisted he would prefer to win every match 3-2 rather than 1-0, but acknowledged that Arsenal must improve on\u2026",
-   "date": "2026-12-26T22:30:33+00:00",
-   "image": "https://i.guim.co.uk/img/media/e379f4d73ed56bb3070d518b7279a6015f51b5ea/360_95_2886_2309/master/2886.jpg?width=140&quality=85&auto=format&fit=max&s=72f1a2719bc21c376530453a4a453afc"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-   "link": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
-   "summary": "For Gianluigi Donnarumma the consolation was that Manchester City won and his latest error was not a gamechanger after all. As his club await the verdict of their appeal against those multiple breaches of the Premier\u2026",
-   "date": "2026-12-26T22:11:36+00:00",
-   "image": "https://i.guim.co.uk/img/media/9d7765e784cc778b55f3463efbd040d3dccc57fb/63_0_1384_1108/master/1384.jpg?width=140&quality=85&auto=format&fit=max&s=d1fb2f72322ca15ab9ea827c2333cdd3"
-  },
-  {
    "source": "BBC Sport",
    "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
    "link": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&at_campaign=rss",
@@ -401,169 +561,33 @@
    "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
    "date": "2026-12-26T21:16:32+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c5evvgmkw97zo?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC Final Score pundit Aaron McLean looks at Saturday's talking points in the EFL, including Aaron Ramsey's future at Oxford United.",
-   "date": "2026-12-26T20:32:11+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86f8/live/785fef60-801f-11f0-ab3e-bd52082cd0ae.png"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "The referee 'panicked' - Iraola critical over Hull equaliser",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
-   "summary": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
-   "date": "2026-12-26T20:22:07+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Gomez unsure why he was asked to leave pitch",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
-   "summary": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
-   "date": "2026-12-26T20:19:36+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da73/live/983b9e90-0167-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Premier League is tighter than ever but Guardiola\u2019s perpetual revolution is missed | Jonathan Wilson",
-   "link": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
-   "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football\u2019s next great ideaThere has been an increasingly persistent gripe that no side in the Premier League is playing\u2026",
-   "date": "2026-12-26T20:00:30+00:00",
-   "image": "https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=140&quality=85&auto=format&fit=max&s=177ff0fb831e5b13c5b25bd2200be4e1"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Liverpool\u2019s Iraola left fuming as Egan earns Hull point with controversial goal",
-   "link": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
-   "summary": "Hull ain\u2019t a bad place to be. Though visitors beware \u2013 Liverpool became the latest to depart East Yorkshire without a Premier League victory. They rued chances missed, Alexis Mac Allister\u2019s header the sole conversion\u2026",
-   "date": "2026-12-26T19:41:09+00:00",
-   "image": "https://i.guim.co.uk/img/media/535240a3db11565c2ca9cbe98e18b30dd69ba0bb/1038_98_1903_1523/master/1903.jpg?width=140&quality=85&auto=format&fit=max&s=f3e572715e59449caa0054a6ab0cfcc6"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-   "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-   "date": "2026-12-26T19:22:15+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce5/live/377beba0-017b-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Aluko proud of \u2018fantastic\u2019 players after managerless Ipswich hold Brentford",
-   "link": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report",
-   "summary": "Sone Aluko, Ipswich\u2019s interim manager, said he was proud of his team after their hard-fought draw against Brentford.It was the first time in 36 top-flight encounters Ipswich had not conceded, in the first game in charge\u2026",
-   "date": "2026-12-26T18:53:46+00:00",
-   "image": "https://i.guim.co.uk/img/media/d0d9d5d029784b12b636ec2e3b1971ca468c23db/0_132_2258_1807/master/2258.jpg?width=140&quality=85&auto=format&fit=max&s=98482316526bad018899f0114b296f7d"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
-   "link": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
-   "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 SwanseaBirmingham win away; eight-goal thriller at PortsmouthKim Hellberg admitted his Middlesbrough players \u201cweren\u2019t good enough\u201d as the leaders fell to a 1-0 defeat to\u2026",
-   "date": "2026-12-26T17:52:40+00:00",
-   "image": "https://i.guim.co.uk/img/media/9a18f39f15af62c6b4f279c578c578a1c56cd088/469_148_2775_2220/master/2775.jpg?width=140&quality=85&auto=format&fit=max&s=ba91b5b09c02958e042a2e70f77387c8"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Everton need to find way out of run we're in - Moyes",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&at_campaign=rss",
-   "summary": "David Moyes reacts to his side suffering a third-straight defeat in the Premier League, as Everton are beaten 2-0 by Sunderland at the Hill Dickinson Stadium.",
-   "date": "2026-12-26T17:37:58+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96f6/live/2d7253c0-0152-11f2-857b-116d6e26972c.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
-   "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
-   "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with \u201cthis year, to save me from tears, I\u2019ll give it to\u2026",
-   "date": "2026-12-26T17:13:45+00:00",
-   "image": "https://i.guim.co.uk/img/media/ef9f6d9b46077a23a8be09a57288199489f8955e/1457_186_832_665/master/832.jpg?width=140&quality=85&auto=format&fit=max&s=4b5e86343646351e7559157de2ef8873"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
-   "link": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
-   "summary": "David Moyes might have expected chants of \u201csacked in the morning\u201d from unforgiving Sunderland fans, having overseen their club\u2019s relegation from the Premier League in 2017. He would not have expected some Everton\u2026",
-   "date": "2026-12-26T17:11:51+00:00",
-   "image": "https://i.guim.co.uk/img/media/66f76cdea231c45e6dd9af11a752dc7c206f640f/302_0_4350_3480/master/4350.jpg?width=140&quality=85&auto=format&fit=max&s=2a4eeffaef01ba7fef5fa1af5c0eebff"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Maddison rewards tenacious Spurs and extends Bournemouth\u2019s lean run",
-   "link": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
-   "summary": "It will not have escaped Roberto De Zerbi\u2019s attention that the other lot in north London see nothing wrong with grinding out a forgettable 1-0 win every now and then. Sometimes, the result is all that counts and, as\u2026",
-   "date": "2026-12-26T17:11:09+00:00",
-   "image": "https://i.guim.co.uk/img/media/4a4231367a2d50f34e2029cd53cb5c0a268cd7c4/118_0_1570_1256/master/1570.jpg?width=140&quality=85&auto=format&fit=max&s=31ed01d2a2cad1d1ad9036678966173a"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "Garnacho wants to leave Villa in January - Emery",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
-   "summary": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
-   "date": "2026-12-26T16:51:39+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0df1/live/760ac920-014b-11f2-b31d-41f86b6a9378.jpg"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-   "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
-   "date": "2026-12-26T16:28:27+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Gruev\u2019s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-   "link": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
-   "summary": "Managers and sporting directors spend countless hours fine-tuning the kind of admirable rebuild Aston Villa have undergone this season. Such overhauls are hazardous and it is part of the reason why the future king is\u2026",
-   "date": "2026-12-26T14:49:08+00:00",
-   "image": "https://i.guim.co.uk/img/media/3c1015cf244b33e9798706273eb8eb5639ddbe7f/565_0_3150_2520/master/3150.jpg?width=140&quality=85&auto=format&fit=max&s=12b896a6b329cbd16a9767f101c31c8a"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-   "link": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
-   "summary": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubsUnregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown\u2026",
-   "date": "2026-12-26T09:00:17+00:00",
-   "image": "https://i.guim.co.uk/img/media/7fc95924cb3f2346b172436743cc7ee5c97fc952/217_0_3949_3160/master/3949.jpg?width=140&quality=85&auto=format&fit=max&s=090971c2f0a79223a28579d82c15ca47"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "The reasons behind Liverpool's curious running stats",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
-   "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-   "date": "2026-12-26T06:25:23+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-   "link": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-   "summary": "Manchester United are not the only team in the stable looking up at the rest of their division \u2013 and Swiss club\u2019s fans are unhappyThere is a song often sung by away supporters at the Stade de la Tuili\u00e8re, home of\u2026",
-   "date": "2026-12-25T22:30:04+00:00",
-   "image": "https://i.guim.co.uk/img/media/c36d5372c7b827366bf43340cfdf8131805db990/664_0_4618_3695/master/4618.jpg?width=140&quality=85&auto=format&fit=max&s=273d95d900fee62869118a5f2f148da1"
-  },
-  {
-   "source": "BBC Sport",
-   "title": "66 goals in 10 games - the most remarkable day in English football history?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
-   "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
-   "date": "2026-12-25T12:02:24+00:00",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-   "link": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
-   "summary": "Charlton\u2019s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called offOn Christmas Eve 1937 the Guardian reassured readers concerned about\u2026",
-   "date": "2026-12-25T11:00:51+00:00",
-   "image": "https://i.guim.co.uk/img/media/5436b42e5804b1181d893601c6bac4754950ed3c/585_0_4560_3649/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=e1b97cdab0bbf9797fe22985cb8ad4b4"
   }
  ],
  "videos": [
+  {
+   "channel": "LaLiga",
+   "id": "Xti6_OV4fOY",
+   "title": "Which of these goals was your favorite?#LALIGAAmerica",
+   "date": "2026-12-28T19:00:31+00:00"
+  },
+  {
+   "channel": "UEFA",
+   "id": "_h0_483DOjQ",
+   "title": "Best Women's Champions League Goals 2026",
+   "date": "2026-12-28T15:00:34+00:00"
+  },
+  {
+   "channel": "Serie A",
+   "id": "GOfdqT4wac4",
+   "title": "EVERY GOAL Scored By Pio Esposito So Far This Season | Serie A 2026/27",
+   "date": "2026-12-28T15:00:04+00:00"
+  },
+  {
+   "channel": "FIFA",
+   "id": "Vpsy6f5UTWI",
+   "title": "Super Sub Merino Saves Spain v Belgium | Quarter Finals | 2026 World Cup Highlights",
+   "date": "2026-12-28T10:30:36+00:00"
+  },
   {
    "channel": "FIFA",
    "id": "iwVFulBmx3E",
@@ -607,22 +631,10 @@
    "date": "2026-12-27T17:07:28+00:00"
   },
   {
-   "channel": "beIN SPORTS",
-   "id": "Vp-Ovmr6sv8",
-   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0643\u0648\u0641\u0646\u062a\u0631\u064a \u0633\u064a\u062a\u064a \u0648\u062a\u0634\u064a\u0644\u0633\u064a | \u0627\u0644\u062f\u0648\u0631\u064a \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a \u0627\u0644\u0645\u0645\u062a\u0627\u0632 - \u0627\u0644\u062c\u0648\u0644\u0629 17",
-   "date": "2026-12-27T16:47:30+00:00"
-  },
-  {
    "channel": "Serie A",
    "id": "vDR4GxfGd4A",
    "title": "EVERY GOAL Scored By LAZIO So Far This Season | Serie A 2026/27",
    "date": "2026-12-27T14:00:10+00:00"
-  },
-  {
-   "channel": "FIFA",
-   "id": "mPahX24inaQ",
-   "title": "Historic 150th Goal! | Paraguay v France | 2026 World Cup Highlights",
-   "date": "2026-12-26T21:30:03+00:00"
   },
   {
    "channel": "Serie A",
@@ -631,64 +643,40 @@
    "date": "2026-12-26T14:00:23+00:00"
   },
   {
-   "channel": "Premier League",
-   "id": "Ig0Vyf5J3zc",
-   "title": "INCREDIBLE Premier League Boxing Day Goals",
-   "date": "2026-12-26T09:01:23+00:00"
+   "channel": "LaLiga",
+   "id": "nw3nGTFRWAE",
+   "title": "El saludo entre LAMINE YAMAL, MBAPP\u00c9 y CRISTIANO RONALDO",
+   "date": "2026-12-28T19:00:06+00:00"
   },
   {
-   "channel": "Serie A",
-   "id": "VMvLkZup99s",
-   "title": "EVERY GOAL Scored By ROMA So Far This Season | Serie A 2026/27",
-   "date": "2026-12-25T15:00:31+00:00"
+   "channel": "LaLiga",
+   "id": "V_qJF78sIhE",
+   "title": "Globe Soccer Awards 2026 & 3\u00ba Edici\u00f3n LALIGA Awards",
+   "date": "2026-12-28T18:00:05+00:00"
+  },
+  {
+   "channel": "Premier League",
+   "id": "-gnx4HVFu1Q",
+   "title": "What to do with Hat-Trick Hero Joao Pedro? | FPL Podcast 2026/27",
+   "date": "2026-12-28T17:00:31+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "qsak6MfZk-k",
+   "title": "REFCAM Athletic Club vs Real Betis",
+   "date": "2026-12-28T17:00:31+00:00"
+  },
+  {
+   "channel": "Premier League",
+   "id": "yfzoNKgt_6g",
+   "title": "Xabi Alonso Is HIM! \ud83d\ude2e\u200d\ud83d\udca8 \ud83e\udd29",
+   "date": "2026-12-28T17:00:30+00:00"
   },
   {
    "channel": "UEFA",
-   "id": "fOQebcYASVQ",
-   "title": "INSANE Goals Scored In BLIZZARD Conditions! \u2744\ufe0f",
-   "date": "2026-12-24T12:00:39+00:00"
-  },
-  {
-   "channel": "Serie A",
-   "id": "hK9QOjSHU-M",
-   "title": "EVERY GOAL Scored By Gustavo Varela So Far This Season | Serie A 2026/27",
-   "date": "2026-12-24T07:35:03+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "-ujxQpds6cI",
-   "title": "Kang-in \u2728",
-   "date": "2026-12-28T03:00:28+00:00"
-  },
-  {
-   "channel": "Premier League",
-   "id": "TBhhf48vm7A",
-   "title": "Emi Martinez Saved It FROM THE GROUND! \ud83d\ude31",
-   "date": "2026-12-27T23:59:28+00:00"
-  },
-  {
-   "channel": "Premier League",
-   "id": "rRC4kkJ7J4c",
-   "title": "Kobbie Mainoo Dispossessed? NEVER. \ud83d\ude24",
-   "date": "2026-12-27T22:34:06+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "-JThP-oosqI",
-   "title": "HUGO GALDEANO y su compromiso en labores defensivas",
-   "date": "2026-12-27T21:30:10+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "MQaIxG5zWWo",
-   "title": "Lo MEJOR de LEE KANG-IN en 2026 en LALIGA",
-   "date": "2026-12-27T21:00:31+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "Wy4hMw1SKhw",
-   "title": "LALIGA FC FUTURES en DIRECTO: DOMINGO (Fase de grupos) | XXX TORNEO INTERNACIONAL GRAN CANARIA",
-   "date": "2026-12-27T20:42:58+00:00"
+   "id": "mpyd8ktERYA",
+   "title": "He got his handshake in the end!",
+   "date": "2026-12-28T17:00:14+00:00"
   }
  ],
  "fixtures": [
@@ -1256,7 +1244,6 @@
    "clock": "0'",
    "venue": "Reale Arena",
    "usa": [
-    "ESPN Deportes",
     "ESPN+"
    ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
@@ -1297,6 +1284,7 @@
    "clock": "0'",
    "venue": "RCDE Stadium",
    "usa": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
@@ -5659,291 +5647,6 @@
   ]
  },
  "match_archive": {
-  "401882796": {
-   "id": "401882796",
-   "code": "esp.1",
-   "l": "esp",
-   "comp": "Spanish LALIGA",
-   "date": "2026-11-28T13:00Z",
-   "home": "Real Betis",
-   "away": "Rayo Vallecano",
-   "hs": "0",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+6'",
-   "venue": "Estadio La Cartuja",
-   "usa": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
-  },
-  "401875081": {
-   "id": "401875081",
-   "code": "ita.1",
-   "l": "ita",
-   "comp": "Italian Serie A",
-   "date": "2026-11-28T14:00Z",
-   "home": "Frosinone",
-   "away": "Parma",
-   "hs": "3",
-   "as": "0",
-   "live": false,
-   "state": "post",
-   "clock": "90'+5'",
-   "venue": "Stadio Benito Stirpe",
-   "usa": [
-    "Paramount+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png"
-  },
-  "401884721": {
-   "id": "401884721",
-   "code": "ger.1",
-   "l": "ger",
-   "comp": "German Bundesliga",
-   "date": "2026-11-28T14:30Z",
-   "home": "FC Cologne",
-   "away": "SV Elversberg",
-   "hs": "5",
-   "as": "0",
-   "live": false,
-   "state": "post",
-   "clock": "90'+2'",
-   "venue": "RheinEnergieStadion",
-   "usa": [
-    "Fandango"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png"
-  },
-  "401884722": {
-   "id": "401884722",
-   "code": "ger.1",
-   "l": "ger",
-   "comp": "German Bundesliga",
-   "date": "2026-11-28T14:30Z",
-   "home": "Hamburg SV",
-   "away": "Bayern Munich",
-   "hs": "0",
-   "as": "0",
-   "live": false,
-   "state": "post",
-   "clock": "90'+4'",
-   "venue": "Volksparkstadion",
-   "usa": [
-    "Fandango"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
-  },
-  "401884723": {
-   "id": "401884723",
-   "code": "ger.1",
-   "l": "ger",
-   "comp": "German Bundesliga",
-   "date": "2026-11-28T14:30Z",
-   "home": "Mainz",
-   "away": "1. FC Union Berlin",
-   "hs": "2",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+4'",
-   "venue": "MEWA ARENA",
-   "usa": [
-    "Fandango"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png"
-  },
-  "401884719": {
-   "id": "401884719",
-   "code": "ger.1",
-   "l": "ger",
-   "comp": "German Bundesliga",
-   "date": "2026-11-28T14:30Z",
-   "home": "SC Paderborn 07",
-   "away": "Schalke 04",
-   "hs": "8",
-   "as": "1",
-   "live": false,
-   "state": "post",
-   "clock": "90'+7'",
-   "venue": "Home Deluxe Arena",
-   "usa": [
-    "Fandango"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
-  },
-  "401879227": {
-   "id": "401879227",
-   "code": "eng.1",
-   "l": "eng",
-   "comp": "English Premier League",
-   "date": "2026-11-28T15:00Z",
-   "home": "Leeds United",
-   "away": "Coventry City",
-   "hs": "3",
-   "as": "0",
-   "live": false,
-   "state": "post",
-   "clock": "90'+3'",
-   "venue": "Elland Road",
-   "usa": [
-    "USA Net",
-    "Universo"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
-  },
-  "401879226": {
-   "id": "401879226",
-   "code": "eng.1",
-   "l": "eng",
-   "comp": "English Premier League",
-   "date": "2026-11-28T15:00Z",
-   "home": "Manchester United",
-   "away": "Brentford",
-   "hs": "0",
-   "as": "4",
-   "live": false,
-   "state": "post",
-   "clock": "90'+5'",
-   "venue": "Old Trafford",
-   "usa": [
-    "Peacock"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
-  },
-  "401882790": {
-   "id": "401882790",
-   "code": "esp.1",
-   "l": "esp",
-   "comp": "Spanish LALIGA",
-   "date": "2026-11-28T15:15Z",
-   "home": "M\u00e1laga",
-   "away": "Athletic Club",
-   "hs": "3",
-   "as": "4",
-   "live": false,
-   "state": "post",
-   "clock": "90'+6'",
-   "venue": "La Rosaleda",
-   "usa": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
-  },
-  "401876394": {
-   "id": "401876394",
-   "code": "fra.1",
-   "l": "fra",
-   "comp": "French Ligue 1",
-   "date": "2026-11-28T16:15Z",
-   "home": "Angers",
-   "away": "Lens",
-   "hs": "2",
-   "as": "5",
-   "live": false,
-   "state": "post",
-   "clock": "90'+5'",
-   "venue": "Stade Raymond Kopa",
-   "usa": [
-    "beIn Sports"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
-  },
-  "401874826": {
-   "id": "401874826",
-   "code": "ita.1",
-   "l": "ita",
-   "comp": "Italian Serie A",
-   "date": "2026-11-28T17:00Z",
-   "home": "Torino",
-   "away": "Lazio",
-   "hs": "1",
-   "as": "2",
-   "live": false,
-   "state": "post",
-   "clock": "90'+5'",
-   "venue": "Stadio Olimpico Grande Torino",
-   "usa": [
-    "Paramount+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
-  },
-  "401878752": {
-   "id": "401878752",
-   "code": "eng.1",
-   "l": "eng",
-   "comp": "English Premier League",
-   "date": "2026-11-28T17:30Z",
-   "home": "Ipswich Town",
-   "away": "Aston Villa",
-   "hs": "2",
-   "as": "2",
-   "live": false,
-   "state": "post",
-   "clock": "90'+4'",
-   "venue": "Portman Road",
-   "usa": [
-    "Tele",
-    "USA Net"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
-  },
-  "401882793": {
-   "id": "401882793",
-   "code": "esp.1",
-   "l": "esp",
-   "comp": "Spanish LALIGA",
-   "date": "2026-11-28T17:30Z",
-   "home": "Elche",
-   "away": "Atl\u00e9tico Madrid",
-   "hs": "2",
-   "as": "3",
-   "live": false,
-   "state": "post",
-   "clock": "90'+4'",
-   "venue": "Estadio Mart\u00ednez Valero",
-   "usa": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
-  },
-  "401884726": {
-   "id": "401884726",
-   "code": "ger.1",
-   "l": "ger",
-   "comp": "German Bundesliga",
-   "date": "2026-11-28T17:30Z",
-   "home": "VfB Stuttgart",
-   "away": "Eintracht Frankfurt",
-   "hs": "2",
-   "as": "2",
-   "live": false,
-   "state": "post",
-   "clock": "90'+4'",
-   "venue": "MHPArena",
-   "usa": [
-    "Fandango"
-   ],
-   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png"
-  },
   "401874977": {
    "id": "401874977",
    "code": "ita.1",
@@ -11031,7 +10734,6 @@
    "clock": "0'",
    "venue": "Reale Arena",
    "usa": [
-    "ESPN Deportes",
     "ESPN+"
    ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
@@ -11072,6 +10774,7 @@
    "clock": "0'",
    "venue": "RCDE Stadium",
    "usa": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
