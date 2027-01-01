@@ -643,12 +643,6 @@
    "date": "2026-12-30T22:14:28+00:00"
   },
   {
-   "channel": "beIN SPORTS",
-   "id": "FbIILaiMtUA",
-   "title": "\u0645\u0644\u062e\u0635 \u0645\u0628\u0627\u0631\u0627\u0629 \u0643\u0648\u0641\u0646\u062a\u0631\u064a \u0633\u064a\u062a\u064a \u0648\u0628\u0631\u064a\u0646\u062a\u0641\u0648\u0631\u062f | \u0627\u0644\u062f\u0648\u0631\u064a \u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a \u0627\u0644\u0645\u0645\u062a\u0627\u0632 - \u0627\u0644\u062c\u0648\u0644\u0629 18",
-   "date": "2026-12-30T22:11:21+00:00"
-  },
-  {
    "channel": "UEFA",
    "id": "w5-qkkod-zY",
    "title": "BEST Europa League Goals From 2026",
@@ -671,6 +665,18 @@
    "id": "GFIMka1CwnY",
    "title": "THE BEST GOALS OF 2026! \ud83c\udfaf",
    "date": "2026-12-29T13:00:18+00:00"
+  },
+  {
+   "channel": "Serie A",
+   "id": "lDc_u95uh48",
+   "title": "EVERY GOAL & ASSIST By Adrien Rabiot This Season | Serie A 2026/27",
+   "date": "2026-12-29T13:00:11+00:00"
+  },
+  {
+   "channel": "LaLiga",
+   "id": "nufQs49GuPg",
+   "title": "\u00bfQui\u00e9n es el N\u00daMERO 1 de 2026?",
+   "date": "2027-01-01T03:00:05+00:00"
   },
   {
    "channel": "LaLiga",
@@ -701,12 +707,6 @@
    "id": "m_VCieFEDwQ",
    "title": "Kenan Y\u0131ld\u0131z \ud83d\udcab",
    "date": "2026-12-31T17:00:14+00:00"
-  },
-  {
-   "channel": "LaLiga",
-   "id": "2P0nerPPLmg",
-   "title": "Un 2026 que le di\u00f3 muchas alegr\u00edas a la gente de Hansi Flick. \ud83d\udd34\ud83d\udd35#LALIGAAmerica",
-   "date": "2026-12-31T15:45:18+00:00"
   }
  ],
  "fixtures": [
@@ -4636,8 +4636,8 @@
      {
       "player": "Youssef En-Nesyri",
       "team": "Al Ittihad",
-      "value": 13,
-      "matches": "15"
+      "value": 14,
+      "matches": "16"
      },
      {
       "player": "Cristiano Ronaldo",
@@ -4655,7 +4655,7 @@
       "player": "Julien Domingues",
       "team": "Al Kholood",
       "value": 10,
-      "matches": "16"
+      "matches": "17"
      },
      {
       "player": "Yannick Carrasco",
