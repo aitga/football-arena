@@ -1,6 +1,14 @@
 {
  "news": [
   {
+   "source": "BBC Sport",
+   "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+   "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+   "date": "2027-01-01T23:51:39+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg"
+  },
+  {
    "source": "The Guardian",
    "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
    "link": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
@@ -71,17 +79,17 @@
    "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
    "date": "2027-01-01T19:08:26+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
-   "link": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
-   "summary": "West Brom defeat Stoke and leapfrog them to secondBurnley come from two down to beat Sheffield UnitedMiddlesbrough strengthened their position at the top of the Championship table as they thrashed Preston 7-1 to claim\u2026",
-   "date": "2027-01-01T17:53:33+00:00",
-   "image": "https://i.guim.co.uk/img/media/757bc3198b4b906abd3ef14b2576ae2cf66e17ac/212_0_4582_3665/master/4582.jpg?width=140&quality=85&auto=format&fit=max&s=6e96b54707f560766ea5c3aeaedc2b5c"
   }
  ],
  "news_all": [
+  {
+   "source": "BBC Sport",
+   "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+   "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+   "date": "2027-01-01T23:51:39+00:00",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg"
+  },
   {
    "source": "The Guardian",
    "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
@@ -553,14 +561,6 @@
    "summary": "BBC Sport tracks all the manager ins and outs in the Premier League, Scottish Premiership, Women's Super League, English Football League and National League.",
    "date": "2026-12-30T17:07:32+00:00",
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/379d/live/d9deae90-d832-11f1-87c3-29e1cdce63c6.jpg"
-  },
-  {
-   "source": "The Guardian",
-   "title": "Santos goalkeeper Di\u00f3genes found dead after family boat tragedy in Brazil",
-   "link": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-   "summary": "25-year-old dies with infant son, mother and nannyDi\u00f3genes had emerged as Santos\u2019s starting goalkeeperThe Santos \u2060goalkeeper \u2060Di\u00f3genes \u200bhas been \u2060found dead after \u2060a \u200bboating \u200caccident off \u200cthe coast \u200cof Brazil\u2019s Rio de\u2026",
-   "date": "2026-12-30T15:43:44+00:00",
-   "image": "https://i.guim.co.uk/img/media/8648c6cb54943ec26ff6092b4fb1f96384d66170/985_265_3008_2406/master/3008.jpg?width=140&quality=85&auto=format&fit=max&s=d32c33406ab6474f0d9f7e743b681766"
   }
  ],
  "videos": [
@@ -1877,6 +1877,44 @@
    "usa": [],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+  },
+  {
+   "id": "401884691",
+   "code": "ger.1",
+   "l": "ger",
+   "comp": "German Bundesliga",
+   "date": "2027-01-08T19:30Z",
+   "home": "Borussia Dortmund",
+   "away": "Mainz",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Signal Iduna Park",
+   "usa": [],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png"
+  },
+  {
+   "id": "401882742",
+   "code": "esp.1",
+   "l": "esp",
+   "comp": "Spanish LALIGA",
+   "date": "2027-01-08T20:00Z",
+   "home": "Elche",
+   "away": "Getafe",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Estadio Mart\u00ednez Valero",
+   "usa": [
+    "ESPN+"
+   ],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
   }
  ],
  "national": [
@@ -1891,7 +1929,7 @@
    "hs": "0",
    "as": "0",
    "live": false,
-   "state": "pre",
+   "state": "post",
    "clock": "0'",
    "venue": "",
    "usa": [],
@@ -10265,7 +10303,7 @@
    "hs": "0",
    "as": "0",
    "live": false,
-   "state": "pre",
+   "state": "post",
    "clock": "0'",
    "venue": "",
    "usa": [],
@@ -10997,6 +11035,44 @@
    "usa": [],
    "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
    "al": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+  },
+  "401884691": {
+   "id": "401884691",
+   "code": "ger.1",
+   "l": "ger",
+   "comp": "German Bundesliga",
+   "date": "2027-01-08T19:30Z",
+   "home": "Borussia Dortmund",
+   "away": "Mainz",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Signal Iduna Park",
+   "usa": [],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png"
+  },
+  "401882742": {
+   "id": "401882742",
+   "code": "esp.1",
+   "l": "esp",
+   "comp": "Spanish LALIGA",
+   "date": "2027-01-08T20:00Z",
+   "home": "Elche",
+   "away": "Getafe",
+   "hs": "0",
+   "as": "0",
+   "live": false,
+   "state": "pre",
+   "clock": "0'",
+   "venue": "Estadio Mart\u00ednez Valero",
+   "usa": [
+    "ESPN+"
+   ],
+   "hl": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+   "al": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
   }
  }
 }
